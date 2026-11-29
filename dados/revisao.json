@@ -1,163 +1,176 @@
 {
- "geradoEm": "2026-11-28T20:10:39.270Z",
- "jogos": 385,
+ "geradoEm": "2026-11-29T02:08:55.317Z",
+ "jogos": 393,
  "porFamilia": {
   "resultado": {
-   "n": 6912,
-   "llModelo": 0.4803,
-   "llMercado": 0.4662,
-   "nMercado": 6876,
-   "llModeloComMercado": 0.4781,
-   "brier": 0.1569,
+   "n": 7056,
+   "llModelo": 0.4807,
+   "llMercado": 0.4676,
+   "nMercado": 7020,
+   "llModeloComMercado": 0.4785,
+   "brier": 0.1571,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 9240,
-   "llModelo": 0.5351,
-   "llMercado": 0.53,
-   "nMercado": 9192,
-   "llModeloComMercado": 0.5345,
-   "brier": 0.1794,
+   "n": 9432,
+   "llModelo": 0.5338,
+   "llMercado": 0.5287,
+   "nMercado": 9384,
+   "llModeloComMercado": 0.5332,
+   "brier": 0.179,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 5390,
-   "llModelo": 0.5943,
-   "llMercado": 0.5933,
-   "nMercado": 5362,
-   "llModeloComMercado": 0.5945,
-   "brier": 0.2047,
+   "n": 5502,
+   "llModelo": 0.5924,
+   "llMercado": 0.5914,
+   "nMercado": 5474,
+   "llModeloComMercado": 0.5926,
+   "brier": 0.2039,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 9240,
-   "llModelo": 0.6222,
+   "n": 9432,
+   "llModelo": 0.6227,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2158,
+   "brier": 0.216,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 8470,
-   "llModelo": 0.5539,
+   "n": 8646,
+   "llModelo": 0.5542,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1874,
+   "brier": 0.1875,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1034,
-  "acertos": 730,
-  "esperado": 722.2908
+  "n": 1053,
+  "acertos": 744,
+  "esperado": 735.8316
  },
  "jogadores": {
-  "n": 3030,
-  "marcaram": 411,
-  "previsto": 682.556,
-  "llModelo": 0.4089,
-  "comOdd": 1710,
-  "marcaramComOdd": 268,
-  "previstoModeloComOdd": 391.3464,
-  "implicitoBrutoComOdd": 553.2505,
+  "n": 3097,
+  "marcaram": 422,
+  "previsto": 698.8337,
+  "llModelo": 0.4093,
+  "comOdd": 1744,
+  "marcaramComOdd": 276,
+  "previstoModeloComOdd": 399.4642,
+  "implicitoBrutoComOdd": 564.7235,
   "apostasModeloAcimaDaOdd": {
-   "n": 45,
-   "retorno": -0.4433
+   "n": 46,
+   "retorno": -0.4554
   },
   "faixas": [
    {
     "de": 0,
-    "n": 133,
-    "previsto": 0.0799,
-    "aconteceu": 0.0226
+    "n": 135,
+    "previsto": 0.0802,
+    "aconteceu": 0.0222
    },
    {
     "de": 0.1,
-    "n": 1182,
-    "previsto": 0.1587,
-    "aconteceu": 0.0931
+    "n": 1203,
+    "previsto": 0.1586,
+    "aconteceu": 0.0939
    },
    {
     "de": 0.2,
-    "n": 1169,
-    "previsto": 0.2423,
-    "aconteceu": 0.1437
+    "n": 1195,
+    "previsto": 0.2422,
+    "aconteceu": 0.1423
    },
    {
     "de": 0.3,
-    "n": 416,
+    "n": 430,
     "previsto": 0.3396,
-    "aconteceu": 0.2091
+    "aconteceu": 0.2093
    },
    {
     "de": 0.4,
-    "n": 104,
-    "previsto": 0.4374,
-    "aconteceu": 0.3269
+    "n": 107,
+    "previsto": 0.4373,
+    "aconteceu": 0.3364
    },
    {
     "de": 0.5,
-    "n": 26,
-    "previsto": 0.5516,
-    "aconteceu": 0.3462
+    "n": 27,
+    "previsto": 0.5529,
+    "aconteceu": 0.3704
    }
   ]
  },
  "palpites": {
   "principal": {
-   "n": 326,
-   "acertos": 204,
-   "previsto": 0.6379,
-   "comOdd": 326,
-   "lucro": -22.25,
-   "oddMedia": 1.5133,
-   "retorno": -0.0683,
-   "retornoMelhorOdd": -0.0676
+   "n": 330,
+   "acertos": 206,
+   "previsto": 0.6385,
+   "comOdd": 330,
+   "lucro": -23.48,
+   "oddMedia": 1.5117,
+   "retorno": -0.0712,
+   "retornoMelhorOdd": -0.0705
   },
   "destaque": {
-   "n": 158,
-   "acertos": 105,
-   "previsto": 0.6984,
-   "comOdd": 158,
-   "lucro": -17.72,
-   "oddMedia": 1.3378,
-   "retorno": -0.1122,
-   "retornoMelhorOdd": -0.1122
+   "n": 161,
+   "acertos": 106,
+   "previsto": 0.6982,
+   "comOdd": 161,
+   "lucro": -19.38,
+   "oddMedia": 1.338,
+   "retorno": -0.1204,
+   "retornoMelhorOdd": -0.1204
   },
   "oddMaior": {
-   "n": 163,
-   "acertos": 84,
-   "previsto": 0.4894,
-   "comOdd": 163,
-   "lucro": 2.31,
-   "oddMedia": 2.0029,
-   "retorno": 0.0142,
-   "retornoMelhorOdd": 0.0152
+   "n": 167,
+   "acertos": 87,
+   "previsto": 0.4892,
+   "comOdd": 167,
+   "lucro": 4.04,
+   "oddMedia": 2.0039,
+   "retorno": 0.0242,
+   "retornoMelhorOdd": 0.0252
   },
   "jogador": {
-   "n": 207,
-   "acertos": 42,
-   "previsto": 0.3203,
-   "comOdd": 207,
-   "lucro": -87.3524,
-   "oddMedia": 3.2067,
-   "retorno": -0.422,
-   "retornoMelhorOdd": -0.422
+   "n": 212,
+   "acertos": 43,
+   "previsto": 0.3201,
+   "comOdd": 212,
+   "lucro": -90.1024,
+   "oddMedia": 3.2105,
+   "retorno": -0.425,
+   "retornoMelhorOdd": -0.425
   }
  },
  "movimentoDoMercado": {
-  "n": 568,
-  "aFavorDoModelo": 358,
+  "n": 576,
+  "aFavorDoModelo": 364,
   "medio": 0.0075
  },
  "dias": [
+  {
+   "dia": "2026-11-30",
+   "jogos": [
+    {
+     "id": "401875095",
+     "jogo": "Lecce × Atalanta",
+     "comp": "ita.1",
+     "inicio": "2026-11-30T17:30Z",
+     "pendente": true
+    }
+   ],
+   "sugestoes": []
+  },
   {
    "dia": "2026-11-29",
    "jogos": [
@@ -354,7 +367,39 @@
      "jogo": "Botafogo × Bahia",
      "comp": "bra.1",
      "inicio": "2026-11-29T00:00Z",
-     "pendente": true
+     "placar": [
+      1,
+      2
+     ],
+     "palpites": [],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Botafogo",
+      "p": 0.5223,
+      "pMercado": 0.4683,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6631,
+       "odd": 1.57,
+       "ok": 1
+      },
+      {
+       "rotulo": "Botafogo ou empate",
+       "p": 0.7592,
+       "odd": 1.33,
+       "ok": 0
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5692,
+       "odd": 1.5,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401874826",
@@ -411,7 +456,55 @@
      "jogo": "Internazionale × Genoa",
      "comp": "ita.1",
      "inicio": "2026-11-28T19:45Z",
-     "pendente": true
+     "placar": [
+      4,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "destaque",
+       "rotulo": "Internazionale: mais de 5,5 escanteios",
+       "odd": 1.34,
+       "casa": null,
+       "chance": 0.6922,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Milutin Osmajic marca",
+       "odd": 5,
+       "chance": 0.1657,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Internazionale",
+      "p": 0.7603,
+      "pMercado": 0.7655,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória Internazionale",
+       "p": 0.7603,
+       "odd": 1.29,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6239,
+       "odd": 1.67,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Internazionale ou Genoa)",
+       "p": 0.8426,
+       "odd": 1.14,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401875081",
@@ -481,28 +574,240 @@
      "jogo": "Paris Saint-Germain × Lorient",
      "comp": "fra.1",
      "inicio": "2026-11-28T19:45Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "destaque",
+       "rotulo": "Paris Saint-Germain: mais de 5,5 escanteios",
+       "odd": 1.34,
+       "casa": null,
+       "chance": 0.6958,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Ferran Torres marca",
+       "odd": 1.8333333333333335,
+       "chance": 0.4699,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Paris Saint-Germain",
+      "p": 0.8378,
+      "pMercado": 0.8274,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 4,5 gols",
+       "p": 0.6879,
+       "odd": 1.26,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Paris Saint-Germain",
+       "p": 0.8378,
+       "odd": 1.19,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401876388",
      "jogo": "Nice × Troyes",
      "comp": "fra.1",
      "inicio": "2026-11-28T19:45Z",
-     "pendente": true
+     "placar": [
+      4,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.4,
+       "casa": null,
+       "chance": 0.6778,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.73,
+       "casa": null,
+       "chance": 0.5527,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Elye Wahi marca",
+       "odd": 2.25,
+       "chance": 0.3866,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Nice",
+      "p": 0.5208,
+      "pMercado": 0.5417,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6765,
+       "odd": 1.4,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Nice ou Troyes)",
+       "p": 0.7602,
+       "odd": 1.25,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5582,
+       "odd": 1.73,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401876390",
      "jogo": "Le Mans × Lille",
      "comp": "fra.1",
      "inicio": "2026-11-28T19:45Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 1,5 gols",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.7135,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Le Mans ou empate",
+       "odd": 1.8,
+       "casa": "Bet 365",
+       "chance": 0.5329,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Lille: mais de 3,5 escanteios",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.6815,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Erwan Colas marca",
+       "odd": 5,
+       "chance": 0.2227,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Lille",
+      "p": 0.4638,
+      "pMercado": 0.4705,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7263,
+       "odd": 1.35,
+       "ok": 1
+      },
+      {
+       "rotulo": "Lille ou empate",
+       "p": 0.7286,
+       "odd": 1.25,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401876391",
      "jogo": "Le Havre AC × Strasbourg",
      "comp": "fra.1",
      "inicio": "2026-11-28T19:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.37,
+       "casa": null,
+       "chance": 0.6858,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória Strasbourg",
+       "odd": 2.2,
+       "casa": "DraftKings",
+       "chance": 0.4386,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Josh Maja marca",
+       "odd": 2.75,
+       "chance": 0.3028,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Strasbourg",
+      "p": 0.4387,
+      "pMercado": 0.4385,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Strasbourg ou empate",
+       "p": 0.6906,
+       "odd": 1.33,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6804,
+       "odd": 1.37,
+       "ok": 0
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5744,
+       "odd": 1.68,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401876394",
@@ -785,7 +1090,42 @@
      "jogo": "Real Madrid × Alavés",
      "comp": "esp.1",
      "inicio": "2026-11-28T20:00Z",
-     "pendente": true
+     "placar": [
+      1,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 4,5 gols",
+       "odd": 1.42,
+       "casa": null,
+       "chance": 0.6906,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Real Madrid",
+      "p": 0.7786,
+      "pMercado": 0.8641,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6904,
+       "odd": 1.3,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Real Madrid ou Alavés)",
+       "p": 0.8608,
+       "odd": 1.04,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401882790",
@@ -1236,7 +1576,36 @@
      "jogo": "Palmeiras × Estudiantes de La Plata",
      "comp": "conmebol.libertadores",
      "inicio": "2026-11-28T20:00Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 2.44,
+       "casa": null,
+       "chance": 0.4062,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Palmeiras",
+      "p": 0.6136,
+      "pMercado": 0.4564,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Palmeiras ou empate",
+       "p": 0.8504,
+       "odd": 1.22,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     }
    ],
    "sugestoes": []
