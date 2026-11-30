@@ -1,106 +1,106 @@
 {
- "geradoEm": "2026-11-30T02:44:50.562Z",
- "jogos": 419,
+ "geradoEm": "2026-11-30T23:26:17.852Z",
+ "jogos": 422,
  "porFamilia": {
   "resultado": {
-   "n": 7524,
-   "llModelo": 0.4849,
-   "llMercado": 0.4696,
-   "nMercado": 7488,
-   "llModeloComMercado": 0.4829,
-   "brier": 0.1589,
+   "n": 7578,
+   "llModelo": 0.4836,
+   "llMercado": 0.4686,
+   "nMercado": 7542,
+   "llModeloComMercado": 0.4817,
+   "brier": 0.1583,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 10056,
-   "llModelo": 0.5353,
-   "llMercado": 0.5288,
-   "nMercado": 10008,
-   "llModeloComMercado": 0.5347,
-   "brier": 0.1795,
+   "n": 10128,
+   "llModelo": 0.535,
+   "llMercado": 0.5285,
+   "nMercado": 10080,
+   "llModeloComMercado": 0.5344,
+   "brier": 0.1794,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 5866,
-   "llModelo": 0.5939,
-   "llMercado": 0.5924,
-   "nMercado": 5838,
-   "llModeloComMercado": 0.5941,
-   "brier": 0.2046,
+   "n": 5908,
+   "llModelo": 0.5948,
+   "llMercado": 0.5934,
+   "nMercado": 5880,
+   "llModeloComMercado": 0.5951,
+   "brier": 0.205,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 10056,
-   "llModelo": 0.6255,
+   "n": 10128,
+   "llModelo": 0.6256,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2172,
+   "brier": 0.2173,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 9218,
-   "llModelo": 0.5482,
+   "n": 9284,
+   "llModelo": 0.5471,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.185,
+   "brier": 0.1845,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1120,
-  "acertos": 793,
-  "esperado": 782.6066
+  "n": 1128,
+  "acertos": 799,
+  "esperado": 788.0419
  },
  "jogadores": {
-  "n": 3307,
-  "marcaram": 461,
-  "previsto": 745.3269,
-  "llModelo": 0.4116,
-  "comOdd": 1855,
-  "marcaramComOdd": 298,
-  "previstoModeloComOdd": 424.5106,
-  "implicitoBrutoComOdd": 600.9101,
+  "n": 3326,
+  "marcaram": 462,
+  "previsto": 749.5444,
+  "llModelo": 0.4108,
+  "comOdd": 1871,
+  "marcaramComOdd": 299,
+  "previstoModeloComOdd": 428.2077,
+  "implicitoBrutoComOdd": 606.0843,
   "apostasModeloAcimaDaOdd": {
-   "n": 47,
-   "retorno": -0.467
+   "n": 49,
+   "retorno": -0.4888
   },
   "faixas": [
    {
     "de": 0,
-    "n": 137,
-    "previsto": 0.0801,
-    "aconteceu": 0.0219
+    "n": 139,
+    "previsto": 0.0802,
+    "aconteceu": 0.0216
    },
    {
     "de": 0.1,
-    "n": 1290,
+    "n": 1297,
     "previsto": 0.1588,
-    "aconteceu": 0.093
+    "aconteceu": 0.0925
    },
    {
     "de": 0.2,
-    "n": 1285,
+    "n": 1290,
     "previsto": 0.2421,
-    "aconteceu": 0.1479
+    "aconteceu": 0.1473
    },
    {
     "de": 0.3,
-    "n": 457,
-    "previsto": 0.3389,
-    "aconteceu": 0.2166
+    "n": 461,
+    "previsto": 0.3387,
+    "aconteceu": 0.2148
    },
    {
     "de": 0.4,
-    "n": 110,
-    "previsto": 0.4368,
-    "aconteceu": 0.3455
+    "n": 111,
+    "previsto": 0.4367,
+    "aconteceu": 0.3514
    },
    {
     "de": 0.5,
@@ -112,52 +112,65 @@
  },
  "palpites": {
   "principal": {
-   "n": 354,
-   "acertos": 219,
-   "previsto": 0.6378,
-   "comOdd": 354,
-   "lucro": -27.69,
-   "oddMedia": 1.5135,
-   "retorno": -0.0782,
-   "retornoMelhorOdd": -0.0776
+   "n": 357,
+   "acertos": 221,
+   "previsto": 0.6377,
+   "comOdd": 357,
+   "lucro": -27.48,
+   "oddMedia": 1.5138,
+   "retorno": -0.077,
+   "retornoMelhorOdd": -0.0763
   },
   "destaque": {
-   "n": 170,
-   "acertos": 112,
-   "previsto": 0.698,
-   "comOdd": 170,
-   "lucro": -20.33,
-   "oddMedia": 1.3382,
-   "retorno": -0.1196,
-   "retornoMelhorOdd": -0.1196
+   "n": 171,
+   "acertos": 113,
+   "previsto": 0.6981,
+   "comOdd": 171,
+   "lucro": -19.93,
+   "oddMedia": 1.3386,
+   "retorno": -0.1165,
+   "retornoMelhorOdd": -0.1165
   },
   "oddMaior": {
-   "n": 182,
-   "acertos": 93,
-   "previsto": 0.4891,
-   "comOdd": 182,
-   "lucro": 0.73,
-   "oddMedia": 2.0039,
-   "retorno": 0.004,
-   "retornoMelhorOdd": 0.0052
+   "n": 185,
+   "acertos": 95,
+   "previsto": 0.4898,
+   "comOdd": 185,
+   "lucro": 1.39,
+   "oddMedia": 2.0013,
+   "retorno": 0.0075,
+   "retornoMelhorOdd": 0.0088
   },
   "jogador": {
-   "n": 225,
-   "acertos": 46,
-   "previsto": 0.3197,
-   "comOdd": 225,
-   "lucro": -96.633,
-   "oddMedia": 3.2144,
-   "retorno": -0.4295,
-   "retornoMelhorOdd": -0.4295
+   "n": 227,
+   "acertos": 47,
+   "previsto": 0.3202,
+   "comOdd": 227,
+   "lucro": -96.433,
+   "oddMedia": 3.2112,
+   "retorno": -0.4248,
+   "retornoMelhorOdd": -0.4248
   }
  },
  "movimentoDoMercado": {
-  "n": 608,
-  "aFavorDoModelo": 384,
-  "medio": 0.0075
+  "n": 612,
+  "aFavorDoModelo": 388,
+  "medio": 0.0076
  },
  "dias": [
+  {
+   "dia": "2026-12-01",
+   "jogos": [
+    {
+     "id": "401879221",
+     "jogo": "Coventry City × Ipswich Town",
+     "comp": "eng.1",
+     "inicio": "2026-12-01T20:00Z",
+     "pendente": true
+    }
+   ],
+   "sugestoes": []
+  },
   {
    "dia": "2026-11-30",
    "jogos": [
@@ -166,21 +179,184 @@
      "jogo": "Cagliari × AC Milan",
      "comp": "ita.1",
      "inicio": "2026-11-30T19:45Z",
-     "pendente": true
+     "placar": [
+      0,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória AC Milan",
+       "odd": 1.727,
+       "casa": "Bet 365",
+       "chance": 0.5611,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.87,
+       "casa": null,
+       "chance": 0.51,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Diego Moreira marca",
+       "odd": 3.5,
+       "chance": 0.3248,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória AC Milan",
+      "p": 0.5643,
+      "pMercado": 0.5579,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7066,
+       "odd": 1.32,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Cagliari ou AC Milan)",
+       "p": 0.7633,
+       "odd": 1.29,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória AC Milan",
+       "p": 0.5643,
+       "odd": 1.72,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401875095",
      "jogo": "Lecce × Atalanta",
      "comp": "ita.1",
      "inicio": "2026-11-30T17:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.49,
+       "casa": null,
+       "chance": 0.6616,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória Atalanta",
+       "odd": 1.8,
+       "casa": "Bet 365",
+       "chance": 0.5622,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Lecce: menos de 1,5 gols",
+       "odd": 1.4,
+       "casa": null,
+       "chance": 0.7147,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Nikola Krstovic marca",
+       "odd": 2.2,
+       "chance": 0.4235,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Atalanta",
+      "p": 0.5867,
+      "pMercado": 0.5378,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6855,
+       "odd": 1.49,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Lecce ou Atalanta)",
+       "p": 0.773,
+       "odd": 1.29,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Atalanta",
+       "p": 0.5867,
+       "odd": 1.78,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401882792",
      "jogo": "Espanyol × Getafe",
      "comp": "esp.1",
      "inicio": "2026-11-30T20:00Z",
-     "pendente": true
+     "placar": [
+      0,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 1,5 gols",
+       "odd": 1.44,
+       "casa": null,
+       "chance": 0.6531,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Getafe ou empate",
+       "odd": 1.88,
+       "casa": null,
+       "chance": 0.5257,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Espanyol",
+      "p": 0.4536,
+      "pMercado": 0.495,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Espanyol ou Getafe)",
+       "p": 0.7102,
+       "odd": 1.34,
+       "ok": 0
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.6457,
+       "odd": 1.44,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     }
    ],
    "sugestoes": []
