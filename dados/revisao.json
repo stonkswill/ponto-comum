@@ -1,72 +1,72 @@
 {
- "geradoEm": "2026-11-29T20:36:27.733Z",
- "jogos": 410,
+ "geradoEm": "2026-11-30T02:44:50.562Z",
+ "jogos": 419,
  "porFamilia": {
   "resultado": {
-   "n": 7362,
-   "llModelo": 0.482,
-   "llMercado": 0.468,
-   "nMercado": 7326,
-   "llModeloComMercado": 0.48,
-   "brier": 0.1577,
+   "n": 7524,
+   "llModelo": 0.4849,
+   "llMercado": 0.4696,
+   "nMercado": 7488,
+   "llModeloComMercado": 0.4829,
+   "brier": 0.1589,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 9840,
-   "llModelo": 0.5336,
-   "llMercado": 0.5275,
-   "nMercado": 9792,
-   "llModeloComMercado": 0.533,
-   "brier": 0.1788,
+   "n": 10056,
+   "llModelo": 0.5353,
+   "llMercado": 0.5288,
+   "nMercado": 10008,
+   "llModeloComMercado": 0.5347,
+   "brier": 0.1795,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 5740,
+   "n": 5866,
    "llModelo": 0.5939,
-   "llMercado": 0.5926,
-   "nMercado": 5712,
+   "llMercado": 0.5924,
+   "nMercado": 5838,
    "llModeloComMercado": 0.5941,
    "brier": 0.2046,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 9840,
-   "llModelo": 0.6226,
+   "n": 10056,
+   "llModelo": 0.6255,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.216,
+   "brier": 0.2172,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 9020,
-   "llModelo": 0.5523,
+   "n": 9218,
+   "llModelo": 0.5482,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1867,
+   "brier": 0.185,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1097,
-  "acertos": 778,
-  "esperado": 766.7395
+  "n": 1120,
+  "acertos": 793,
+  "esperado": 782.6066
  },
  "jogadores": {
-  "n": 3232,
-  "marcaram": 446,
-  "previsto": 729.6011,
-  "llModelo": 0.4101,
-  "comOdd": 1838,
-  "marcaramComOdd": 294,
-  "previstoModeloComOdd": 420.8028,
-  "implicitoBrutoComOdd": 595.6305,
+  "n": 3307,
+  "marcaram": 461,
+  "previsto": 745.3269,
+  "llModelo": 0.4116,
+  "comOdd": 1855,
+  "marcaramComOdd": 298,
+  "previstoModeloComOdd": 424.5106,
+  "implicitoBrutoComOdd": 600.9101,
   "apostasModeloAcimaDaOdd": {
    "n": 47,
    "retorno": -0.467
@@ -80,21 +80,21 @@
    },
    {
     "de": 0.1,
-    "n": 1254,
-    "previsto": 0.1587,
-    "aconteceu": 0.0917
+    "n": 1290,
+    "previsto": 0.1588,
+    "aconteceu": 0.093
    },
    {
     "de": 0.2,
-    "n": 1253,
-    "previsto": 0.2422,
-    "aconteceu": 0.146
+    "n": 1285,
+    "previsto": 0.2421,
+    "aconteceu": 0.1479
    },
    {
     "de": 0.3,
-    "n": 450,
-    "previsto": 0.3391,
-    "aconteceu": 0.2133
+    "n": 457,
+    "previsto": 0.3389,
+    "aconteceu": 0.2166
    },
    {
     "de": 0.4,
@@ -112,50 +112,50 @@
  },
  "palpites": {
   "principal": {
-   "n": 346,
-   "acertos": 218,
-   "previsto": 0.6377,
-   "comOdd": 346,
-   "lucro": -21.05,
-   "oddMedia": 1.5134,
-   "retorno": -0.0608,
-   "retornoMelhorOdd": -0.0602
+   "n": 354,
+   "acertos": 219,
+   "previsto": 0.6378,
+   "comOdd": 354,
+   "lucro": -27.69,
+   "oddMedia": 1.5135,
+   "retorno": -0.0782,
+   "retornoMelhorOdd": -0.0776
   },
   "destaque": {
-   "n": 168,
-   "acertos": 110,
-   "previsto": 0.6981,
-   "comOdd": 168,
-   "lucro": -21.04,
-   "oddMedia": 1.338,
-   "retorno": -0.1252,
-   "retornoMelhorOdd": -0.1252
+   "n": 170,
+   "acertos": 112,
+   "previsto": 0.698,
+   "comOdd": 170,
+   "lucro": -20.33,
+   "oddMedia": 1.3382,
+   "retorno": -0.1196,
+   "retornoMelhorOdd": -0.1196
   },
   "oddMaior": {
-   "n": 177,
-   "acertos": 92,
-   "previsto": 0.4887,
-   "comOdd": 177,
-   "lucro": 4.02,
-   "oddMedia": 2.0051,
-   "retorno": 0.0227,
-   "retornoMelhorOdd": 0.0239
+   "n": 182,
+   "acertos": 93,
+   "previsto": 0.4891,
+   "comOdd": 182,
+   "lucro": 0.73,
+   "oddMedia": 2.0039,
+   "retorno": 0.004,
+   "retornoMelhorOdd": 0.0052
   },
   "jogador": {
-   "n": 224,
+   "n": 225,
    "acertos": 46,
-   "previsto": 0.3198,
-   "comOdd": 224,
-   "lucro": -95.633,
-   "oddMedia": 3.2145,
-   "retorno": -0.4269,
-   "retornoMelhorOdd": -0.4269
+   "previsto": 0.3197,
+   "comOdd": 225,
+   "lucro": -96.633,
+   "oddMedia": 3.2144,
+   "retorno": -0.4295,
+   "retornoMelhorOdd": -0.4295
   }
  },
  "movimentoDoMercado": {
-  "n": 596,
-  "aFavorDoModelo": 380,
-  "medio": 0.0077
+  "n": 608,
+  "aFavorDoModelo": 384,
+  "medio": 0.0075
  },
  "dias": [
   {
@@ -193,42 +193,307 @@
      "jogo": "Atlético-MG × Vasco da Gama",
      "comp": "bra.1",
      "inicio": "2026-11-29T22:30Z",
-     "pendente": true
+     "placar": [
+      0,
+      2
+     ],
+     "palpites": [],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Atlético-MG",
+      "p": 0.4588,
+      "pMercado": 0.4059,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.6985,
+       "odd": 1.24,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Atlético-MG ou Vasco da Gama)",
+       "p": 0.7265,
+       "odd": 1.31,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841330",
      "jogo": "Mirassol × Athletico-PR",
      "comp": "bra.1",
      "inicio": "2026-11-29T21:30Z",
-     "pendente": true
+     "placar": [
+      3,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Athletico-PR ou empate",
+       "odd": 1.86,
+       "casa": null,
+       "chance": 0.5228,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.9,
+       "casa": null,
+       "chance": 0.5146,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Athletico-PR: mais de 3,5 escanteios",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.6887,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Mirassol",
+      "p": 0.4629,
+      "pMercado": 0.4916,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mirassol ou empate",
+       "p": 0.7225,
+       "odd": 1.24,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7246,
+       "odd": 1.26,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841331",
      "jogo": "Internacional × Red Bull Bragantino",
      "comp": "bra.1",
      "inicio": "2026-11-29T21:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.61,
+       "casa": null,
+       "chance": 0.5719,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Red Bull Bragantino ou empate",
+       "odd": 1.91,
+       "casa": null,
+       "chance": 0.5066,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Internacional",
+      "p": 0.4842,
+      "pMercado": 0.5027,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6941,
+       "odd": 1.47,
+       "ok": 1
+      },
+      {
+       "rotulo": "Internacional ou empate",
+       "p": 0.7338,
+       "odd": 1.27,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5535,
+       "odd": 1.61,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841332",
      "jogo": "Vitória × Santos",
      "comp": "bra.1",
      "inicio": "2026-11-29T19:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.39,
+       "casa": null,
+       "chance": 0.6958,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Vitória",
+      "p": 0.4083,
+      "pMercado": 0.3241,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7104,
+       "odd": 1.39,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Vitória ou Santos)",
+       "p": 0.739,
+       "odd": 1.28,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5525,
+       "odd": 1.64,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841333",
      "jogo": "Coritiba × Flamengo",
      "comp": "bra.1",
      "inicio": "2026-11-29T19:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.37,
+       "casa": null,
+       "chance": 0.7132,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Flamengo",
+      "p": 0.598,
+      "pMercado": 0.5892,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.732,
+       "odd": 1.37,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Coritiba ou Flamengo)",
+       "p": 0.7668,
+       "odd": 1.21,
+       "ok": 0
+      },
+      {
+       "rotulo": "Vitória Flamengo",
+       "p": 0.598,
+       "odd": 1.65,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841334",
      "jogo": "Corinthians × Grêmio",
      "comp": "bra.1",
      "inicio": "2026-11-29T21:30Z",
-     "pendente": true
+     "placar": [
+      3,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 1,5 gols",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.7157,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Grêmio ou empate",
+       "odd": 2.3,
+       "casa": null,
+       "chance": 0.428,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Grêmio: mais de 2,5 cartões",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.6846,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Corinthians",
+      "p": 0.5552,
+      "pMercado": 0.5887,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7331,
+       "odd": 1.36,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Corinthians ou Grêmio)",
+       "p": 0.7542,
+       "odd": 1.26,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Corinthians",
+       "p": 0.5552,
+       "odd": 1.65,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401874769",
@@ -342,7 +607,50 @@
      "jogo": "Como × Juventus",
      "comp": "ita.1",
      "inicio": "2026-11-29T19:45Z",
-     "pendente": true
+     "placar": [
+      3,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.79,
+       "casa": null,
+       "chance": 0.5293,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 2,
+       "casa": "Bet 365",
+       "chance": 0.5027,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Como",
+      "p": 0.4003,
+      "pMercado": 0.5069,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Como ou Juventus)",
+       "p": 0.7313,
+       "odd": 1.29,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7331,
+       "odd": 1.25,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401875031",
@@ -477,7 +785,63 @@
      "jogo": "Lyon × AS Monaco",
      "comp": "fra.1",
      "inicio": "2026-11-29T19:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Lyon ou empate",
+       "odd": 1.364,
+       "casa": "Bet 365",
+       "chance": 0.6944,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.714,
+       "casa": "DraftKings",
+       "chance": 0.5634,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Ernest Nuamah marca",
+       "odd": 3.2,
+       "chance": 0.3104,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Lyon",
+      "p": 0.4531,
+      "pMercado": 0.4203,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Lyon ou empate",
+       "p": 0.6968,
+       "odd": 1.36,
+       "ok": 0
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6478,
+       "odd": 1.4,
+       "ok": 0
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5987,
+       "odd": 1.64,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401876393",
@@ -958,7 +1322,42 @@
      "jogo": "Real Sociedad × Sevilla",
      "comp": "esp.1",
      "inicio": "2026-11-29T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      4
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.41,
+       "casa": null,
+       "chance": 0.6886,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Real Sociedad",
+      "p": 0.5498,
+      "pMercado": 0.45,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7043,
+       "odd": 1.41,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Real Sociedad ou Sevilla)",
+       "p": 0.7604,
+       "odd": 1.29,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401882794",
