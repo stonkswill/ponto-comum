@@ -1,39 +1,39 @@
 {
- "geradoEm": "2026-12-01T19:25:15.330Z",
- "jogos": 422,
+ "geradoEm": "2026-12-02T16:50:29.303Z",
+ "jogos": 423,
  "porFamilia": {
   "resultado": {
-   "n": 7578,
+   "n": 7596,
    "llModelo": 0.4836,
-   "llMercado": 0.4686,
-   "nMercado": 7542,
-   "llModeloComMercado": 0.4817,
+   "llMercado": 0.4687,
+   "nMercado": 7560,
+   "llModeloComMercado": 0.4816,
    "brier": 0.1583,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 10128,
-   "llModelo": 0.535,
-   "llMercado": 0.5285,
-   "nMercado": 10080,
-   "llModeloComMercado": 0.5344,
+   "n": 10152,
+   "llModelo": 0.5349,
+   "llMercado": 0.5284,
+   "nMercado": 10104,
+   "llModeloComMercado": 0.5343,
    "brier": 0.1794,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 5908,
-   "llModelo": 0.5948,
-   "llMercado": 0.5934,
-   "nMercado": 5880,
-   "llModeloComMercado": 0.5951,
-   "brier": 0.205,
+   "n": 5922,
+   "llModelo": 0.5946,
+   "llMercado": 0.5932,
+   "nMercado": 5894,
+   "llModeloComMercado": 0.5948,
+   "brier": 0.2049,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 10128,
+   "n": 10152,
    "llModelo": 0.6256,
    "llMercado": null,
    "nMercado": 0,
@@ -43,7 +43,7 @@
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 9284,
+   "n": 9306,
    "llModelo": 0.5471,
    "llMercado": null,
    "nMercado": 0,
@@ -54,19 +54,19 @@
   }
  },
  "leitura": {
-  "n": 1128,
-  "acertos": 799,
-  "esperado": 788.0419
+  "n": 1131,
+  "acertos": 801,
+  "esperado": 789.9832
  },
  "jogadores": {
-  "n": 3326,
-  "marcaram": 462,
-  "previsto": 749.5444,
-  "llModelo": 0.4108,
-  "comOdd": 1871,
+  "n": 3337,
+  "marcaram": 463,
+  "previsto": 752.0093,
+  "llModelo": 0.4105,
+  "comOdd": 1877,
   "marcaramComOdd": 299,
-  "previstoModeloComOdd": 428.2077,
-  "implicitoBrutoComOdd": 606.0843,
+  "previstoModeloComOdd": 429.4155,
+  "implicitoBrutoComOdd": 607.8761,
   "apostasModeloAcimaDaOdd": {
    "n": 49,
    "retorno": -0.4888
@@ -80,21 +80,21 @@
    },
    {
     "de": 0.1,
-    "n": 1297,
+    "n": 1301,
     "previsto": 0.1588,
-    "aconteceu": 0.0925
+    "aconteceu": 0.0922
    },
    {
     "de": 0.2,
-    "n": 1290,
-    "previsto": 0.2421,
-    "aconteceu": 0.1473
+    "n": 1294,
+    "previsto": 0.242,
+    "aconteceu": 0.1468
    },
    {
     "de": 0.3,
-    "n": 461,
-    "previsto": 0.3387,
-    "aconteceu": 0.2148
+    "n": 464,
+    "previsto": 0.3385,
+    "aconteceu": 0.2155
    },
    {
     "de": 0.4,
@@ -112,52 +112,65 @@
  },
  "palpites": {
   "principal": {
-   "n": 357,
-   "acertos": 221,
-   "previsto": 0.6377,
-   "comOdd": 357,
-   "lucro": -27.48,
-   "oddMedia": 1.5138,
-   "retorno": -0.077,
-   "retornoMelhorOdd": -0.0763
+   "n": 358,
+   "acertos": 222,
+   "previsto": 0.6378,
+   "comOdd": 358,
+   "lucro": -27.08,
+   "oddMedia": 1.5135,
+   "retorno": -0.0756,
+   "retornoMelhorOdd": -0.075
   },
   "destaque": {
-   "n": 171,
-   "acertos": 113,
+   "n": 172,
+   "acertos": 114,
    "previsto": 0.6981,
-   "comOdd": 171,
-   "lucro": -19.93,
-   "oddMedia": 1.3386,
-   "retorno": -0.1165,
-   "retornoMelhorOdd": -0.1165
+   "comOdd": 172,
+   "lucro": -19.6,
+   "oddMedia": 1.3385,
+   "retorno": -0.114,
+   "retornoMelhorOdd": -0.114
   },
   "oddMaior": {
-   "n": 185,
+   "n": 186,
    "acertos": 95,
-   "previsto": 0.4898,
-   "comOdd": 185,
-   "lucro": 1.39,
-   "oddMedia": 2.0013,
-   "retorno": 0.0075,
-   "retornoMelhorOdd": 0.0088
+   "previsto": 0.4903,
+   "comOdd": 186,
+   "lucro": 0.39,
+   "oddMedia": 1.9997,
+   "retorno": 0.0021,
+   "retornoMelhorOdd": 0.0034
   },
   "jogador": {
-   "n": 227,
+   "n": 228,
    "acertos": 47,
-   "previsto": 0.3202,
-   "comOdd": 227,
-   "lucro": -96.433,
-   "oddMedia": 3.2112,
-   "retorno": -0.4248,
-   "retornoMelhorOdd": -0.4248
+   "previsto": 0.3203,
+   "comOdd": 228,
+   "lucro": -97.433,
+   "oddMedia": 3.2086,
+   "retorno": -0.4273,
+   "retornoMelhorOdd": -0.4273
   }
  },
  "movimentoDoMercado": {
-  "n": 612,
-  "aFavorDoModelo": 388,
+  "n": 614,
+  "aFavorDoModelo": 390,
   "medio": 0.0076
  },
  "dias": [
+  {
+   "dia": "2026-12-03",
+   "jogos": [
+    {
+     "id": "401878749",
+     "jogo": "Tottenham Hotspur × Fulham",
+     "comp": "eng.1",
+     "inicio": "2026-12-03T20:00Z",
+     "pendente": true
+    }
+   ],
+   "sugestoes": []
+  },
   {
    "dia": "2026-12-02",
    "jogos": [
@@ -312,7 +325,71 @@
      "jogo": "Coventry City × Ipswich Town",
      "comp": "eng.1",
      "inicio": "2026-12-01T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Coventry City ou empate",
+       "odd": 1.4,
+       "casa": "Bet 365",
+       "chance": 0.6887,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.714,
+       "casa": "DraftKings",
+       "chance": 0.5768,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Cartões: menos de 4,5",
+       "odd": 1.33,
+       "casa": null,
+       "chance": 0.6989,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Ellis Simms marca",
+       "odd": 2.625,
+       "chance": 0.3322,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Coventry City",
+      "p": 0.4624,
+      "pMercado": 0.4014,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Coventry City ou empate",
+       "p": 0.701,
+       "odd": 1.4,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6266,
+       "odd": 1.41,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6137,
+       "odd": 1.63,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     }
    ],
    "sugestoes": []
