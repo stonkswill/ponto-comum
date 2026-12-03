@@ -1,106 +1,106 @@
 {
- "geradoEm": "2026-12-02T16:50:29.303Z",
- "jogos": 423,
+ "geradoEm": "2026-12-03T19:33:01.188Z",
+ "jogos": 443,
  "porFamilia": {
   "resultado": {
-   "n": 7596,
-   "llModelo": 0.4836,
-   "llMercado": 0.4687,
-   "nMercado": 7560,
-   "llModeloComMercado": 0.4816,
-   "brier": 0.1583,
+   "n": 7954,
+   "llModelo": 0.4821,
+   "llMercado": 0.4665,
+   "nMercado": 7918,
+   "llModeloComMercado": 0.4802,
+   "brier": 0.1577,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 10152,
-   "llModelo": 0.5349,
-   "llMercado": 0.5284,
-   "nMercado": 10104,
-   "llModeloComMercado": 0.5343,
-   "brier": 0.1794,
+   "n": 10632,
+   "llModelo": 0.5333,
+   "llMercado": 0.5263,
+   "nMercado": 10584,
+   "llModeloComMercado": 0.5327,
+   "brier": 0.1785,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 5922,
-   "llModelo": 0.5946,
-   "llMercado": 0.5932,
-   "nMercado": 5894,
-   "llModeloComMercado": 0.5948,
-   "brier": 0.2049,
+   "n": 6202,
+   "llModelo": 0.5964,
+   "llMercado": 0.5946,
+   "nMercado": 6174,
+   "llModeloComMercado": 0.5966,
+   "brier": 0.2055,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 10152,
-   "llModelo": 0.6256,
+   "n": 10632,
+   "llModelo": 0.6263,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2173,
+   "brier": 0.2177,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 9306,
-   "llModelo": 0.5471,
+   "n": 9746,
+   "llModelo": 0.5522,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1845,
+   "brier": 0.1867,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1131,
-  "acertos": 801,
-  "esperado": 789.9832
+  "n": 1179,
+  "acertos": 841,
+  "esperado": 824.1521
  },
  "jogadores": {
-  "n": 3337,
-  "marcaram": 463,
-  "previsto": 752.0093,
-  "llModelo": 0.4105,
-  "comOdd": 1877,
-  "marcaramComOdd": 299,
-  "previstoModeloComOdd": 429.4155,
-  "implicitoBrutoComOdd": 607.8761,
+  "n": 3487,
+  "marcaram": 483,
+  "previsto": 785.8136,
+  "llModelo": 0.4108,
+  "comOdd": 1927,
+  "marcaramComOdd": 305,
+  "previstoModeloComOdd": 440.1134,
+  "implicitoBrutoComOdd": 623.5169,
   "apostasModeloAcimaDaOdd": {
-   "n": 49,
-   "retorno": -0.4888
+   "n": 50,
+   "retorno": -0.499
   },
   "faixas": [
    {
     "de": 0,
-    "n": 139,
-    "previsto": 0.0802,
-    "aconteceu": 0.0216
+    "n": 141,
+    "previsto": 0.0804,
+    "aconteceu": 0.0213
    },
    {
     "de": 0.1,
-    "n": 1301,
-    "previsto": 0.1588,
-    "aconteceu": 0.0922
+    "n": 1363,
+    "previsto": 0.1589,
+    "aconteceu": 0.0939
    },
    {
     "de": 0.2,
-    "n": 1294,
-    "previsto": 0.242,
-    "aconteceu": 0.1468
+    "n": 1359,
+    "previsto": 0.2421,
+    "aconteceu": 0.1457
    },
    {
     "de": 0.3,
-    "n": 464,
-    "previsto": 0.3385,
-    "aconteceu": 0.2155
+    "n": 478,
+    "previsto": 0.3387,
+    "aconteceu": 0.2113
    },
    {
     "de": 0.4,
-    "n": 111,
-    "previsto": 0.4367,
-    "aconteceu": 0.3514
+    "n": 118,
+    "previsto": 0.4369,
+    "aconteceu": 0.3559
    },
    {
     "de": 0.5,
@@ -112,52 +112,86 @@
  },
  "palpites": {
   "principal": {
-   "n": 358,
-   "acertos": 222,
-   "previsto": 0.6378,
-   "comOdd": 358,
-   "lucro": -27.08,
-   "oddMedia": 1.5135,
-   "retorno": -0.0756,
-   "retornoMelhorOdd": -0.075
+   "n": 375,
+   "acertos": 234,
+   "previsto": 0.6367,
+   "comOdd": 375,
+   "lucro": -26.26,
+   "oddMedia": 1.5159,
+   "retorno": -0.07,
+   "retornoMelhorOdd": -0.0694
   },
   "destaque": {
-   "n": 172,
-   "acertos": 114,
-   "previsto": 0.6981,
-   "comOdd": 172,
-   "lucro": -19.6,
-   "oddMedia": 1.3385,
-   "retorno": -0.114,
-   "retornoMelhorOdd": -0.114
+   "n": 179,
+   "acertos": 118,
+   "previsto": 0.6982,
+   "comOdd": 179,
+   "lucro": -21.23,
+   "oddMedia": 1.3384,
+   "retorno": -0.1186,
+   "retornoMelhorOdd": -0.1186
   },
   "oddMaior": {
-   "n": 186,
-   "acertos": 95,
-   "previsto": 0.4903,
-   "comOdd": 186,
-   "lucro": 0.39,
-   "oddMedia": 1.9997,
-   "retorno": 0.0021,
-   "retornoMelhorOdd": 0.0034
+   "n": 195,
+   "acertos": 100,
+   "previsto": 0.49,
+   "comOdd": 195,
+   "lucro": 1.06,
+   "oddMedia": 2.001,
+   "retorno": 0.0054,
+   "retornoMelhorOdd": 0.0067
   },
   "jogador": {
-   "n": 228,
-   "acertos": 47,
-   "previsto": 0.3203,
-   "comOdd": 228,
-   "lucro": -97.433,
-   "oddMedia": 3.2086,
-   "retorno": -0.4273,
-   "retornoMelhorOdd": -0.4273
+   "n": 234,
+   "acertos": 48,
+   "previsto": 0.3195,
+   "comOdd": 234,
+   "lucro": -100.183,
+   "oddMedia": 3.2024,
+   "retorno": -0.4281,
+   "retornoMelhorOdd": -0.4281
   }
  },
  "movimentoDoMercado": {
-  "n": 614,
-  "aFavorDoModelo": 390,
-  "medio": 0.0076
+  "n": 650,
+  "aFavorDoModelo": 419,
+  "medio": 0.0082
  },
  "dias": [
+  {
+   "dia": "2026-12-04",
+   "jogos": [
+    {
+     "id": "401874984",
+     "jogo": "Bologna × AS Roma",
+     "comp": "ita.1",
+     "inicio": "2026-12-04T19:45Z",
+     "pendente": true
+    },
+    {
+     "id": "401876378",
+     "jogo": "Toulouse × Paris Saint-Germain",
+     "comp": "fra.1",
+     "inicio": "2026-12-04T19:45Z",
+     "pendente": true
+    },
+    {
+     "id": "401882786",
+     "jogo": "Alavés × Espanyol",
+     "comp": "esp.1",
+     "inicio": "2026-12-04T20:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401884718",
+     "jogo": "Bayern Munich × SC Paderborn 07",
+     "comp": "ger.1",
+     "inicio": "2026-12-04T19:30Z",
+     "pendente": true
+    }
+   ],
+   "sugestoes": []
+  },
   {
    "dia": "2026-12-03",
    "jogos": [
@@ -179,140 +213,1032 @@
      "jogo": "Athletico-PR × São Paulo",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 1.741,
+       "casa": "DraftKings",
+       "chance": 0.5318,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Athletico-PR",
+      "p": 0.4842,
+      "pMercado": 0.6826,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7269,
+       "odd": 1.31,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Athletico-PR ou São Paulo)",
+       "p": 0.7383,
+       "odd": 1.19,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841339",
      "jogo": "Bahia × Atlético-MG",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Atlético-MG ou empate",
+       "odd": 1.86,
+       "casa": null,
+       "chance": 0.5179,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Bahia",
+      "p": 0.4727,
+      "pMercado": 0.4916,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Bahia ou Atlético-MG)",
+       "p": 0.7336,
+       "odd": 1.24,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841340",
      "jogo": "Cruzeiro × Internacional",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      3,
+      2
+     ],
+     "palpites": [],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Cruzeiro",
+      "p": 0.5686,
+      "pMercado": 0.4567,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Cruzeiro ou Internacional)",
+       "p": 0.7682,
+       "odd": 1.25,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7749,
+       "odd": 1.12,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841341",
      "jogo": "Flamengo × Chapecoense",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      0,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 2.31,
+       "casa": null,
+       "chance": 0.4181,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Flamengo",
+      "p": 0.8788,
+      "pMercado": 0.9227,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.7422,
+       "odd": 1.16,
+       "ok": 0
+      },
+      {
+       "rotulo": "Vitória Flamengo",
+       "p": 0.8788,
+       "odd": 1.07,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841342",
      "jogo": "Vasco da Gama × Vitória",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      3,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.53,
+       "casa": null,
+       "chance": 0.6427,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Vasco da Gama",
+      "p": 0.6138,
+      "pMercado": 0.6791,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6665,
+       "odd": 1.53,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Vasco da Gama ou Vitória)",
+       "p": 0.7838,
+       "odd": 1.16,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Vasco da Gama",
+       "p": 0.6138,
+       "odd": 1.44,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841343",
      "jogo": "Palmeiras × Coritiba",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.44,
+       "casa": null,
+       "chance": 0.646,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Palmeiras",
+      "p": 0.758,
+      "pMercado": 0.3559,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6321,
+       "odd": 1.44,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841344",
      "jogo": "Red Bull Bragantino × Fluminense",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.71,
+       "casa": null,
+       "chance": 0.543,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Escanteios: mais de 8,5",
+       "odd": 1.32,
+       "casa": null,
+       "chance": 0.7064,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Red Bull Bragantino",
+      "p": 0.4282,
+      "pMercado": 0.6131,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Red Bull Bragantino ou Fluminense)",
+       "p": 0.7348,
+       "odd": 1.21,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7385,
+       "odd": 1.17,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841345",
      "jogo": "Remo × Corinthians",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      0,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 1.8,
+       "casa": "DraftKings",
+       "chance": 0.5196,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.93,
+       "casa": null,
+       "chance": 0.5104,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Escanteios: mais de 8,5",
+       "odd": 1.31,
+       "casa": null,
+       "chance": 0.71,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Corinthians",
+      "p": 0.4061,
+      "pMercado": 0.5362,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Remo ou Corinthians)",
+       "p": 0.7321,
+       "odd": 1.28,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7347,
+       "odd": 1.3,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841346",
      "jogo": "Santos × Botafogo",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      4,
+      0
+     ],
+     "palpites": [],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Santos",
+      "p": 0.4688,
+      "pMercado": 0.5643,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Santos ou empate",
+       "p": 0.7188,
+       "odd": 1.21,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7754,
+       "odd": 1.13,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5638,
+       "odd": 1.54,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401841347",
      "jogo": "Grêmio × Mirassol",
      "comp": "bra.1",
      "inicio": "2026-12-03T00:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.81,
+       "casa": null,
+       "chance": 0.523,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 1.909,
+       "casa": "DraftKings",
+       "chance": 0.5034,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Grêmio",
+      "p": 0.4547,
+      "pMercado": 0.5279,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Grêmio ou empate",
+       "p": 0.7178,
+       "odd": 1.22,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7348,
+       "odd": 1.33,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401878750",
      "jogo": "Brentford × Arsenal",
      "comp": "eng.1",
      "inicio": "2026-12-02T20:15Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.7071,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória Arsenal",
+       "odd": 2,
+       "casa": "DraftKings",
+       "chance": 0.5091,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Brentford: menos de 1,5 gols",
+       "odd": 1.38,
+       "casa": null,
+       "chance": 0.7115,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Arsenal",
+      "p": 0.533,
+      "pMercado": 0.4853,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7147,
+       "odd": 1.35,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Brentford ou Arsenal)",
+       "p": 0.7545,
+       "odd": 1.29,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401878751",
      "jogo": "Aston Villa × Everton",
      "comp": "eng.1",
      "inicio": "2026-12-02T20:15Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.6979,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória Aston Villa",
+       "odd": 1.952,
+       "casa": "DraftKings",
+       "chance": 0.4999,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Aston Villa: mais de 4,5 escanteios",
+       "odd": 1.31,
+       "casa": null,
+       "chance": 0.7077,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Nicolas Jackson marca",
+       "odd": 2.4,
+       "chance": 0.3452,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Aston Villa",
+      "p": 0.5027,
+      "pMercado": 0.4972,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6977,
+       "odd": 1.36,
+       "ok": 1
+      },
+      {
+       "rotulo": "Aston Villa ou empate",
+       "p": 0.7501,
+       "odd": 1.25,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879217",
      "jogo": "Newcastle United × Manchester United",
      "comp": "eng.1",
      "inicio": "2026-12-02T20:15Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Newcastle United ou empate",
+       "odd": 1.444,
+       "casa": "Bet 365",
+       "chance": 0.669,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Mais de 3,5 gols",
+       "odd": 2.35,
+       "casa": "DraftKings",
+       "chance": 0.4119,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Escanteios: mais de 8,5",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.6845,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Harvey Barnes marca",
+       "odd": 3.25,
+       "chance": 0.256,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Newcastle United",
+      "p": 0.4549,
+      "pMercado": 0.4008,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Newcastle United ou empate",
+       "p": 0.6857,
+       "odd": 1.44,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.65,
+       "odd": 1.48,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6414,
+       "odd": 1.52,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879218",
      "jogo": "Manchester City × Leeds United",
      "comp": "eng.1",
      "inicio": "2026-12-02T19:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.46,
+       "casa": null,
+       "chance": 0.6407,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Leeds United: menos de 3,5 escanteios",
+       "odd": 1.31,
+       "casa": null,
+       "chance": 0.7078,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Jérémy Doku marca",
+       "odd": 4,
+       "chance": 0.2162,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Manchester City",
+      "p": 0.6774,
+      "pMercado": 0.5933,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.631,
+       "odd": 1.46,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Manchester City ou Leeds United)",
+       "p": 0.8094,
+       "odd": 1.22,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879219",
      "jogo": "Liverpool × Sunderland",
      "comp": "eng.1",
      "inicio": "2026-12-02T19:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.5,
+       "casa": null,
+       "chance": 0.6397,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 2.19,
+       "casa": null,
+       "chance": 0.4518,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Sunderland: menos de 3,5 escanteios",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.6862,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Alexander Isak marca",
+       "odd": 2.05,
+       "chance": 0.4022,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Liverpool",
+      "p": 0.7132,
+      "pMercado": 0.7692,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória Liverpool",
+       "p": 0.7132,
+       "odd": 1.28,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6494,
+       "odd": 1.5,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Liverpool ou Sunderland)",
+       "p": 0.8199,
+       "odd": 1.14,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879220",
      "jogo": "Hull City × Nottingham Forest",
      "comp": "eng.1",
      "inicio": "2026-12-02T19:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Nottingham Forest",
+       "odd": 1.909,
+       "casa": "DraftKings",
+       "chance": 0.525,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.94,
+       "casa": null,
+       "chance": 0.4961,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Liam Delap marca",
+       "odd": 3,
+       "chance": 0.2682,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Nottingham Forest",
+      "p": 0.5438,
+      "pMercado": 0.5062,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7281,
+       "odd": 1.26,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Hull City ou Nottingham Forest)",
+       "p": 0.7539,
+       "odd": 1.29,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879222",
      "jogo": "Chelsea × Crystal Palace",
      "comp": "eng.1",
      "inicio": "2026-12-02T19:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.5,
+       "casa": null,
+       "chance": 0.6312,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Pedro Neto marca",
+       "odd": 3.1,
+       "chance": 0.2605,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Chelsea",
+      "p": 0.6254,
+      "pMercado": 0.6002,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6289,
+       "odd": 1.5,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Chelsea",
+       "p": 0.6254,
+       "odd": 1.6,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Chelsea ou Crystal Palace)",
+       "p": 0.7986,
+       "odd": 1.18,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5827,
+       "odd": 1.58,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879223",
      "jogo": "AFC Bournemouth × Brighton & Hove Albion",
      "comp": "eng.1",
      "inicio": "2026-12-02T20:15Z",
-     "pendente": true
+     "placar": [
+      0,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.39,
+       "casa": null,
+       "chance": 0.667,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Brighton & Hove Albion ou empate",
+       "odd": 1.7,
+       "casa": "Bet 365",
+       "chance": 0.5573,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória AFC Bournemouth",
+      "p": 0.4382,
+      "pMercado": 0.4472,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "AFC Bournemouth ou empate",
+       "p": 0.6842,
+       "odd": 1.3,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6523,
+       "odd": 1.39,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5975,
+       "odd": 1.66,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401882698",
      "jogo": "Real Sociedad × Real Madrid",
      "comp": "esp.1",
      "inicio": "2026-12-02T18:00Z",
-     "pendente": true
+     "placar": [
+      0,
+      4
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.44,
+       "casa": null,
+       "chance": 0.6486,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Real Madrid",
+      "p": 0.5441,
+      "pMercado": 0.6864,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6387,
+       "odd": 1.44,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Real Sociedad ou Real Madrid)",
+       "p": 0.7838,
+       "odd": 1.13,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.851,
+       "odd": 1.05,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401882700",
      "jogo": "Barcelona × Atlético Madrid",
      "comp": "esp.1",
      "inicio": "2026-12-02T20:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 4,5 gols",
+       "odd": 1.4,
+       "casa": null,
+       "chance": 0.6845,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Barcelona",
+      "p": 0.671,
+      "pMercado": 0.6966,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 4,5 gols",
+       "p": 0.6911,
+       "odd": 1.4,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Barcelona",
+       "p": 0.671,
+       "odd": 1.41,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6308,
+       "odd": 1.52,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Barcelona ou Atlético Madrid)",
+       "p": 0.8241,
+       "odd": 1.14,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     }
    ],
    "sugestoes": []
