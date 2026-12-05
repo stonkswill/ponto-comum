@@ -1,50 +1,50 @@
 {
- "geradoEm": "2026-12-04T20:54:54.785Z",
- "jogos": 444,
+ "geradoEm": "2026-12-05T02:55:50.306Z",
+ "jogos": 448,
  "porFamilia": {
   "resultado": {
-   "n": 7972,
-   "llModelo": 0.4819,
-   "llMercado": 0.4664,
-   "nMercado": 7936,
-   "llModeloComMercado": 0.4801,
-   "brier": 0.1577,
+   "n": 8042,
+   "llModelo": 0.4812,
+   "llMercado": 0.4659,
+   "nMercado": 8006,
+   "llModeloComMercado": 0.4794,
+   "brier": 0.1575,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 10656,
-   "llModelo": 0.5328,
-   "llMercado": 0.5259,
-   "nMercado": 10608,
-   "llModeloComMercado": 0.5323,
-   "brier": 0.1783,
+   "n": 10752,
+   "llModelo": 0.5341,
+   "llMercado": 0.527,
+   "nMercado": 10704,
+   "llModeloComMercado": 0.5335,
+   "brier": 0.1787,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 6216,
-   "llModelo": 0.5962,
-   "llMercado": 0.5944,
-   "nMercado": 6188,
-   "llModeloComMercado": 0.5965,
-   "brier": 0.2055,
+   "n": 6272,
+   "llModelo": 0.5976,
+   "llMercado": 0.5958,
+   "nMercado": 6244,
+   "llModeloComMercado": 0.5978,
+   "brier": 0.206,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 10656,
-   "llModelo": 0.6268,
+   "n": 10752,
+   "llModelo": 0.628,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2179,
+   "brier": 0.2185,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 9768,
-   "llModelo": 0.5519,
+   "n": 9856,
+   "llModelo": 0.5517,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
@@ -54,22 +54,22 @@
   }
  },
  "leitura": {
-  "n": 1181,
-  "acertos": 843,
-  "esperado": 825.5931
+  "n": 1189,
+  "acertos": 848,
+  "esperado": 831.1702
  },
  "jogadores": {
-  "n": 3497,
-  "marcaram": 484,
-  "previsto": 787.7871,
-  "llModelo": 0.4106,
-  "comOdd": 1935,
-  "marcaramComOdd": 306,
-  "previstoModeloComOdd": 441.6208,
-  "implicitoBrutoComOdd": 625.8862,
+  "n": 3532,
+  "marcaram": 489,
+  "previsto": 796.8377,
+  "llModelo": 0.4107,
+  "comOdd": 1959,
+  "marcaramComOdd": 308,
+  "previstoModeloComOdd": 448.2644,
+  "implicitoBrutoComOdd": 635.0392,
   "apostasModeloAcimaDaOdd": {
-   "n": 50,
-   "retorno": -0.499
+   "n": 51,
+   "retorno": -0.5088
   },
   "faixas": [
    {
@@ -80,92 +80,176 @@
    },
    {
     "de": 0.1,
-    "n": 1367,
+    "n": 1382,
     "previsto": 0.1588,
-    "aconteceu": 0.0936
+    "aconteceu": 0.0933
    },
    {
     "de": 0.2,
-    "n": 1364,
+    "n": 1374,
     "previsto": 0.242,
-    "aconteceu": 0.1459
+    "aconteceu": 0.1456
    },
    {
     "de": 0.3,
-    "n": 479,
-    "previsto": 0.3387,
-    "aconteceu": 0.2109
+    "n": 485,
+    "previsto": 0.3388,
+    "aconteceu": 0.2124
    },
    {
     "de": 0.4,
-    "n": 118,
-    "previsto": 0.4369,
-    "aconteceu": 0.3559
+    "n": 119,
+    "previsto": 0.4368,
+    "aconteceu": 0.3529
    },
    {
     "de": 0.5,
-    "n": 28,
-    "previsto": 0.5537,
-    "aconteceu": 0.3929
+    "n": 31,
+    "previsto": 0.5579,
+    "aconteceu": 0.3871
    }
   ]
  },
  "palpites": {
   "principal": {
-   "n": 376,
-   "acertos": 235,
-   "previsto": 0.6364,
-   "comOdd": 376,
-   "lucro": -25.35,
-   "oddMedia": 1.5169,
-   "retorno": -0.0674,
-   "retornoMelhorOdd": -0.0668
+   "n": 379,
+   "acertos": 238,
+   "previsto": 0.6369,
+   "comOdd": 379,
+   "lucro": -24.21,
+   "oddMedia": 1.5159,
+   "retorno": -0.0639,
+   "retornoMelhorOdd": -0.0632
   },
   "destaque": {
-   "n": 179,
-   "acertos": 118,
-   "previsto": 0.6982,
-   "comOdd": 179,
-   "lucro": -21.23,
-   "oddMedia": 1.3384,
-   "retorno": -0.1186,
-   "retornoMelhorOdd": -0.1186
+   "n": 181,
+   "acertos": 119,
+   "previsto": 0.6986,
+   "comOdd": 181,
+   "lucro": -21.93,
+   "oddMedia": 1.3383,
+   "retorno": -0.1212,
+   "retornoMelhorOdd": -0.1212
   },
   "oddMaior": {
-   "n": 196,
-   "acertos": 101,
+   "n": 198,
+   "acertos": 102,
    "previsto": 0.4901,
-   "comOdd": 196,
-   "lucro": 1.97,
-   "oddMedia": 2.0005,
+   "comOdd": 198,
+   "lucro": 2,
+   "oddMedia": 1.9997,
    "retorno": 0.0101,
-   "retornoMelhorOdd": 0.0113
+   "retornoMelhorOdd": 0.0114
   },
   "jogador": {
-   "n": 235,
+   "n": 238,
    "acertos": 48,
-   "previsto": 0.3192,
-   "comOdd": 235,
-   "lucro": -101.183,
-   "oddMedia": 3.2058,
-   "retorno": -0.4306,
-   "retornoMelhorOdd": -0.4306
+   "previsto": 0.3201,
+   "comOdd": 238,
+   "lucro": -104.183,
+   "oddMedia": 3.2086,
+   "retorno": -0.4377,
+   "retornoMelhorOdd": -0.4377
   }
  },
  "movimentoDoMercado": {
-  "n": 652,
-  "aFavorDoModelo": 421,
-  "medio": 0.0082
+  "n": 659,
+  "aFavorDoModelo": 424,
+  "medio": 0.008
  },
  "dias": [
   {
    "dia": "2026-12-06",
    "jogos": [
     {
+     "id": "401875006",
+     "jogo": "Juventus × Udinese",
+     "comp": "ita.1",
+     "inicio": "2026-12-06T17:00Z",
+     "pendente": true
+    },
+    {
      "id": "401875017",
      "jogo": "Genoa × Torino",
      "comp": "ita.1",
      "inicio": "2026-12-06T11:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401875029",
+     "jogo": "Lazio × Atalanta",
+     "comp": "ita.1",
+     "inicio": "2026-12-06T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401876377",
+     "jogo": "Troyes × Lyon",
+     "comp": "fra.1",
+     "inicio": "2026-12-06T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401876380",
+     "jogo": "Stade Rennais × Brest",
+     "comp": "fra.1",
+     "inicio": "2026-12-06T16:15Z",
+     "pendente": true
+    },
+    {
+     "id": "401878748",
+     "jogo": "Newcastle United × Sunderland",
+     "comp": "eng.1",
+     "inicio": "2026-12-06T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401879209",
+     "jogo": "Tottenham Hotspur × Arsenal",
+     "comp": "eng.1",
+     "inicio": "2026-12-06T16:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401879212",
+     "jogo": "Everton × Fulham",
+     "comp": "eng.1",
+     "inicio": "2026-12-06T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401882781",
+     "jogo": "Osasuna × Elche",
+     "comp": "esp.1",
+     "inicio": "2026-12-06T13:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401882782",
+     "jogo": "Getafe × Valencia",
+     "comp": "esp.1",
+     "inicio": "2026-12-06T17:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401882785",
+     "jogo": "Athletic Club × Real Madrid",
+     "comp": "esp.1",
+     "inicio": "2026-12-06T15:15Z",
+     "pendente": true
+    },
+    {
+     "id": "401884710",
+     "jogo": "SV Elversberg × VfB Stuttgart",
+     "comp": "ger.1",
+     "inicio": "2026-12-06T16:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401884711",
+     "jogo": "Schalke 04 × Borussia Dortmund",
+     "comp": "ger.1",
+     "inicio": "2026-12-06T14:30Z",
      "pendente": true
     }
    ],
@@ -360,28 +444,212 @@
      "jogo": "Bologna × AS Roma",
      "comp": "ita.1",
      "inicio": "2026-12-04T19:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.7195,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.81,
+       "casa": null,
+       "chance": 0.5265,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Samuel Mbangula marca",
+       "odd": 5.5,
+       "chance": 0.2524,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória AS Roma",
+      "p": 0.4091,
+      "pMercado": 0.5471,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Bologna ou AS Roma)",
+       "p": 0.7327,
+       "odd": 1.25,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7348,
+       "odd": 1.35,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401876378",
      "jogo": "Toulouse × Paris Saint-Germain",
      "comp": "fra.1",
      "inicio": "2026-12-04T19:45Z",
-     "pendente": true
+     "placar": [
+      0,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Paris Saint-Germain",
+       "odd": 1.42,
+       "casa": "Bet 365",
+       "chance": 0.6758,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Casper Tengstedt marca",
+       "odd": 3.5,
+       "chance": 0.2353,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Paris Saint-Germain",
+      "p": 0.6607,
+      "pMercado": 0.6908,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória Paris Saint-Germain",
+       "p": 0.6607,
+       "odd": 1.42,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6213,
+       "odd": 1.38,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Toulouse ou Paris Saint-Germain)",
+       "p": 0.808,
+       "odd": 1.17,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5547,
+       "odd": 1.6,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401882786",
      "jogo": "Alavés × Espanyol",
      "comp": "esp.1",
      "inicio": "2026-12-04T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 1,5 gols",
+       "odd": 1.37,
+       "casa": null,
+       "chance": 0.7053,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 2.03,
+       "casa": null,
+       "chance": 0.4694,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Alavés: mais de 1,5 cartões",
+       "odd": 1.3,
+       "casa": null,
+       "chance": 0.7169,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Alavés",
+      "p": 0.5486,
+      "pMercado": 0.4976,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7166,
+       "odd": 1.37,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Alavés ou Espanyol)",
+       "p": 0.7483,
+       "odd": 1.31,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401884718",
      "jogo": "Bayern Munich × SC Paderborn 07",
      "comp": "ger.1",
      "inicio": "2026-12-04T19:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "destaque",
+       "rotulo": "2º tempo: mais de 1,5 gols",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.742,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Harry Kane marca",
+       "odd": 1.2857142857142856,
+       "chance": 0.6786,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Bayern Munich",
+      "p": 0.9416,
+      "pMercado": 0.8637,
+      "ok": 1
+     },
+     "leitura": [],
+     "filtro": true
     }
    ],
    "sugestoes": []
