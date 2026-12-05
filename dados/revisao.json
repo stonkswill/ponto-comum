@@ -1,166 +1,173 @@
 {
- "geradoEm": "2026-12-05T02:55:50.306Z",
- "jogos": 448,
+ "geradoEm": "2026-12-05T18:48:06.067Z",
+ "jogos": 462,
  "porFamilia": {
   "resultado": {
-   "n": 8042,
-   "llModelo": 0.4812,
-   "llMercado": 0.4659,
-   "nMercado": 8006,
-   "llModeloComMercado": 0.4794,
-   "brier": 0.1575,
+   "n": 8294,
+   "llModelo": 0.4845,
+   "llMercado": 0.4702,
+   "nMercado": 8258,
+   "llModeloComMercado": 0.4827,
+   "brier": 0.1586,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 10752,
-   "llModelo": 0.5341,
-   "llMercado": 0.527,
-   "nMercado": 10704,
-   "llModeloComMercado": 0.5335,
-   "brier": 0.1787,
+   "n": 11088,
+   "llModelo": 0.5329,
+   "llMercado": 0.5263,
+   "nMercado": 11040,
+   "llModeloComMercado": 0.5324,
+   "brier": 0.1782,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 6272,
-   "llModelo": 0.5976,
-   "llMercado": 0.5958,
-   "nMercado": 6244,
-   "llModeloComMercado": 0.5978,
-   "brier": 0.206,
+   "n": 6468,
+   "llModelo": 0.5962,
+   "llMercado": 0.5945,
+   "nMercado": 6440,
+   "llModeloComMercado": 0.5964,
+   "brier": 0.2054,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 10752,
-   "llModelo": 0.628,
+   "n": 11088,
+   "llModelo": 0.6258,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2185,
+   "brier": 0.2176,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 9856,
-   "llModelo": 0.5517,
+   "n": 10164,
+   "llModelo": 0.553,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1865,
+   "brier": 0.187,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1189,
-  "acertos": 848,
-  "esperado": 831.1702
+  "n": 1232,
+  "acertos": 883,
+  "esperado": 860.9991
  },
  "jogadores": {
-  "n": 3532,
-  "marcaram": 489,
-  "previsto": 796.8377,
-  "llModelo": 0.4107,
-  "comOdd": 1959,
-  "marcaramComOdd": 308,
-  "previstoModeloComOdd": 448.2644,
-  "implicitoBrutoComOdd": 635.0392,
+  "n": 3656,
+  "marcaram": 507,
+  "previsto": 826.8976,
+  "llModelo": 0.4118,
+  "comOdd": 2050,
+  "marcaramComOdd": 321,
+  "previstoModeloComOdd": 469.6786,
+  "implicitoBrutoComOdd": 664.8124,
   "apostasModeloAcimaDaOdd": {
-   "n": 51,
-   "retorno": -0.5088
+   "n": 53,
+   "retorno": -0.5274
   },
   "faixas": [
    {
     "de": 0,
-    "n": 141,
-    "previsto": 0.0804,
-    "aconteceu": 0.0213
+    "n": 143,
+    "previsto": 0.0806,
+    "aconteceu": 0.021
    },
    {
     "de": 0.1,
-    "n": 1382,
-    "previsto": 0.1588,
-    "aconteceu": 0.0933
+    "n": 1425,
+    "previsto": 0.1586,
+    "aconteceu": 0.094
    },
    {
     "de": 0.2,
-    "n": 1374,
+    "n": 1421,
     "previsto": 0.242,
-    "aconteceu": 0.1456
+    "aconteceu": 0.1464
    },
    {
     "de": 0.3,
-    "n": 485,
-    "previsto": 0.3388,
-    "aconteceu": 0.2124
+    "n": 510,
+    "previsto": 0.3393,
+    "aconteceu": 0.2078
    },
    {
     "de": 0.4,
-    "n": 119,
-    "previsto": 0.4368,
-    "aconteceu": 0.3529
+    "n": 125,
+    "previsto": 0.4365,
+    "aconteceu": 0.344
    },
    {
     "de": 0.5,
-    "n": 31,
-    "previsto": 0.5579,
-    "aconteceu": 0.3871
+    "n": 32,
+    "previsto": 0.5571,
+    "aconteceu": 0.4063
    }
   ]
  },
  "palpites": {
   "principal": {
-   "n": 379,
-   "acertos": 238,
-   "previsto": 0.6369,
-   "comOdd": 379,
-   "lucro": -24.21,
-   "oddMedia": 1.5159,
-   "retorno": -0.0639,
-   "retornoMelhorOdd": -0.0632
+   "n": 391,
+   "acertos": 244,
+   "previsto": 0.6373,
+   "comOdd": 391,
+   "lucro": -27.58,
+   "oddMedia": 1.5142,
+   "retorno": -0.0705,
+   "retornoMelhorOdd": -0.0699
   },
   "destaque": {
-   "n": 181,
-   "acertos": 119,
+   "n": 191,
+   "acertos": 125,
    "previsto": 0.6986,
-   "comOdd": 181,
-   "lucro": -21.93,
-   "oddMedia": 1.3383,
-   "retorno": -0.1212,
-   "retornoMelhorOdd": -0.1212
+   "comOdd": 191,
+   "lucro": -23.84,
+   "oddMedia": 1.3382,
+   "retorno": -0.1248,
+   "retornoMelhorOdd": -0.1248
   },
   "oddMaior": {
-   "n": 198,
-   "acertos": 102,
-   "previsto": 0.4901,
-   "comOdd": 198,
-   "lucro": 2,
-   "oddMedia": 1.9997,
-   "retorno": 0.0101,
-   "retornoMelhorOdd": 0.0114
+   "n": 205,
+   "acertos": 108,
+   "previsto": 0.4905,
+   "comOdd": 205,
+   "lucro": 6.71,
+   "oddMedia": 1.9975,
+   "retorno": 0.0327,
+   "retornoMelhorOdd": 0.034
   },
   "jogador": {
-   "n": 238,
-   "acertos": 48,
-   "previsto": 0.3201,
-   "comOdd": 238,
-   "lucro": -104.183,
-   "oddMedia": 3.2086,
-   "retorno": -0.4377,
-   "retornoMelhorOdd": -0.4377
+   "n": 250,
+   "acertos": 52,
+   "previsto": 0.3216,
+   "comOdd": 250,
+   "lucro": -106.2496,
+   "oddMedia": 3.1894,
+   "retorno": -0.425,
+   "retornoMelhorOdd": -0.425
   }
  },
  "movimentoDoMercado": {
-  "n": 659,
-  "aFavorDoModelo": 424,
-  "medio": 0.008
+  "n": 681,
+  "aFavorDoModelo": 436,
+  "medio": 0.0078
  },
  "dias": [
   {
    "dia": "2026-12-06",
    "jogos": [
+    {
+     "id": "401874995",
+     "jogo": "AC Milan × Parma",
+     "comp": "ita.1",
+     "inicio": "2026-12-06T19:45Z",
+     "pendente": true
+    },
     {
      "id": "401875006",
      "jogo": "Juventus × Udinese",
@@ -197,6 +204,13 @@
      "pendente": true
     },
     {
+     "id": "401876383",
+     "jogo": "Marseille × Nice",
+     "comp": "fra.1",
+     "inicio": "2026-12-06T19:45Z",
+     "pendente": true
+    },
+    {
      "id": "401878748",
      "jogo": "Newcastle United × Sunderland",
      "comp": "eng.1",
@@ -229,6 +243,13 @@
      "jogo": "Getafe × Valencia",
      "comp": "esp.1",
      "inicio": "2026-12-06T17:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401882784",
+     "jogo": "Atlético Madrid × Real Betis",
+     "comp": "esp.1",
+     "inicio": "2026-12-06T20:00Z",
      "pendente": true
     },
     {
@@ -270,7 +291,57 @@
      "jogo": "Monza × Como",
      "comp": "ita.1",
      "inicio": "2026-12-05T14:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.73,
+       "casa": null,
+       "chance": 0.5409,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Monza: menos de 4,5 escanteios",
+       "odd": 1.32,
+       "casa": null,
+       "chance": 0.7028,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Gustavo Varela marca",
+       "odd": 3.4,
+       "chance": 0.2521,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Como",
+      "p": 0.5817,
+      "pMercado": 0.6908,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Monza ou Como)",
+       "p": 0.7737,
+       "odd": 1.18,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7836,
+       "odd": 1.13,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401875023",
@@ -305,7 +376,71 @@
      "jogo": "Lille × AJ Auxerre",
      "comp": "fra.1",
      "inicio": "2026-12-05T16:15Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Lille",
+       "odd": 1.435,
+       "casa": "DraftKings",
+       "chance": 0.6615,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.833,
+       "casa": "DraftKings",
+       "chance": 0.517,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Lille: mais de 4,5 escanteios",
+       "odd": 1.32,
+       "casa": null,
+       "chance": 0.7067,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Ayase Ueda marca",
+       "odd": 2,
+       "chance": 0.4131,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Lille",
+      "p": 0.6392,
+      "pMercado": 0.6838,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7032,
+       "odd": 1.34,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Lille",
+       "p": 0.6392,
+       "odd": 1.42,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Lille ou AJ Auxerre)",
+       "p": 0.7851,
+       "odd": 1.18,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401876385",
@@ -326,21 +461,187 @@
      "jogo": "Manchester United × Coventry City",
      "comp": "eng.1",
      "inicio": "2026-12-05T15:00Z",
-     "pendente": true
+     "placar": [
+      3,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.44,
+       "casa": null,
+       "chance": 0.6669,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Manchester United: mais de 1,5 gols",
+       "odd": 1.44,
+       "casa": null,
+       "chance": 0.6839,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Bryan Mbeumo marca",
+       "odd": 2.1,
+       "chance": 0.3834,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Manchester United",
+      "p": 0.697,
+      "pMercado": 0.6226,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória Manchester United",
+       "p": 0.697,
+       "odd": 1.56,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6757,
+       "odd": 1.44,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5799,
+       "odd": 1.56,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Manchester United ou Coventry City)",
+       "p": 0.8276,
+       "odd": 1.18,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879211",
      "jogo": "Leeds United × Ipswich Town",
      "comp": "eng.1",
      "inicio": "2026-12-05T15:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Leeds United",
+       "odd": 1.444,
+       "casa": "DraftKings",
+       "chance": 0.6563,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.93,
+       "casa": null,
+       "chance": 0.511,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Sean Longstaff marca",
+       "odd": 5.5,
+       "chance": 0.2304,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Leeds United",
+      "p": 0.6347,
+      "pMercado": 0.6779,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6484,
+       "odd": 1.44,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Leeds United",
+       "p": 0.6347,
+       "odd": 1.43,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Leeds United ou Ipswich Town)",
+       "p": 0.7929,
+       "odd": 1.18,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879213",
      "jogo": "Chelsea × Liverpool",
      "comp": "eng.1",
      "inicio": "2026-12-05T12:30Z",
-     "pendente": true
+     "placar": [
+      3,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.47,
+       "casa": null,
+       "chance": 0.6447,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Emmanuel Emegha marca",
+       "odd": 3,
+       "chance": 0.3388,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Chelsea",
+      "p": 0.4091,
+      "pMercado": 0.2829,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6453,
+       "odd": 1.47,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Chelsea ou Liverpool)",
+       "p": 0.7639,
+       "odd": 1.25,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6293,
+       "odd": 1.48,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879214",
@@ -354,14 +655,96 @@
      "jogo": "Aston Villa × Crystal Palace",
      "comp": "eng.1",
      "inicio": "2026-12-05T15:00Z",
-     "pendente": true
+     "placar": [
+      3,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.5,
+       "casa": null,
+       "chance": 0.6412,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Ismaïla Sarr marca",
+       "odd": 3.75,
+       "chance": 0.2157,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Aston Villa",
+      "p": 0.535,
+      "pMercado": 0.5864,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.651,
+       "odd": 1.5,
+       "ok": 0
+      },
+      {
+       "rotulo": "Aston Villa ou empate",
+       "p": 0.7673,
+       "odd": 1.17,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.575,
+       "odd": 1.66,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879216",
      "jogo": "AFC Bournemouth × Hull City",
      "comp": "eng.1",
      "inicio": "2026-12-05T15:00Z",
-     "pendente": true
+     "placar": [
+      0,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "jogador",
+       "rotulo": "Marcus Tavernier marca",
+       "odd": 2.6,
+       "chance": 0.3966,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória AFC Bournemouth",
+      "p": 0.8008,
+      "pMercado": 0.7138,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 4,5 gols",
+       "p": 0.7423,
+       "odd": 1.16,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (AFC Bournemouth ou Hull City)",
+       "p": 0.8677,
+       "odd": 1.17,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401882777",
@@ -375,14 +758,112 @@
      "jogo": "Rayo Vallecano × Levante",
      "comp": "esp.1",
      "inicio": "2026-12-05T15:15Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.38,
+       "casa": null,
+       "chance": 0.682,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória Rayo Vallecano",
+       "odd": 1.8,
+       "casa": "DraftKings",
+       "chance": 0.5624,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Cartões: mais de 3,5",
+       "odd": 1.3,
+       "casa": null,
+       "chance": 0.7131,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Rayo Vallecano",
+      "p": 0.5831,
+      "pMercado": 0.5417,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6759,
+       "odd": 1.38,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Rayo Vallecano ou Levante)",
+       "p": 0.7739,
+       "odd": 1.26,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Rayo Vallecano",
+       "p": 0.5831,
+       "odd": 1.8,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401882780",
      "jogo": "Racing Santander × Deportivo",
      "comp": "esp.1",
      "inicio": "2026-12-05T13:00Z",
-     "pendente": true
+     "placar": [
+      1,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "destaque",
+       "rotulo": "Racing Santander: mais de 1,5 cartões",
+       "odd": 1.33,
+       "casa": null,
+       "chance": 0.701,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Racing Santander",
+      "p": 0.4986,
+      "pMercado": 0.4077,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Racing Santander ou Deportivo)",
+       "p": 0.7571,
+       "odd": 1.27,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7855,
+       "odd": 1.13,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5682,
+       "odd": 1.47,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401882783",
@@ -396,14 +877,142 @@
      "jogo": "1. FC Union Berlin × Hamburg SV",
      "comp": "ger.1",
      "inicio": "2026-12-05T14:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "1. FC Union Berlin ou empate",
+       "odd": 1.364,
+       "casa": "Bet 365",
+       "chance": 0.6851,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.71,
+       "casa": null,
+       "chance": 0.5629,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Cartões: mais de 3,5",
+       "odd": 1.31,
+       "casa": null,
+       "chance": 0.7089,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Marin Ljubicic marca",
+       "odd": 3.1,
+       "chance": 0.2607,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória 1. FC Union Berlin",
+      "p": 0.4509,
+      "pMercado": 0.3909,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "1. FC Union Berlin ou empate",
+       "p": 0.7016,
+       "odd": 1.36,
+       "ok": 0
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6804,
+       "odd": 1.33,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5725,
+       "odd": 1.71,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401884713",
      "jogo": "FC Augsburg × FC Cologne",
      "comp": "ger.1",
      "inicio": "2026-12-05T14:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.42,
+       "casa": null,
+       "chance": 0.6464,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória FC Augsburg",
+       "odd": 2,
+       "casa": "Bet 365",
+       "chance": 0.4883,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Escanteios: mais de 8,5",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.6825,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Michael Gregoritsch marca",
+       "odd": 2.375,
+       "chance": 0.4106,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória FC Augsburg",
+      "p": 0.4917,
+      "pMercado": 0.4849,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "FC Augsburg ou empate",
+       "p": 0.7228,
+       "odd": 1.33,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6245,
+       "odd": 1.42,
+       "ok": 0
+      },
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6182,
+       "odd": 1.41,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401884714",
@@ -417,21 +1026,217 @@
      "jogo": "SC Freiburg × TSG Hoffenheim",
      "comp": "ger.1",
      "inicio": "2026-12-05T14:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.51,
+       "casa": null,
+       "chance": 0.6172,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "TSG Hoffenheim ou empate",
+       "odd": 1.909,
+       "casa": "Bet 365",
+       "chance": 0.4925,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Escanteios: mais de 7,5",
+       "odd": 1.3,
+       "casa": null,
+       "chance": 0.7165,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Igor Matanovic marca",
+       "odd": 2.25,
+       "chance": 0.3969,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória SC Freiburg",
+      "p": 0.4872,
+      "pMercado": 0.5277,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "SC Freiburg ou empate",
+       "p": 0.7232,
+       "odd": 1.25,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6283,
+       "odd": 1.63,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6072,
+       "odd": 1.51,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401884716",
      "jogo": "Bayer Leverkusen × Borussia Mönchengladbach",
      "comp": "ger.1",
      "inicio": "2026-12-05T14:30Z",
-     "pendente": true
+     "placar": [
+      3,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 4,5 gols",
+       "odd": 1.45,
+       "casa": null,
+       "chance": 0.6739,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Bayer Leverkusen: mais de 5,5 escanteios",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.6874,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Patrik Schick marca",
+       "odd": 1.5333333333333332,
+       "chance": 0.5325,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Bayer Leverkusen",
+      "p": 0.747,
+      "pMercado": 0.7601,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 4,5 gols",
+       "p": 0.6949,
+       "odd": 1.45,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Bayer Leverkusen",
+       "p": 0.747,
+       "odd": 1.29,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5702,
+       "odd": 1.59,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Bayer Leverkusen ou Borussia Mönchengladbach)",
+       "p": 0.8498,
+       "odd": 1.11,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401884717",
      "jogo": "RB Leipzig × Mainz",
      "comp": "ger.1",
      "inicio": "2026-12-05T14:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 4,5 gols",
+       "odd": 1.42,
+       "casa": null,
+       "chance": 0.6917,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Mainz ou empate",
+       "odd": 2.375,
+       "casa": "Bet 365",
+       "chance": 0.3706,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "RB Leipzig: mais de 1,5 gols",
+       "odd": 1.33,
+       "casa": null,
+       "chance": 0.6963,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Christopher Nkunku marca",
+       "odd": 2.1,
+       "chance": 0.4031,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória RB Leipzig",
+      "p": 0.6271,
+      "pMercado": 0.6317,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6902,
+       "odd": 1.3,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.636,
+       "odd": 1.42,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória RB Leipzig",
+       "p": 0.6271,
+       "odd": 1.54,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (RB Leipzig ou Mainz)",
+       "p": 0.8085,
+       "odd": 1.18,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     }
    ],
    "sugestoes": []
