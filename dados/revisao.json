@@ -1,106 +1,106 @@
 {
- "geradoEm": "2026-12-06T18:44:53.614Z",
- "jogos": 484,
+ "geradoEm": "2026-12-07T02:35:51.198Z",
+ "jogos": 489,
  "porFamilia": {
   "resultado": {
-   "n": 8690,
-   "llModelo": 0.4851,
-   "llMercado": 0.4717,
-   "nMercado": 8654,
-   "llModeloComMercado": 0.4834,
-   "brier": 0.1589,
+   "n": 8780,
+   "llModelo": 0.4855,
+   "llMercado": 0.4725,
+   "nMercado": 8744,
+   "llModeloComMercado": 0.4838,
+   "brier": 0.159,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 11616,
-   "llModelo": 0.5335,
-   "llMercado": 0.5269,
-   "nMercado": 11568,
-   "llModeloComMercado": 0.533,
-   "brier": 0.1785,
+   "n": 11736,
+   "llModelo": 0.5345,
+   "llMercado": 0.5279,
+   "nMercado": 11688,
+   "llModeloComMercado": 0.534,
+   "brier": 0.1789,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 6776,
-   "llModelo": 0.5977,
-   "llMercado": 0.5962,
-   "nMercado": 6748,
-   "llModeloComMercado": 0.5979,
-   "brier": 0.2061,
+   "n": 6846,
+   "llModelo": 0.5969,
+   "llMercado": 0.5953,
+   "nMercado": 6818,
+   "llModeloComMercado": 0.5971,
+   "brier": 0.2058,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 11616,
-   "llModelo": 0.6259,
+   "n": 11736,
+   "llModelo": 0.6247,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2176,
+   "brier": 0.217,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 10648,
-   "llModelo": 0.5512,
+   "n": 10758,
+   "llModelo": 0.5511,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1863,
+   "brier": 0.1862,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1290,
-  "acertos": 923,
-  "esperado": 902.0872
+  "n": 1305,
+  "acertos": 933,
+  "esperado": 912.4587
  },
  "jogadores": {
-  "n": 3830,
-  "marcaram": 532,
-  "previsto": 867.0821,
-  "llModelo": 0.4119,
-  "comOdd": 2174,
-  "marcaramComOdd": 340,
-  "previstoModeloComOdd": 498.14,
-  "implicitoBrutoComOdd": 705.9291,
+  "n": 3872,
+  "marcaram": 539,
+  "previsto": 876.4562,
+  "llModelo": 0.4124,
+  "comOdd": 2196,
+  "marcaramComOdd": 342,
+  "previstoModeloComOdd": 503.2955,
+  "implicitoBrutoComOdd": 713.0297,
   "apostasModeloAcimaDaOdd": {
-   "n": 53,
-   "retorno": -0.5274
+   "n": 54,
+   "retorno": -0.5361
   },
   "faixas": [
    {
     "de": 0,
-    "n": 147,
-    "previsto": 0.0807,
-    "aconteceu": 0.0272
+    "n": 151,
+    "previsto": 0.0809,
+    "aconteceu": 0.0265
    },
    {
     "de": 0.1,
-    "n": 1502,
+    "n": 1519,
     "previsto": 0.1588,
-    "aconteceu": 0.0945
+    "aconteceu": 0.0955
    },
    {
     "de": 0.2,
-    "n": 1481,
+    "n": 1490,
     "previsto": 0.2421,
-    "aconteceu": 0.1438
+    "aconteceu": 0.1436
    },
    {
     "de": 0.3,
-    "n": 529,
+    "n": 539,
     "previsto": 0.3395,
-    "aconteceu": 0.2117
+    "aconteceu": 0.2134
    },
    {
     "de": 0.4,
-    "n": 138,
-    "previsto": 0.4362,
-    "aconteceu": 0.3406
+    "n": 140,
+    "previsto": 0.4358,
+    "aconteceu": 0.3357
    },
    {
     "de": 0.5,
@@ -112,52 +112,72 @@
  },
  "palpites": {
   "principal": {
-   "n": 410,
-   "acertos": 255,
-   "previsto": 0.6361,
-   "comOdd": 410,
-   "lucro": -28.82,
-   "oddMedia": 1.5184,
-   "retorno": -0.0703,
-   "retornoMelhorOdd": -0.0697
+   "n": 415,
+   "acertos": 258,
+   "previsto": 0.6363,
+   "comOdd": 415,
+   "lucro": -29.51,
+   "oddMedia": 1.518,
+   "retorno": -0.0711,
+   "retornoMelhorOdd": -0.0705
   },
   "destaque": {
-   "n": 202,
-   "acertos": 134,
+   "n": 205,
+   "acertos": 135,
    "previsto": 0.6993,
-   "comOdd": 202,
-   "lucro": -22.96,
+   "comOdd": 205,
+   "lucro": -24.62,
    "oddMedia": 1.3372,
-   "retorno": -0.1137,
-   "retornoMelhorOdd": -0.1137
+   "retorno": -0.1201,
+   "retornoMelhorOdd": -0.1201
   },
   "oddMaior": {
-   "n": 216,
-   "acertos": 112,
-   "previsto": 0.4904,
-   "comOdd": 216,
-   "lucro": 4.16,
-   "oddMedia": 1.9982,
-   "retorno": 0.0193,
-   "retornoMelhorOdd": 0.0207
+   "n": 219,
+   "acertos": 114,
+   "previsto": 0.4905,
+   "comOdd": 219,
+   "lucro": 4.74,
+   "oddMedia": 1.9981,
+   "retorno": 0.0216,
+   "retornoMelhorOdd": 0.0231
   },
   "jogador": {
-   "n": 264,
+   "n": 267,
    "acertos": 54,
-   "previsto": 0.3217,
-   "comOdd": 264,
-   "lucro": -115.4996,
-   "oddMedia": 3.1813,
-   "retorno": -0.4375,
-   "retornoMelhorOdd": -0.4375
+   "previsto": 0.3222,
+   "comOdd": 267,
+   "lucro": -118.4996,
+   "oddMedia": 3.1749,
+   "retorno": -0.4438,
+   "retornoMelhorOdd": -0.4438
   }
  },
  "movimentoDoMercado": {
-  "n": 706,
+  "n": 709,
   "aFavorDoModelo": 453,
   "medio": 0.0078
  },
  "dias": [
+  {
+   "dia": "2026-12-08",
+   "jogos": [
+    {
+     "id": "401915290",
+     "jogo": "Viking FK × Feyenoord Rotterdam",
+     "comp": "uefa.champions",
+     "inicio": "2026-12-08T17:45Z",
+     "pendente": true
+    },
+    {
+     "id": "401915372",
+     "jogo": "Villarreal × Sabah FK",
+     "comp": "uefa.champions",
+     "inicio": "2026-12-08T17:45Z",
+     "pendente": true
+    }
+   ],
+   "sugestoes": []
+  },
   {
    "dia": "2026-12-07",
    "jogos": [
@@ -193,14 +213,134 @@
      "jogo": "AC Milan × Parma",
      "comp": "ita.1",
      "inicio": "2026-12-06T19:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.48,
+       "casa": null,
+       "chance": 0.6335,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "AC Milan: mais de 1,5 gols",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.6942,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Alphadjo Cissè marca",
+       "odd": 2.25,
+       "chance": 0.4125,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória AC Milan",
+      "p": 0.7485,
+      "pMercado": 0.778,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória AC Milan",
+       "p": 0.7485,
+       "odd": 1.26,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6245,
+       "odd": 1.48,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (AC Milan ou Parma)",
+       "p": 0.8374,
+       "odd": 1.14,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401875006",
      "jogo": "Juventus × Udinese",
      "comp": "ita.1",
      "inicio": "2026-12-06T17:00Z",
-     "pendente": true
+     "placar": [
+      4,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Juventus",
+       "odd": 1.42,
+       "casa": "Bet 365",
+       "chance": 0.6951,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.825,
+       "casa": "Bet 365",
+       "chance": 0.5396,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Escanteios: mais de 8,5",
+       "odd": 1.34,
+       "casa": null,
+       "chance": 0.6933,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Nico González marca",
+       "odd": 3.2,
+       "chance": 0.2818,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Juventus",
+      "p": 0.707,
+      "pMercado": 0.6831,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória Juventus",
+       "p": 0.707,
+       "odd": 1.42,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6707,
+       "odd": 1.36,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Juventus ou Udinese)",
+       "p": 0.8145,
+       "odd": 1.18,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401875017",
@@ -433,7 +573,55 @@
      "jogo": "Marseille × Nice",
      "comp": "fra.1",
      "inicio": "2026-12-06T19:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.62,
+       "casa": null,
+       "chance": 0.5947,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Amine Gouiri marca",
+       "odd": 2.375,
+       "chance": 0.4008,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Marseille",
+      "p": 0.6025,
+      "pMercado": 0.4694,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6387,
+       "odd": 1.65,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Marseille ou Nice)",
+       "p": 0.7941,
+       "odd": 1.29,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6028,
+       "odd": 1.62,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401878748",
@@ -668,14 +856,120 @@
      "jogo": "Getafe × Valencia",
      "comp": "esp.1",
      "inicio": "2026-12-06T17:30Z",
-     "pendente": true
+     "placar": [
+      0,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Sem empate (Getafe ou Valencia)",
+       "odd": 1.41,
+       "casa": null,
+       "chance": 0.6862,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 2.39,
+       "casa": null,
+       "chance": 0.4166,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Getafe",
+      "p": 0.3789,
+      "pMercado": 0.3606,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Getafe ou Valencia)",
+       "p": 0.7006,
+       "odd": 1.41,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.6377,
+       "odd": 1.59,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401882784",
      "jogo": "Atlético Madrid × Real Betis",
      "comp": "esp.1",
      "inicio": "2026-12-06T20:00Z",
-     "pendente": true
+     "placar": [
+      5,
+      6
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Atlético Madrid",
+       "odd": 1.513,
+       "casa": "DraftKings",
+       "chance": 0.6319,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.77,
+       "casa": null,
+       "chance": 0.5468,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Atlético Madrid: mais de 1,5 cartões",
+       "odd": 1.31,
+       "casa": null,
+       "chance": 0.7099,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Atlético Madrid",
+      "p": 0.6182,
+      "pMercado": 0.6455,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6258,
+       "odd": 1.49,
+       "ok": 0
+      },
+      {
+       "rotulo": "Vitória Atlético Madrid",
+       "p": 0.6182,
+       "odd": 1.51,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Atlético Madrid ou Real Betis)",
+       "p": 0.7917,
+       "odd": 1.19,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5593,
+       "odd": 1.77,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401882785",
