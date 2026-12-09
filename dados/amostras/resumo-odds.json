@@ -1,5 +1,5 @@
 {
- "jogo": "Viking FK × Feyenoord Rotterdam",
+ "jogo": "Slovan Bratislava × Shakhtar Donetsk",
  "comp": "uefa.champions",
  "odds": [
   {
@@ -22,25 +22,25 @@
      }
     ]
    },
-   "details": "VFK +115",
-   "overUnder": 3.5,
-   "spread": -0.5,
-   "overOdds": -125,
-   "underOdds": 100,
+   "details": "SHK -155",
+   "overUnder": 2.5,
+   "spread": 0.5,
+   "overOdds": -150,
+   "underOdds": 120,
    "awayTeamOdds": {
-    "favorite": false,
-    "underdog": true,
-    "moneyLine": 200,
-    "spreadOdds": -145,
+    "favorite": true,
+    "underdog": false,
+    "moneyLine": -155,
+    "spreadOdds": -170,
     "team": {
-     "id": "142",
-     "uid": "s:600~t:142",
-     "location": "Feyenoord Rotterdam",
-     "name": "Feyenoord Rotterdam",
-     "abbreviation": "FEY",
-     "displayName": "Feyenoord Rotterdam",
-     "shortDisplayName": "Feyenoord",
-     "color": "ef2f24",
+     "id": "493",
+     "uid": "s:600~t:493",
+     "location": "Shakhtar Donetsk",
+     "name": "Shakhtar Donetsk",
+     "abbreviation": "SHK",
+     "displayName": "Shakhtar Donetsk",
+     "shortDisplayName": "Shakhtar",
+     "color": "ff5900",
      "isActive": true,
      "links": [
       {
@@ -50,7 +50,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/club/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/club/_/id/493/shakhtar-donetsk",
        "text": "Clubhouse",
        "shortText": "Clubhouse",
        "isExternal": false,
@@ -63,7 +63,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/stats/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/stats/_/id/493/shakhtar-donetsk",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -77,7 +77,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=stats",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=stats",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -90,7 +90,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/fixtures/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/493/shakhtar-donetsk",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -104,7 +104,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=scores",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -117,7 +117,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/results/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/results/_/id/493/shakhtar-donetsk",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -131,7 +131,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=scores",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -158,7 +158,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=standings",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=standings",
        "text": "Standings",
        "shortText": "Standings",
        "isExternal": false,
@@ -171,7 +171,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/squad/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/squad/_/id/493/shakhtar-donetsk",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -185,7 +185,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=squad",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=squad",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -196,19 +196,19 @@
     "favoriteAtOpen": true
    },
    "homeTeamOdds": {
-    "favorite": true,
-    "underdog": false,
-    "moneyLine": 115,
-    "spreadOdds": 105,
+    "favorite": false,
+    "underdog": true,
+    "moneyLine": 400,
+    "spreadOdds": 120,
     "team": {
-     "id": "510",
-     "uid": "s:600~t:510",
-     "location": "Viking FK",
-     "name": "Viking FK",
-     "abbreviation": "VFK",
-     "displayName": "Viking FK",
-     "shortDisplayName": "Viking FK",
-     "color": "000080",
+     "id": "521",
+     "uid": "s:600~t:521",
+     "location": "Slovan Bratislava",
+     "name": "Slovan Bratislava",
+     "abbreviation": "SLB",
+     "displayName": "Slovan Bratislava",
+     "shortDisplayName": "S Bratislava",
+     "color": "81c0ff",
      "isActive": true,
      "links": [
       {
@@ -218,7 +218,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/club/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/club/_/id/521/slovan-bratislava",
        "text": "Clubhouse",
        "shortText": "Clubhouse",
        "isExternal": false,
@@ -231,7 +231,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/stats/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/stats/_/id/521/slovan-bratislava",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -245,7 +245,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=stats",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=stats",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -258,7 +258,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/fixtures/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/521/slovan-bratislava",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -272,7 +272,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=scores",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -285,7 +285,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/results/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/results/_/id/521/slovan-bratislava",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -299,7 +299,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=scores",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -326,7 +326,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=standings",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=standings",
        "text": "Standings",
        "shortText": "Standings",
        "isExternal": false,
@@ -339,7 +339,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/squad/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/squad/_/id/521/slovan-bratislava",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -353,7 +353,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=squad",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=squad",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -364,7 +364,7 @@
     "favoriteAtOpen": false
    },
    "drawOdds": {
-    "moneyLine": 300
+    "moneyLine": 320
    },
    "links": [
     {
@@ -375,7 +375,7 @@
       "bets",
       "draftkings"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_1",
      "text": "Home Bet",
      "shortText": "Home Bet",
      "isExternal": true,
@@ -385,7 +385,7 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "home",
        "betType": "straight"
       }
@@ -399,7 +399,7 @@
       "bets",
       "draftkings"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_3",
      "text": "Away Bet",
      "shortText": "Away Bet",
      "isExternal": true,
@@ -409,7 +409,7 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "away",
        "betType": "straight"
       }
@@ -423,7 +423,7 @@
       "bets",
       "draftkings"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_2",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_2",
      "text": "Draw Bet",
      "shortText": "Draw Bet",
      "isExternal": true,
@@ -433,7 +433,7 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "draw",
        "betType": "straight"
       }
@@ -446,7 +446,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0HC87426009N50_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0HC87426111P50_1",
      "text": "Home Point Spread",
      "shortText": "Home Point Spread",
      "isExternal": true,
@@ -456,10 +456,10 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "none",
        "betType": "straight",
-       "betDetails": "Spread:VFK-0.5"
+       "betDetails": "Spread:SLB+0.5"
       }
      }
     },
@@ -470,7 +470,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0HC87426009P50_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0HC87426111N50_3",
      "text": "Away Point Spread",
      "shortText": "Away Point Spread",
      "isExternal": true,
@@ -480,10 +480,10 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "none",
        "betType": "straight",
-       "betDetails": "Spread:FEY+0.5"
+       "betDetails": "Spread:SHK-0.5"
       }
      }
     },
@@ -494,7 +494,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0OU87426004O350_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0OU87426106O250_1",
      "text": "Over Odds",
      "shortText": "Over Odds",
      "isExternal": true,
@@ -504,10 +504,10 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "over",
        "betType": "straight",
-       "betDetails": "Over:3.5"
+       "betDetails": "Over:2.5"
       }
      }
     },
@@ -518,7 +518,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0OU87426004U350_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0OU87426106U250_3",
      "text": "Under Odds",
      "shortText": "Under Odds",
      "isExternal": true,
@@ -528,10 +528,10 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "under",
        "betType": "straight",
-       "betDetails": "Under:3.5"
+       "betDetails": "Under:2.5"
       }
      }
     },
@@ -542,7 +542,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357",
      "text": "Game",
      "shortText": "Game",
      "isExternal": true,
@@ -554,7 +554,7 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+115",
+      "odds": "+400",
       "link": {
        "language": "en-US",
        "rel": [
@@ -563,7 +563,7 @@
         "bets",
         "draftkings"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_1",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_1",
        "text": "Home Bet",
        "shortText": "Home Bet",
        "isExternal": true,
@@ -573,7 +573,7 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "home",
          "betType": "straight"
         }
@@ -581,12 +581,12 @@
       }
      },
      "open": {
-      "odds": "+160"
+      "odds": "+300"
      }
     },
     "away": {
      "close": {
-      "odds": "+200",
+      "odds": "-155",
       "link": {
        "language": "en-US",
        "rel": [
@@ -595,7 +595,7 @@
         "bets",
         "draftkings"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_3",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_3",
        "text": "Away Bet",
        "shortText": "Away Bet",
        "isExternal": true,
@@ -605,7 +605,7 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "away",
          "betType": "straight"
         }
@@ -613,12 +613,12 @@
       }
      },
      "open": {
-      "odds": "+135"
+      "odds": "-130"
      }
     },
     "draw": {
      "close": {
-      "odds": "+300",
+      "odds": "+320",
       "link": {
        "language": "en-US",
        "rel": [
@@ -627,7 +627,7 @@
         "bets",
         "draftkings"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_2",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_2",
        "text": "Draw Bet",
        "shortText": "Draw Bet",
        "isExternal": true,
@@ -637,7 +637,7 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "draw",
          "betType": "straight"
         }
@@ -654,8 +654,8 @@
     "shortDisplayName": "Spread",
     "home": {
      "close": {
-      "line": "-0.5",
-      "odds": "+105",
+      "line": "+0.5",
+      "odds": "+120",
       "link": {
        "language": "en-US",
        "rel": [
@@ -663,7 +663,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0HC87426009N50_1",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0HC87426111P50_1",
        "text": "Home Point Spread",
        "shortText": "Home Point Spread",
        "isExternal": true,
@@ -673,23 +673,23 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "none",
          "betType": "straight",
-         "betDetails": "Spread:VFK-0.5"
+         "betDetails": "Spread:SLB+0.5"
         }
        }
       }
      },
      "open": {
       "line": "+0.5",
-      "odds": "-185"
+      "odds": "-110"
      }
     },
     "away": {
      "close": {
-      "line": "+0.5",
-      "odds": "-145",
+      "line": "-0.5",
+      "odds": "-170",
       "link": {
        "language": "en-US",
        "rel": [
@@ -697,7 +697,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0HC87426009P50_3",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0HC87426111N50_3",
        "text": "Away Point Spread",
        "shortText": "Away Point Spread",
        "isExternal": true,
@@ -707,17 +707,17 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "none",
          "betType": "straight",
-         "betDetails": "Spread:FEY+0.5"
+         "betDetails": "Spread:SHK-0.5"
         }
        }
       }
      },
      "open": {
       "line": "-0.5",
-      "odds": "+120"
+      "odds": "-140"
      }
     }
    },
@@ -726,8 +726,8 @@
     "shortDisplayName": "Total",
     "over": {
      "close": {
-      "line": "o3.5",
-      "odds": "-125",
+      "line": "o2.5",
+      "odds": "-150",
       "link": {
        "language": "en-US",
        "rel": [
@@ -735,7 +735,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0OU87426004O350_1",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0OU87426106O250_1",
        "text": "Over Odds",
        "shortText": "Over Odds",
        "isExternal": true,
@@ -745,23 +745,23 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "over",
          "betType": "straight",
-         "betDetails": "Over:3.5"
+         "betDetails": "Over:2.5"
         }
        }
       }
      },
      "open": {
-      "line": "o3.5",
-      "odds": "-115"
+      "line": "o2.5",
+      "odds": "-175"
      }
     },
     "under": {
      "close": {
-      "line": "u3.5",
-      "odds": "+100",
+      "line": "u2.5",
+      "odds": "+120",
       "link": {
        "language": "en-US",
        "rel": [
@@ -769,7 +769,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0OU87426004U350_3",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0OU87426106U250_3",
        "text": "Under Odds",
        "shortText": "Under Odds",
        "isExternal": true,
@@ -779,17 +779,17 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "under",
          "betType": "straight",
-         "betDetails": "Under:3.5"
+         "betDetails": "Under:2.5"
         }
        }
       }
      },
      "open": {
-      "line": "u3.5",
-      "odds": "-115"
+      "line": "u2.5",
+      "odds": "+125"
      }
     }
    },
@@ -800,7 +800,7 @@
      "desktop",
      "event"
     ],
-    "href": "https://www.espn.com/soccer/odds/_/gameId/401915290",
+    "href": "https://www.espn.com/soccer/odds/_/gameId/401915282",
     "text": "See More Odds and Props",
     "shortText": "Odds",
     "isExternal": false,
@@ -827,14 +827,14 @@
    },
    "awayTeamOdds": {
     "team": {
-     "id": "142",
-     "uid": "s:600~t:142",
-     "location": "Feyenoord Rotterdam",
-     "name": "Feyenoord Rotterdam",
-     "abbreviation": "FEY",
-     "displayName": "Feyenoord Rotterdam",
-     "shortDisplayName": "Feyenoord",
-     "color": "ef2f24",
+     "id": "493",
+     "uid": "s:600~t:493",
+     "location": "Shakhtar Donetsk",
+     "name": "Shakhtar Donetsk",
+     "abbreviation": "SHK",
+     "displayName": "Shakhtar Donetsk",
+     "shortDisplayName": "Shakhtar",
+     "color": "ff5900",
      "isActive": true,
      "links": [
       {
@@ -844,7 +844,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/club/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/club/_/id/493/shakhtar-donetsk",
        "text": "Clubhouse",
        "shortText": "Clubhouse",
        "isExternal": false,
@@ -857,7 +857,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/stats/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/stats/_/id/493/shakhtar-donetsk",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -871,7 +871,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=stats",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=stats",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -884,7 +884,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/fixtures/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/493/shakhtar-donetsk",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -898,7 +898,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=scores",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -911,7 +911,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/results/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/results/_/id/493/shakhtar-donetsk",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -925,7 +925,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=scores",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -952,7 +952,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=standings",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=standings",
        "text": "Standings",
        "shortText": "Standings",
        "isExternal": false,
@@ -965,7 +965,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/squad/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/squad/_/id/493/shakhtar-donetsk",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -979,7 +979,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=squad",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=squad",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -988,21 +988,21 @@
      ]
     },
     "odds": {
-     "summary": "21/10",
-     "value": 3.1,
+     "summary": "8/13",
+     "value": 1.615,
      "handicap": 0
     }
    },
    "homeTeamOdds": {
     "team": {
-     "id": "510",
-     "uid": "s:600~t:510",
-     "location": "Viking FK",
-     "name": "Viking FK",
-     "abbreviation": "VFK",
-     "displayName": "Viking FK",
-     "shortDisplayName": "Viking FK",
-     "color": "000080",
+     "id": "521",
+     "uid": "s:600~t:521",
+     "location": "Slovan Bratislava",
+     "name": "Slovan Bratislava",
+     "abbreviation": "SLB",
+     "displayName": "Slovan Bratislava",
+     "shortDisplayName": "S Bratislava",
+     "color": "81c0ff",
      "isActive": true,
      "links": [
       {
@@ -1012,7 +1012,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/club/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/club/_/id/521/slovan-bratislava",
        "text": "Clubhouse",
        "shortText": "Clubhouse",
        "isExternal": false,
@@ -1025,7 +1025,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/stats/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/stats/_/id/521/slovan-bratislava",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -1039,7 +1039,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=stats",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=stats",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -1052,7 +1052,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/fixtures/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/521/slovan-bratislava",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -1066,7 +1066,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=scores",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -1079,7 +1079,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/results/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/results/_/id/521/slovan-bratislava",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -1093,7 +1093,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=scores",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -1120,7 +1120,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=standings",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=standings",
        "text": "Standings",
        "shortText": "Standings",
        "isExternal": false,
@@ -1133,7 +1133,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/squad/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/squad/_/id/521/slovan-bratislava",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -1147,7 +1147,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=squad",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=squad",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -1156,963 +1156,1023 @@
      ]
     },
     "odds": {
-     "summary": "11/10",
-     "value": 2.1,
+     "summary": "17/4",
+     "value": 5.25,
      "handicap": 0
     }
    },
    "drawOdds": {
-    "summary": "29/10",
-    "value": 3.9,
+    "summary": "31/10",
+    "value": 4.1,
     "handicap": 0
    },
    "bettingOdds": {
     "homeTeam": {
-     "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/uefa.champions/seasons/2026/teams/510?lang=en&region=us"
+     "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/uefa.champions/seasons/2026/teams/521?lang=en&region=us"
     },
     "awayTeam": {
-     "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/uefa.champions/seasons/2026/teams/142?lang=en&region=us"
+     "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/uefa.champions/seasons/2026/teams/493?lang=en&region=us"
     },
     "teamOdds": {
      "preMatchFullTimeResultDraw": {
-      "oddId": "391701598",
-      "value": "29/10",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-391701598~29/10&bet=1"
+      "oddId": "391706111",
+      "value": "31/10",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-391706111~31/10&bet=1"
      },
      "preMatchFullTimeResultAway": {
-      "oddId": "391701601",
-      "value": "21/10",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-391701601~21/10&bet=1"
+      "oddId": "391706113",
+      "value": "8/13",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-391706113~8/13&bet=1"
      },
      "preMatchDoubleChanceDrawOrAway": {
-      "oddId": "554319355",
-      "value": "7/10",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554319355~7/10&bet=1"
+      "oddId": "554519587",
+      "value": "1/6",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554519587~1/6&bet=1"
      },
      "preMatchDoubleChanceHomeOrAway": {
-      "oddId": "554319357",
-      "value": "1/4",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554319357~1/4&bet=1"
+      "oddId": "554519590",
+      "value": "2/9",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554519590~2/9&bet=1"
      },
      "preMatchOverUnderHandicap": {
-      "oddId": "391701627",
-      "value": "3.75",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119710-391701627~3.75&bet=1"
+      "oddId": "391706130",
+      "value": "2.75",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119760-391706130~2.75&bet=1"
      },
      "preMatchFullTimeResultHome": {
-      "oddId": "391701587",
-      "value": "11/10",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-391701587~11/10&bet=1"
+      "oddId": "391706107",
+      "value": "17/4",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-391706107~17/4&bet=1"
      },
      "preMatchGoalLineUnder": {
-      "oddId": "391701633",
-      "value": "33/40",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119710-391701633~33/40&bet=1"
+      "oddId": "391706131",
+      "value": "1/1",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119760-391706131~1/1&bet=1"
      },
      "preMatchGoalLineOver": {
-      "oddId": "391701627",
-      "value": "41/40",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119710-391701627~41/40&bet=1"
+      "oddId": "391706130",
+      "value": "17/20",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119760-391706130~17/20&bet=1"
      },
      "preMatchDoubleChanceHomeOrDraw": {
-      "oddId": "554319358",
-      "value": "4/11",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554319358~4/11&bet=1"
+      "oddId": "554519591",
+      "value": "5/4",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554519591~5/4&bet=1"
      }
     },
     "playerOdds": {
      "preMatchFirstGoalScorer": [
       {
-       "oddId": "554337707",
+       "oddId": "554545352",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545352~5/1&bet=1",
+       "player": "Lassina Traore"
+      },
+      {
+       "oddId": "554545419",
        "value": "11/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337707~11/2&bet=1",
-       "player": "Nacho Ferri"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545419~11/2&bet=1",
+       "player": "Kaua Elias"
       },
       {
-       "oddId": "554337713",
-       "value": "6/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337713~6/1&bet=1",
-       "player": "Erik Botheim"
+       "oddId": "554545433",
+       "value": "11/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545433~11/2&bet=1",
+       "player": "Luca Meirelles"
       },
       {
-       "oddId": "554337733",
-       "value": "13/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337733~13/2&bet=1",
-       "player": "Veton Berisha"
+       "oddId": "554545344",
+       "value": "11/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545344~11/2&bet=1",
+       "player": "Prosper Obah"
       },
       {
-       "oddId": "554337691",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337691~7/1&bet=1",
-       "player": "Anis Hadj Moussa"
-      },
-      {
-       "oddId": "554337703",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337703~7/1&bet=1",
-       "player": "Peter Christiansen"
-      },
-      {
-       "oddId": "554337685",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337685~7/1&bet=1",
-       "player": "Sem Steijn"
-      },
-      {
-       "oddId": "554337698",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337698~7/1&bet=1",
-       "player": "Shaqueel van Persie"
-      },
-      {
-       "oddId": "554337717",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337717~7/1&bet=1",
-       "player": "Theodoris Deligiannidis"
-      },
-      {
-       "oddId": "554337701",
+       "oddId": "554545409",
        "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337701~15/2&bet=1",
-       "player": "Gjivai Zechiel"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545409~15/2&bet=1",
+       "player": "Gleiker Mendoza"
       },
       {
-       "oddId": "554337734",
+       "oddId": "554545329",
        "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337734~15/2&bet=1",
-       "player": "Romano Postema"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545329~15/2&bet=1",
+       "player": "Newerton"
       },
       {
-       "oddId": "554337675",
+       "oddId": "554545468",
        "value": "8/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337675~8/1&bet=1",
-       "player": "Zlatko Tripic"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545468~8/1&bet=1",
+       "player": "Adam Griger"
       },
       {
-       "oddId": "554337704",
+       "oddId": "554545338",
+       "value": "8/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545338~8/1&bet=1",
+       "player": "Andraz Sporar"
+      },
+      {
+       "oddId": "554545475",
        "value": "17/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337704~17/2&bet=1",
-       "player": "Gaoussou Diarra"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545475~17/2&bet=1",
+       "player": "Roman Cerepkai"
       },
       {
-       "oddId": "554337748",
+       "oddId": "554545312",
        "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337748~9/1&bet=1",
-       "player": "Goncalo Borges"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545312~9/1&bet=1",
+       "player": "Alisson Santana"
       },
       {
-       "oddId": "554337673",
+       "oddId": "554545471",
        "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337673~9/1&bet=1",
-       "player": "Jerayno Schaken"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545471~9/1&bet=1",
+       "player": "Pedrinho da Silva"
       },
       {
-       "oddId": "554337671",
+       "oddId": "554545394",
        "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337671~9/1&bet=1",
-       "player": "Jivayno Zinhagel"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545394~9/1&bet=1",
+       "player": "Ryan Roberto"
       },
       {
-       "oddId": "554337730",
+       "oddId": "554545453",
        "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337730~9/1&bet=1",
-       "player": "Reiss Nelson"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545453~9/1&bet=1",
+       "player": "Severino Isaque"
       },
       {
-       "oddId": "554337739",
+       "oddId": "554545336",
+       "value": "9/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545336~9/1&bet=1",
+       "player": "Viktor Tsukanov"
+      },
+      {
+       "oddId": "554545487",
        "value": "10/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337739~10/1&bet=1",
-       "player": "Jakub Moder"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545487~10/1&bet=1",
+       "player": "Tigran Barseghyan"
       },
       {
-       "oddId": "554337728",
-       "value": "10/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337728~10/1&bet=1",
-       "player": "Luciano Valente"
-      },
-      {
-       "oddId": "554337722",
-       "player": "Simen Kvia"
-      },
-      {
-       "oddId": "554337708",
+       "oddId": "554545378",
        "value": "11/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337708~11/1&bet=1",
-       "player": "Amin Cosic"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545378~11/1&bet=1",
+       "player": "Bruninho Ramos"
       },
       {
-       "oddId": "554337687",
+       "oddId": "554545317",
+       "value": "11/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545317~11/1&bet=1",
+       "player": "Gabriel Carvalho"
+      },
+      {
+       "oddId": "554545473",
+       "value": "11/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545473~11/1&bet=1",
+       "player": "Lucas Ferreira"
+      },
+      {
+       "oddId": "554545491",
        "value": "12/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337687~12/1&bet=1",
-       "player": "Henrik Bjordal"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545491~12/1&bet=1",
+       "player": "Alassana Yirajang"
       },
       {
-       "oddId": "554337727",
+       "oddId": "554545374",
        "value": "12/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337727~12/1&bet=1",
-       "player": "Jakob Hansen"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545374~12/1&bet=1",
+       "player": "Alexej Maros"
       },
       {
-       "oddId": "554337751",
+       "oddId": "554545387",
        "value": "12/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337751~12/1&bet=1",
-       "player": "Tobias van den Elshout"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545387~12/1&bet=1",
+       "player": "Artur Gajdos"
       },
       {
-       "oddId": "554337681",
+       "oddId": "554545302",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545302~12/1&bet=1",
+       "player": "Marlon Gomes"
+      },
+      {
+       "oddId": "554545461",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545461~12/1&bet=1",
+       "player": "Nino Marcelli"
+      },
+      {
+       "oddId": "554545481",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545481~12/1&bet=1",
+       "player": "Oleg Ocheretko"
+      },
+      {
+       "oddId": "554545366",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545366~12/1&bet=1",
+       "player": "Oleksandr Karavaev"
+      },
+      {
+       "oddId": "554545465",
        "value": "14/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337681~14/1&bet=1",
-       "player": "Herman Haugen"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545465~14/1&bet=1",
+       "player": "Dmytro Kryskiv"
       },
       {
-       "oddId": "554337716",
+       "oddId": "554545391",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545391~16/1&bet=1",
+       "player": "Leo Hofstadter"
+      },
+      {
+       "oddId": "554545442",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545442~16/1&bet=1",
+       "player": "Matus Tomasko"
+      },
+      {
+       "oddId": "554545459",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545459~16/1&bet=1",
+       "player": "Suleiman Camara"
+      },
+      {
+       "oddId": "554545402",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545402~16/1&bet=1",
+       "player": "Yehor Nazaryna"
+      },
+      {
+       "oddId": "554545321",
        "value": "18/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337716~18/1&bet=1",
-       "player": "Charles Vanhoutte"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545321~18/1&bet=1",
+       "player": "Daiki Matsuoka"
       },
       {
-       "oddId": "554337724",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337724~20/1&bet=1",
-       "player": "Dani Slory"
-      },
-      {
-       "oddId": "554337676",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337676~20/1&bet=1",
-       "player": "Joe Bell"
-      },
-      {
-       "oddId": "554337706",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337706~20/1&bet=1",
-       "player": "Kristoffer Askildsen"
-      },
-      {
-       "oddId": "554337758",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337758~20/1&bet=1",
-       "player": "Niklas Fuglestad"
-      },
-      {
-       "oddId": "554337736",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337736~20/1&bet=1",
-       "player": "Tijme Wessels"
-      },
-      {
-       "oddId": "554337678",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337678~20/1&bet=1",
-       "player": "Vetle Auklend"
-      },
-      {
-       "oddId": "554337754",
-       "value": "22/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337754~22/1&bet=1",
-       "player": "Jerry St Juste"
-      },
-      {
-       "oddId": "554337682",
-       "value": "22/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337682~22/1&bet=1",
-       "player": "Mats Deijl"
-      },
-      {
-       "oddId": "554337759",
-       "value": "22/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337759~22/1&bet=1",
+       "oddId": "554545494",
+       "value": "18/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545494~18/1&bet=1",
        "player": "No Goalscorer"
       },
       {
-       "oddId": "554337746",
-       "value": "22/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337746~22/1&bet=1",
-       "player": "Thijs Kraaijeveld"
+       "oddId": "554545292",
+       "value": "18/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545292~18/1&bet=1",
+       "player": "Rahim Ibrahim"
       },
       {
-       "oddId": "554337720",
+       "oddId": "554545406",
+       "value": "20/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545406~20/1&bet=1",
+       "player": "Cristian Martinez"
+      },
+      {
+       "oddId": "554545331",
        "value": "25/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337720~25/1&bet=1",
-       "player": "Kristoffer Haugen"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545331~25/1&bet=1",
+       "player": "Alaa Ghram"
       },
       {
-       "oddId": "554337731",
+       "oddId": "554545445",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545445~25/1&bet=1",
+       "player": "Alen Mustafic"
+      },
+      {
+       "oddId": "554545448",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545448~25/1&bet=1",
+       "player": "Danylo Ignatenko"
+      },
+      {
+       "oddId": "554545451",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545451~25/1&bet=1",
+       "player": "Pedro Henrique Azevedo"
+      },
+      {
+       "oddId": "554545299",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545299~25/1&bet=1",
+       "player": "Peter Pokorny"
+      },
+      {
+       "oddId": "554545457",
        "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337731~28/1&bet=1",
-       "player": "Gianni Stensness"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545457~28/1&bet=1",
+       "player": "Cesar Blackman"
       },
       {
-       "oddId": "554337725",
+       "oddId": "554545348",
        "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337725~28/1&bet=1",
-       "player": "Gijs Smal"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545348~28/1&bet=1",
+       "player": "Mykola Matviyenko"
       },
       {
-       "oddId": "554337741",
+       "oddId": "554545333",
        "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337741~28/1&bet=1",
-       "player": "Givairo Read"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545333~28/1&bet=1",
+       "player": "Samuel Kozlovsky"
       },
       {
-       "oddId": "554337699",
+       "oddId": "554545325",
        "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337699~28/1&bet=1",
-       "player": "Javier Lopez"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545325~28/1&bet=1",
+       "player": "Vinicius Tobias"
       },
       {
-       "oddId": "554337697",
-       "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337697~28/1&bet=1",
-       "player": "Tsuyoshi Watanabe"
-      },
-      {
-       "oddId": "554337756",
-       "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337756~28/1&bet=1",
-       "player": "Viljar Vevatne"
-      },
-      {
-       "oddId": "554337749",
+       "oddId": "554545358",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337749~33/1&bet=1",
-       "player": "Anders Baertelsen"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545358~33/1&bet=1",
+       "player": "Irakli Azarovi"
       },
       {
-       "oddId": "554337679",
+       "oddId": "554545362",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337679~33/1&bet=1",
-       "player": "Essien Bassey"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545362~33/1&bet=1",
+       "player": "Kenan Bajric"
       },
       {
-       "oddId": "554337700",
+       "oddId": "554545427",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337700~33/1&bet=1",
-       "player": "Henrik Falchener"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545427~33/1&bet=1",
+       "player": "Marlon da Silva"
       },
       {
-       "oddId": "554337714",
+       "oddId": "554545463",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337714~33/1&bet=1",
-       "player": "Mika Marmol"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545463~33/1&bet=1",
+       "player": "Maximilian Marko"
       },
       {
-       "oddId": "554337689",
+       "oddId": "554545288",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337689~33/1&bet=1",
-       "player": "Oussama Targhaline"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545288~33/1&bet=1",
+       "player": "Sandro Cruz"
       },
       {
-       "oddId": "554337683",
+       "oddId": "554545413",
+       "value": "33/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545413~33/1&bet=1",
+       "player": "Valeriy Bondar"
+      },
+      {
+       "oddId": "554545369",
        "value": "40/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337683~40/1&bet=1",
-       "player": "Henrik Heggheim"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545369~40/1&bet=1",
+       "player": "Robert Tomanek"
       },
       {
-       "oddId": "554337711",
+       "oddId": "554545424",
        "value": "40/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337711~40/1&bet=1",
-       "player": "Jesper Daland"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545424~40/1&bet=1",
+       "player": "Sahmkou Camara"
       },
       {
-       "oddId": "554337693",
+       "oddId": "554545383",
        "value": "40/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337693~40/1&bet=1",
-       "player": "Tobias Moi"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545383~40/1&bet=1",
+       "player": "Svetozar Markovic"
+      },
+      {
+       "oddId": "554545398",
+       "value": "50/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545398~50/1&bet=1",
+       "player": "Kevin Wimmer"
       }
      ],
      "preMatchAnyTimeGoalScorer": [
       {
-       "oddId": "554338091",
+       "oddId": "554545689",
        "value": "5/4",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338091~5/4&bet=1",
-       "player": "Nacho Ferri"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545689~5/4&bet=1",
+       "player": "Lassina Traore"
       },
       {
-       "oddId": "554338076",
-       "value": "11/8",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338076~11/8&bet=1",
-       "player": "Erik Botheim"
+       "oddId": "554545720",
+       "value": "7/5",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545720~7/5&bet=1",
+       "player": "Kaua Elias"
       },
       {
-       "oddId": "554337926",
-       "value": "6/4",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337926~6/4&bet=1",
-       "player": "Veton Berisha"
+       "oddId": "554545727",
+       "value": "7/5",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545727~7/5&bet=1",
+       "player": "Luca Meirelles"
       },
       {
-       "oddId": "554338034",
-       "value": "13/8",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338034~13/8&bet=1",
-       "player": "Anis Hadj Moussa"
+       "oddId": "554545686",
+       "value": "7/5",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545686~7/5&bet=1",
+       "player": "Prosper Obah"
       },
       {
-       "oddId": "554338060",
-       "value": "13/8",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338060~13/8&bet=1",
-       "player": "Peter Christiansen"
+       "oddId": "554545717",
+       "value": "2/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545717~2/1&bet=1",
+       "player": "Gleiker Mendoza"
       },
       {
-       "oddId": "554338010",
-       "value": "13/8",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338010~13/8&bet=1",
-       "player": "Sem Steijn"
+       "oddId": "554545676",
+       "value": "2/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545676~2/1&bet=1",
+       "player": "Newerton"
       },
       {
-       "oddId": "554338044",
-       "value": "13/8",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338044~13/8&bet=1",
-       "player": "Shaqueel van Persie"
-      },
-      {
-       "oddId": "554338114",
-       "value": "13/8",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338114~13/8&bet=1",
-       "player": "Theodoris Deligiannidis"
-      },
-      {
-       "oddId": "554338056",
-       "value": "7/4",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338056~7/4&bet=1",
-       "player": "Gjivai Zechiel"
-      },
-      {
-       "oddId": "554337929",
-       "value": "7/4",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337929~7/4&bet=1",
-       "player": "Romano Postema"
-      },
-      {
-       "oddId": "554337993",
-       "value": "15/8",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337993~15/8&bet=1",
-       "player": "Zlatko Tripic"
-      },
-      {
-       "oddId": "554338083",
-       "value": "21/10",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338083~21/10&bet=1",
-       "player": "Gaoussou Diarra"
-      },
-      {
-       "oddId": "554337958",
+       "oddId": "554545751",
        "value": "11/5",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337958~11/5&bet=1",
-       "player": "Goncalo Borges"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545751~11/5&bet=1",
+       "player": "Adam Griger"
       },
       {
-       "oddId": "554337988",
+       "oddId": "554545685",
        "value": "11/5",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337988~11/5&bet=1",
-       "player": "Jerayno Schaken"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545685~11/5&bet=1",
+       "player": "Andraz Sporar"
       },
       {
-       "oddId": "554337984",
-       "value": "11/5",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337984~11/5&bet=1",
-       "player": "Jivayno Zinhagel"
+       "oddId": "554545756",
+       "value": "9/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545756~9/4&bet=1",
+       "player": "Roman Cerepkai"
       },
       {
-       "oddId": "554337937",
-       "value": "11/5",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337937~11/5&bet=1",
-       "player": "Reiss Nelson"
-      },
-      {
-       "oddId": "554337952",
+       "oddId": "554545772",
        "value": "5/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337952~5/2&bet=1",
-       "player": "Jakub Moder"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545772~5/2&bet=1",
+       "player": "Alisson Santana"
       },
       {
-       "oddId": "554337934",
+       "oddId": "554545752",
        "value": "5/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337934~5/2&bet=1",
-       "player": "Luciano Valente"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545752~5/2&bet=1",
+       "player": "Pedrinho da Silva"
       },
       {
-       "oddId": "554338122",
-       "player": "Simen Kvia"
+       "oddId": "554545709",
+       "value": "5/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545709~5/2&bet=1",
+       "player": "Ryan Roberto"
       },
       {
-       "oddId": "554338097",
+       "oddId": "554545740",
+       "value": "5/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545740~5/2&bet=1",
+       "player": "Severino Isaque"
+      },
+      {
+       "oddId": "554545684",
+       "value": "5/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545684~5/2&bet=1",
+       "player": "Viktor Tsukanov"
+      },
+      {
+       "oddId": "554545760",
        "value": "11/4",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338097~11/4&bet=1",
-       "player": "Amin Cosic"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545760~11/4&bet=1",
+       "player": "Tigran Barseghyan"
       },
       {
-       "oddId": "554338014",
+       "oddId": "554545701",
        "value": "3/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338014~3/1&bet=1",
-       "player": "Henrik Bjordal"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545701~3/1&bet=1",
+       "player": "Bruninho Ramos"
       },
       {
-       "oddId": "554337930",
+       "oddId": "554545775",
        "value": "3/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337930~3/1&bet=1",
-       "player": "Jakob Hansen"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545775~3/1&bet=1",
+       "player": "Gabriel Carvalho"
       },
       {
-       "oddId": "554337966",
+       "oddId": "554545754",
        "value": "3/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337966~3/1&bet=1",
-       "player": "Tobias van den Elshout"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545754~3/1&bet=1",
+       "player": "Lucas Ferreira"
       },
       {
-       "oddId": "554338018",
-       "value": "7/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338018~7/2&bet=1",
-       "player": "Herman Haugen"
+       "oddId": "554545761",
+       "value": "10/3",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545761~10/3&bet=1",
+       "player": "Alassana Yirajang"
       },
       {
-       "oddId": "554338109",
+       "oddId": "554545699",
+       "value": "10/3",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545699~10/3&bet=1",
+       "player": "Alexej Maros"
+      },
+      {
+       "oddId": "554545705",
+       "value": "10/3",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545705~10/3&bet=1",
+       "player": "Artur Gajdos"
+      },
+      {
+       "oddId": "554545770",
+       "value": "10/3",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545770~10/3&bet=1",
+       "player": "Marlon Gomes"
+      },
+      {
+       "oddId": "554545746",
+       "value": "10/3",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545746~10/3&bet=1",
+       "player": "Nino Marcelli"
+      },
+      {
+       "oddId": "554545759",
+       "value": "10/3",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545759~10/3&bet=1",
+       "player": "Oleg Ocheretko"
+      },
+      {
+       "oddId": "554545695",
+       "value": "10/3",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545695~10/3&bet=1",
+       "player": "Oleksandr Karavaev"
+      },
+      {
+       "oddId": "554545749",
+       "value": "4/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545749~4/1&bet=1",
+       "player": "Dmytro Kryskiv"
+      },
+      {
+       "oddId": "554545706",
        "value": "9/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338109~9/2&bet=1",
-       "player": "Charles Vanhoutte"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545706~9/2&bet=1",
+       "player": "Leo Hofstadter"
       },
       {
-       "oddId": "554338125",
-       "value": "11/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338125~11/2&bet=1",
-       "player": "Dani Slory"
+       "oddId": "554545729",
+       "value": "9/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545729~9/2&bet=1",
+       "player": "Matus Tomasko"
       },
       {
-       "oddId": "554337998",
-       "value": "11/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337998~11/2&bet=1",
-       "player": "Joe Bell"
+       "oddId": "554545743",
+       "value": "9/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545743~9/2&bet=1",
+       "player": "Suleiman Camara"
       },
       {
-       "oddId": "554338087",
-       "value": "11/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338087~11/2&bet=1",
-       "player": "Kristoffer Askildsen"
+       "oddId": "554545713",
+       "value": "9/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545713~9/2&bet=1",
+       "player": "Yehor Nazaryna"
       },
       {
-       "oddId": "554337980",
-       "value": "11/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337980~11/2&bet=1",
-       "player": "Niklas Fuglestad"
+       "oddId": "554545779",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545779~5/1&bet=1",
+       "player": "Daiki Matsuoka"
       },
       {
-       "oddId": "554337948",
-       "value": "11/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337948~11/2&bet=1",
-       "player": "Tijme Wessels"
+       "oddId": "554545765",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545765~5/1&bet=1",
+       "player": "Rahim Ibrahim"
       },
       {
-       "oddId": "554338000",
-       "value": "11/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338000~11/2&bet=1",
-       "player": "Vetle Auklend"
-      },
-      {
-       "oddId": "554337975",
+       "oddId": "554545715",
        "value": "6/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337975~6/1&bet=1",
-       "player": "Jerry St Juste"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545715~6/1&bet=1",
+       "player": "Cristian Martinez"
       },
       {
-       "oddId": "554338022",
-       "value": "6/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338022~6/1&bet=1",
-       "player": "Mats Deijl"
-      },
-      {
-       "oddId": "554337944",
-       "value": "6/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337944~6/1&bet=1",
-       "player": "Thijs Kraaijeveld"
-      },
-      {
-       "oddId": "554338118",
-       "value": "13/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338118~13/2&bet=1",
-       "player": "Kristoffer Haugen"
-      },
-      {
-       "oddId": "554337941",
+       "oddId": "554545681",
        "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337941~15/2&bet=1",
-       "player": "Gianni Stensness"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545681~15/2&bet=1",
+       "player": "Alaa Ghram"
       },
       {
-       "oddId": "554338128",
+       "oddId": "554545733",
        "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338128~15/2&bet=1",
-       "player": "Gijs Smal"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545733~15/2&bet=1",
+       "player": "Alen Mustafic"
       },
       {
-       "oddId": "554337954",
+       "oddId": "554545736",
        "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337954~15/2&bet=1",
-       "player": "Givairo Read"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545736~15/2&bet=1",
+       "player": "Danylo Ignatenko"
       },
       {
-       "oddId": "554338049",
+       "oddId": "554545738",
        "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338049~15/2&bet=1",
-       "player": "Javier Lopez"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545738~15/2&bet=1",
+       "player": "Pedro Henrique Azevedo"
       },
       {
-       "oddId": "554338040",
+       "oddId": "554545767",
        "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338040~15/2&bet=1",
-       "player": "Tsuyoshi Watanabe"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545767~15/2&bet=1",
+       "player": "Peter Pokorny"
       },
       {
-       "oddId": "554337976",
-       "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337976~15/2&bet=1",
-       "player": "Viljar Vevatne"
+       "oddId": "554545742",
+       "value": "17/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545742~17/2&bet=1",
+       "player": "Cesar Blackman"
       },
       {
-       "oddId": "554337961",
-       "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337961~9/1&bet=1",
-       "player": "Anders Baertelsen"
+       "oddId": "554545687",
+       "value": "17/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545687~17/2&bet=1",
+       "player": "Mykola Matviyenko"
       },
       {
-       "oddId": "554338005",
-       "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338005~9/1&bet=1",
-       "player": "Essien Bassey"
+       "oddId": "554545683",
+       "value": "17/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545683~17/2&bet=1",
+       "player": "Samuel Kozlovsky"
       },
       {
-       "oddId": "554338051",
-       "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338051~9/1&bet=1",
-       "player": "Henrik Falchener"
+       "oddId": "554545783",
+       "value": "17/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545783~17/2&bet=1",
+       "player": "Vinicius Tobias"
       },
       {
-       "oddId": "554338105",
-       "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338105~9/1&bet=1",
-       "player": "Mika Marmol"
+       "oddId": "554545690",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545690~10/1&bet=1",
+       "player": "Irakli Azarovi"
       },
       {
-       "oddId": "554338029",
-       "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338029~9/1&bet=1",
-       "player": "Oussama Targhaline"
+       "oddId": "554545692",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545692~10/1&bet=1",
+       "player": "Kenan Bajric"
       },
       {
-       "oddId": "554338025",
-       "value": "11/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338025~11/1&bet=1",
-       "player": "Henrik Heggheim"
+       "oddId": "554545725",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545725~10/1&bet=1",
+       "player": "Marlon da Silva"
       },
       {
-       "oddId": "554338072",
-       "value": "11/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338072~11/1&bet=1",
-       "player": "Jesper Daland"
+       "oddId": "554545747",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545747~10/1&bet=1",
+       "player": "Maximilian Marko"
       },
       {
-       "oddId": "554338036",
-       "value": "11/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554338036~11/1&bet=1",
-       "player": "Tobias Moi"
+       "oddId": "554545763",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545763~10/1&bet=1",
+       "player": "Sandro Cruz"
+      },
+      {
+       "oddId": "554545719",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545719~10/1&bet=1",
+       "player": "Valeriy Bondar"
+      },
+      {
+       "oddId": "554545697",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545697~12/1&bet=1",
+       "player": "Robert Tomanek"
+      },
+      {
+       "oddId": "554545723",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545723~12/1&bet=1",
+       "player": "Sahmkou Camara"
+      },
+      {
+       "oddId": "554545703",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545703~12/1&bet=1",
+       "player": "Svetozar Markovic"
+      },
+      {
+       "oddId": "554545711",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545711~16/1&bet=1",
+       "player": "Kevin Wimmer"
       }
      ],
      "preMatchLastGoalScorer": [
       {
-       "oddId": "554337875",
+       "oddId": "554545560",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545560~5/1&bet=1",
+       "player": "Lassina Traore"
+      },
+      {
+       "oddId": "554545589",
        "value": "11/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337875~11/2&bet=1",
-       "player": "Nacho Ferri"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545589~11/2&bet=1",
+       "player": "Kaua Elias"
       },
       {
-       "oddId": "554337888",
-       "value": "6/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337888~6/1&bet=1",
-       "player": "Erik Botheim"
+       "oddId": "554545616",
+       "value": "11/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545616~11/2&bet=1",
+       "player": "Luca Meirelles"
       },
       {
-       "oddId": "554337767",
-       "value": "13/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337767~13/2&bet=1",
-       "player": "Veton Berisha"
+       "oddId": "554545548",
+       "value": "11/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545548~11/2&bet=1",
+       "player": "Prosper Obah"
       },
       {
-       "oddId": "554337839",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337839~7/1&bet=1",
-       "player": "Anis Hadj Moussa"
-      },
-      {
-       "oddId": "554337863",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337863~7/1&bet=1",
-       "player": "Peter Christiansen"
-      },
-      {
-       "oddId": "554337828",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337828~7/1&bet=1",
-       "player": "Sem Steijn"
-      },
-      {
-       "oddId": "554337848",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337848~7/1&bet=1",
-       "player": "Shaqueel van Persie"
-      },
-      {
-       "oddId": "554337902",
-       "value": "7/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337902~7/1&bet=1",
-       "player": "Theodoris Deligiannidis"
-      },
-      {
-       "oddId": "554337858",
+       "oddId": "554545596",
        "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337858~15/2&bet=1",
-       "player": "Gjivai Zechiel"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545596~15/2&bet=1",
+       "player": "Gleiker Mendoza"
       },
       {
-       "oddId": "554337768",
+       "oddId": "554545542",
        "value": "15/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337768~15/2&bet=1",
-       "player": "Romano Postema"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545542~15/2&bet=1",
+       "player": "Newerton"
       },
       {
-       "oddId": "554337803",
+       "oddId": "554545497",
        "value": "8/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337803~8/1&bet=1",
-       "player": "Zlatko Tripic"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545497~8/1&bet=1",
+       "player": "Adam Griger"
       },
       {
-       "oddId": "554337866",
+       "oddId": "554545558",
+       "value": "8/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545558~8/1&bet=1",
+       "player": "Andraz Sporar"
+      },
+      {
+       "oddId": "554545508",
        "value": "17/2",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337866~17/2&bet=1",
-       "player": "Gaoussou Diarra"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545508~17/2&bet=1",
+       "player": "Roman Cerepkai"
       },
       {
-       "oddId": "554337776",
+       "oddId": "554545517",
        "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337776~9/1&bet=1",
-       "player": "Goncalo Borges"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545517~9/1&bet=1",
+       "player": "Alisson Santana"
       },
       {
-       "oddId": "554337801",
+       "oddId": "554545504",
        "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337801~9/1&bet=1",
-       "player": "Jerayno Schaken"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545504~9/1&bet=1",
+       "player": "Pedrinho da Silva"
       },
       {
-       "oddId": "554337792",
+       "oddId": "554545583",
        "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337792~9/1&bet=1",
-       "player": "Jivayno Zinhagel"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545583~9/1&bet=1",
+       "player": "Ryan Roberto"
       },
       {
-       "oddId": "554337763",
+       "oddId": "554545609",
        "value": "9/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337763~9/1&bet=1",
-       "player": "Reiss Nelson"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545609~9/1&bet=1",
+       "player": "Severino Isaque"
       },
       {
-       "oddId": "554337772",
+       "oddId": "554545555",
+       "value": "9/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545555~9/1&bet=1",
+       "player": "Viktor Tsukanov"
+      },
+      {
+       "oddId": "554545512",
        "value": "10/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337772~10/1&bet=1",
-       "player": "Jakub Moder"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545512~10/1&bet=1",
+       "player": "Tigran Barseghyan"
       },
       {
-       "oddId": "554337762",
-       "value": "10/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337762~10/1&bet=1",
-       "player": "Luciano Valente"
-      },
-      {
-       "oddId": "554337909",
-       "player": "Simen Kvia"
-      },
-      {
-       "oddId": "554337879",
+       "oddId": "554545576",
        "value": "11/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337879~11/1&bet=1",
-       "player": "Amin Cosic"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545576~11/1&bet=1",
+       "player": "Bruninho Ramos"
       },
       {
-       "oddId": "554337832",
+       "oddId": "554545537",
+       "value": "11/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545537~11/1&bet=1",
+       "player": "Gabriel Carvalho"
+      },
+      {
+       "oddId": "554545505",
+       "value": "11/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545505~11/1&bet=1",
+       "player": "Lucas Ferreira"
+      },
+      {
+       "oddId": "554545502",
        "value": "12/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337832~12/1&bet=1",
-       "player": "Henrik Bjordal"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545502~12/1&bet=1",
+       "player": "Alassana Yirajang"
       },
       {
-       "oddId": "554337760",
+       "oddId": "554545565",
        "value": "12/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337760~12/1&bet=1",
-       "player": "Jakob Hansen"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545565~12/1&bet=1",
+       "player": "Alexej Maros"
       },
       {
-       "oddId": "554337782",
+       "oddId": "554545581",
        "value": "12/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337782~12/1&bet=1",
-       "player": "Tobias van den Elshout"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545581~12/1&bet=1",
+       "player": "Artur Gajdos"
       },
       {
-       "oddId": "554337816",
+       "oddId": "554545515",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545515~12/1&bet=1",
+       "player": "Marlon Gomes"
+      },
+      {
+       "oddId": "554545632",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545632~12/1&bet=1",
+       "player": "Nino Marcelli"
+      },
+      {
+       "oddId": "554545510",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545510~12/1&bet=1",
+       "player": "Oleg Ocheretko"
+      },
+      {
+       "oddId": "554545572",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545572~12/1&bet=1",
+       "player": "Oleksandr Karavaev"
+      },
+      {
+       "oddId": "554545495",
        "value": "14/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337816~14/1&bet=1",
-       "player": "Herman Haugen"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545495~14/1&bet=1",
+       "player": "Dmytro Kryskiv"
       },
       {
-       "oddId": "554337898",
+       "oddId": "554545579",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545579~16/1&bet=1",
+       "player": "Leo Hofstadter"
+      },
+      {
+       "oddId": "554545619",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545619~16/1&bet=1",
+       "player": "Matus Tomasko"
+      },
+      {
+       "oddId": "554545636",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545636~16/1&bet=1",
+       "player": "Suleiman Camara"
+      },
+      {
+       "oddId": "554545585",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545585~16/1&bet=1",
+       "player": "Yehor Nazaryna"
+      },
+      {
+       "oddId": "554545528",
        "value": "18/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337898~18/1&bet=1",
-       "player": "Charles Vanhoutte"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545528~18/1&bet=1",
+       "player": "Daiki Matsuoka"
       },
       {
-       "oddId": "554337913",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337913~20/1&bet=1",
-       "player": "Dani Slory"
-      },
-      {
-       "oddId": "554337805",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337805~20/1&bet=1",
-       "player": "Joe Bell"
-      },
-      {
-       "oddId": "554337870",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337870~20/1&bet=1",
-       "player": "Kristoffer Askildsen"
-      },
-      {
-       "oddId": "554337788",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337788~20/1&bet=1",
-       "player": "Niklas Fuglestad"
-      },
-      {
-       "oddId": "554337769",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337769~20/1&bet=1",
-       "player": "Tijme Wessels"
-      },
-      {
-       "oddId": "554337807",
-       "value": "20/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337807~20/1&bet=1",
-       "player": "Vetle Auklend"
-      },
-      {
-       "oddId": "554337784",
-       "value": "22/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337784~22/1&bet=1",
-       "player": "Jerry St Juste"
-      },
-      {
-       "oddId": "554337820",
-       "value": "22/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337820~22/1&bet=1",
-       "player": "Mats Deijl"
-      },
-      {
-       "oddId": "554337918",
-       "value": "22/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337918~22/1&bet=1",
+       "oddId": "554545643",
+       "value": "18/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545643~18/1&bet=1",
        "player": "No Goalscorer"
       },
       {
-       "oddId": "554337775",
-       "value": "22/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337775~22/1&bet=1",
-       "player": "Thijs Kraaijeveld"
+       "oddId": "554545523",
+       "value": "18/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545523~18/1&bet=1",
+       "player": "Rahim Ibrahim"
       },
       {
-       "oddId": "554337906",
+       "oddId": "554545593",
+       "value": "20/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545593~20/1&bet=1",
+       "player": "Cristian Martinez"
+      },
+      {
+       "oddId": "554545546",
        "value": "25/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337906~25/1&bet=1",
-       "player": "Kristoffer Haugen"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545546~25/1&bet=1",
+       "player": "Alaa Ghram"
       },
       {
-       "oddId": "554337765",
+       "oddId": "554545623",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545623~25/1&bet=1",
+       "player": "Alen Mustafic"
+      },
+      {
+       "oddId": "554545625",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545625~25/1&bet=1",
+       "player": "Danylo Ignatenko"
+      },
+      {
+       "oddId": "554545628",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545628~25/1&bet=1",
+       "player": "Pedro Henrique Azevedo"
+      },
+      {
+       "oddId": "554545526",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545526~25/1&bet=1",
+       "player": "Peter Pokorny"
+      },
+      {
+       "oddId": "554545611",
        "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337765~28/1&bet=1",
-       "player": "Gianni Stensness"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545611~28/1&bet=1",
+       "player": "Cesar Blackman"
       },
       {
-       "oddId": "554337915",
+       "oddId": "554545551",
        "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337915~28/1&bet=1",
-       "player": "Gijs Smal"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545551~28/1&bet=1",
+       "player": "Mykola Matviyenko"
       },
       {
-       "oddId": "554337774",
+       "oddId": "554545553",
        "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337774~28/1&bet=1",
-       "player": "Givairo Read"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545553~28/1&bet=1",
+       "player": "Samuel Kozlovsky"
       },
       {
-       "oddId": "554337851",
+       "oddId": "554545534",
        "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337851~28/1&bet=1",
-       "player": "Javier Lopez"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545534~28/1&bet=1",
+       "player": "Vinicius Tobias"
       },
       {
-       "oddId": "554337843",
-       "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337843~28/1&bet=1",
-       "player": "Tsuyoshi Watanabe"
-      },
-      {
-       "oddId": "554337785",
-       "value": "28/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337785~28/1&bet=1",
-       "player": "Viljar Vevatne"
-      },
-      {
-       "oddId": "554337777",
+       "oddId": "554545559",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337777~33/1&bet=1",
-       "player": "Anders Baertelsen"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545559~33/1&bet=1",
+       "player": "Irakli Azarovi"
       },
       {
-       "oddId": "554337811",
+       "oddId": "554545570",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337811~33/1&bet=1",
-       "player": "Essien Bassey"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545570~33/1&bet=1",
+       "player": "Kenan Bajric"
       },
       {
-       "oddId": "554337855",
+       "oddId": "554545614",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337855~33/1&bet=1",
-       "player": "Henrik Falchener"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545614~33/1&bet=1",
+       "player": "Marlon da Silva"
       },
       {
-       "oddId": "554337893",
+       "oddId": "554545499",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337893~33/1&bet=1",
-       "player": "Mika Marmol"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545499~33/1&bet=1",
+       "player": "Maximilian Marko"
       },
       {
-       "oddId": "554337835",
+       "oddId": "554545520",
        "value": "33/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337835~33/1&bet=1",
-       "player": "Oussama Targhaline"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545520~33/1&bet=1",
+       "player": "Sandro Cruz"
       },
       {
-       "oddId": "554337824",
+       "oddId": "554545599",
+       "value": "33/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545599~33/1&bet=1",
+       "player": "Valeriy Bondar"
+      },
+      {
+       "oddId": "554545562",
        "value": "40/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337824~40/1&bet=1",
-       "player": "Henrik Heggheim"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545562~40/1&bet=1",
+       "player": "Robert Tomanek"
       },
       {
-       "oddId": "554337882",
+       "oddId": "554545592",
        "value": "40/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337882~40/1&bet=1",
-       "player": "Jesper Daland"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545592~40/1&bet=1",
+       "player": "Sahmkou Camara"
       },
       {
-       "oddId": "554337841",
+       "oddId": "554545574",
        "value": "40/1",
-       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119709-554337841~40/1&bet=1",
-       "player": "Tobias Moi"
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545574~40/1&bet=1",
+       "player": "Svetozar Markovic"
+      },
+      {
+       "oddId": "554545587",
+       "value": "50/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204119759-554545587~50/1&bet=1",
+       "player": "Kevin Wimmer"
       }
      ]
     }
@@ -2126,7 +2186,7 @@
       "bets",
       "bet-365"
      ],
-     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204119709-391701587~11/10",
+     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204119759-391706107~17/4",
      "text": "Home Bet",
      "shortText": "Home Bet",
      "isExternal": true,
@@ -2140,7 +2200,7 @@
       "bets",
       "bet-365"
      ],
-     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204119709-391701601~21/10",
+     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204119759-391706113~8/13",
      "text": "Away Bet",
      "shortText": "Away Bet",
      "isExternal": true,
@@ -2154,7 +2214,7 @@
       "bets",
       "bet-365"
      ],
-     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204119709-391701598~29/10",
+     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204119759-391706111~31/10",
      "text": "Draw Bet",
      "shortText": "Draw Bet",
      "isExternal": true,
@@ -2184,25 +2244,25 @@
      }
     ]
    },
-   "details": "VFK +115",
-   "overUnder": 3.5,
-   "spread": -0.5,
-   "overOdds": -125,
-   "underOdds": 100,
+   "details": "SHK -155",
+   "overUnder": 2.5,
+   "spread": 0.5,
+   "overOdds": -150,
+   "underOdds": 120,
    "awayTeamOdds": {
-    "favorite": false,
-    "underdog": true,
-    "moneyLine": 200,
-    "spreadOdds": -145,
+    "favorite": true,
+    "underdog": false,
+    "moneyLine": -155,
+    "spreadOdds": -170,
     "team": {
-     "id": "142",
-     "uid": "s:600~t:142",
-     "location": "Feyenoord Rotterdam",
-     "name": "Feyenoord Rotterdam",
-     "abbreviation": "FEY",
-     "displayName": "Feyenoord Rotterdam",
-     "shortDisplayName": "Feyenoord",
-     "color": "ef2f24",
+     "id": "493",
+     "uid": "s:600~t:493",
+     "location": "Shakhtar Donetsk",
+     "name": "Shakhtar Donetsk",
+     "abbreviation": "SHK",
+     "displayName": "Shakhtar Donetsk",
+     "shortDisplayName": "Shakhtar",
+     "color": "ff5900",
      "isActive": true,
      "links": [
       {
@@ -2212,7 +2272,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/club/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/club/_/id/493/shakhtar-donetsk",
        "text": "Clubhouse",
        "shortText": "Clubhouse",
        "isExternal": false,
@@ -2225,7 +2285,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/stats/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/stats/_/id/493/shakhtar-donetsk",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -2239,7 +2299,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=stats",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=stats",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -2252,7 +2312,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/fixtures/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/493/shakhtar-donetsk",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -2266,7 +2326,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=scores",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -2279,7 +2339,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/results/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/results/_/id/493/shakhtar-donetsk",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -2293,7 +2353,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=scores",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -2320,7 +2380,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=standings",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=standings",
        "text": "Standings",
        "shortText": "Standings",
        "isExternal": false,
@@ -2333,7 +2393,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/squad/_/id/142/feyenoord-rotterdam",
+       "href": "https://www.espn.com/soccer/team/squad/_/id/493/shakhtar-donetsk",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -2347,7 +2407,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:142&section=squad",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:493&section=squad",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -2358,19 +2418,19 @@
     "favoriteAtOpen": true
    },
    "homeTeamOdds": {
-    "favorite": true,
-    "underdog": false,
-    "moneyLine": 115,
-    "spreadOdds": 105,
+    "favorite": false,
+    "underdog": true,
+    "moneyLine": 400,
+    "spreadOdds": 120,
     "team": {
-     "id": "510",
-     "uid": "s:600~t:510",
-     "location": "Viking FK",
-     "name": "Viking FK",
-     "abbreviation": "VFK",
-     "displayName": "Viking FK",
-     "shortDisplayName": "Viking FK",
-     "color": "000080",
+     "id": "521",
+     "uid": "s:600~t:521",
+     "location": "Slovan Bratislava",
+     "name": "Slovan Bratislava",
+     "abbreviation": "SLB",
+     "displayName": "Slovan Bratislava",
+     "shortDisplayName": "S Bratislava",
+     "color": "81c0ff",
      "isActive": true,
      "links": [
       {
@@ -2380,7 +2440,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/club/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/club/_/id/521/slovan-bratislava",
        "text": "Clubhouse",
        "shortText": "Clubhouse",
        "isExternal": false,
@@ -2393,7 +2453,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/stats/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/stats/_/id/521/slovan-bratislava",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -2407,7 +2467,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=stats",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=stats",
        "text": "Stats",
        "shortText": "Stats",
        "isExternal": false,
@@ -2420,7 +2480,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/fixtures/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/521/slovan-bratislava",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -2434,7 +2494,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=scores",
        "text": "Fixtures",
        "shortText": "Fixtures",
        "isExternal": false,
@@ -2447,7 +2507,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/results/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/results/_/id/521/slovan-bratislava",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -2461,7 +2521,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=scores",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=scores",
        "text": "Results",
        "shortText": "Results",
        "isExternal": false,
@@ -2488,7 +2548,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=standings",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=standings",
        "text": "Standings",
        "shortText": "Standings",
        "isExternal": false,
@@ -2501,7 +2561,7 @@
         "desktop",
         "team"
        ],
-       "href": "https://www.espn.com/soccer/team/squad/_/id/510/viking-fk",
+       "href": "https://www.espn.com/soccer/team/squad/_/id/521/slovan-bratislava",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -2515,7 +2575,7 @@
         "app",
         "team"
        ],
-       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:510&section=squad",
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:521&section=squad",
        "text": "Squad",
        "shortText": "Squad",
        "isExternal": false,
@@ -2526,7 +2586,7 @@
     "favoriteAtOpen": false
    },
    "drawOdds": {
-    "moneyLine": 300
+    "moneyLine": 320
    },
    "links": [
     {
@@ -2537,7 +2597,7 @@
       "bets",
       "draftkings"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_1",
      "text": "Home Bet",
      "shortText": "Home Bet",
      "isExternal": true,
@@ -2547,7 +2607,7 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "home",
        "betType": "straight"
       }
@@ -2561,7 +2621,7 @@
       "bets",
       "draftkings"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_3",
      "text": "Away Bet",
      "shortText": "Away Bet",
      "isExternal": true,
@@ -2571,7 +2631,7 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "away",
        "betType": "straight"
       }
@@ -2585,7 +2645,7 @@
       "bets",
       "draftkings"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_2",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_2",
      "text": "Draw Bet",
      "shortText": "Draw Bet",
      "isExternal": true,
@@ -2595,7 +2655,7 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "draw",
        "betType": "straight"
       }
@@ -2608,7 +2668,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0HC87426009N50_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0HC87426111P50_1",
      "text": "Home Point Spread",
      "shortText": "Home Point Spread",
      "isExternal": true,
@@ -2618,10 +2678,10 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "none",
        "betType": "straight",
-       "betDetails": "Spread:VFK-0.5"
+       "betDetails": "Spread:SLB+0.5"
       }
      }
     },
@@ -2632,7 +2692,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0HC87426009P50_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0HC87426111N50_3",
      "text": "Away Point Spread",
      "shortText": "Away Point Spread",
      "isExternal": true,
@@ -2642,10 +2702,10 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "none",
        "betType": "straight",
-       "betDetails": "Spread:FEY+0.5"
+       "betDetails": "Spread:SHK-0.5"
       }
      }
     },
@@ -2656,7 +2716,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0OU87426004O350_1",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0OU87426106O250_1",
      "text": "Over Odds",
      "shortText": "Over Odds",
      "isExternal": true,
@@ -2666,10 +2726,10 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "over",
        "betType": "straight",
-       "betDetails": "Over:3.5"
+       "betDetails": "Over:2.5"
       }
      }
     },
@@ -2680,7 +2740,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0OU87426004U350_3",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0OU87426106U250_3",
      "text": "Under Odds",
      "shortText": "Under Odds",
      "isExternal": true,
@@ -2690,10 +2750,10 @@
       "tags": {
        "league": "uefa.champions",
        "sport": "soccer",
-       "gameId": 401915290,
+       "gameId": 401915282,
        "betSide": "under",
        "betType": "straight",
-       "betDetails": "Under:3.5"
+       "betDetails": "Under:2.5"
       }
      }
     },
@@ -2704,7 +2764,7 @@
       "desktop",
       "bets"
      ],
-     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354",
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357",
      "text": "Game",
      "shortText": "Game",
      "isExternal": true,
@@ -2716,7 +2776,7 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+115",
+      "odds": "+400",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2725,7 +2785,7 @@
         "bets",
         "draftkings"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_1",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_1",
        "text": "Home Bet",
        "shortText": "Home Bet",
        "isExternal": true,
@@ -2735,7 +2795,7 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "home",
          "betType": "straight"
         }
@@ -2743,12 +2803,12 @@
       }
      },
      "open": {
-      "odds": "+160"
+      "odds": "+300"
      }
     },
     "away": {
      "close": {
-      "odds": "+200",
+      "odds": "-155",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2757,7 +2817,7 @@
         "bets",
         "draftkings"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_3",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_3",
        "text": "Away Bet",
        "shortText": "Away Bet",
        "isExternal": true,
@@ -2767,7 +2827,7 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "away",
          "betType": "straight"
         }
@@ -2775,12 +2835,12 @@
       }
      },
      "open": {
-      "odds": "+135"
+      "odds": "-130"
      }
     },
     "draw": {
      "close": {
-      "odds": "+300",
+      "odds": "+320",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2789,7 +2849,7 @@
         "bets",
         "draftkings"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0ML87425726_2",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0ML87425725_2",
        "text": "Draw Bet",
        "shortText": "Draw Bet",
        "isExternal": true,
@@ -2799,7 +2859,7 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "draw",
          "betType": "straight"
         }
@@ -2816,8 +2876,8 @@
     "shortDisplayName": "Spread",
     "home": {
      "close": {
-      "line": "-0.5",
-      "odds": "+105",
+      "line": "+0.5",
+      "odds": "+120",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2825,7 +2885,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0HC87426009N50_1",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0HC87426111P50_1",
        "text": "Home Point Spread",
        "shortText": "Home Point Spread",
        "isExternal": true,
@@ -2835,23 +2895,23 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "none",
          "betType": "straight",
-         "betDetails": "Spread:VFK-0.5"
+         "betDetails": "Spread:SLB+0.5"
         }
        }
       }
      },
      "open": {
       "line": "+0.5",
-      "odds": "-185"
+      "odds": "-110"
      }
     },
     "away": {
      "close": {
-      "line": "+0.5",
-      "odds": "-145",
+      "line": "-0.5",
+      "odds": "-170",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2859,7 +2919,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0HC87426009P50_3",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0HC87426111N50_3",
        "text": "Away Point Spread",
        "shortText": "Away Point Spread",
        "isExternal": true,
@@ -2869,17 +2929,17 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "none",
          "betType": "straight",
-         "betDetails": "Spread:FEY+0.5"
+         "betDetails": "Spread:SHK-0.5"
         }
        }
       }
      },
      "open": {
       "line": "-0.5",
-      "odds": "+120"
+      "odds": "-140"
      }
     }
    },
@@ -2888,8 +2948,8 @@
     "shortDisplayName": "Total",
     "over": {
      "close": {
-      "line": "o3.5",
-      "odds": "-125",
+      "line": "o2.5",
+      "odds": "-150",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2897,7 +2957,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0OU87426004O350_1",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0OU87426106O250_1",
        "text": "Over Odds",
        "shortText": "Over Odds",
        "isExternal": true,
@@ -2907,23 +2967,23 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "over",
          "betType": "straight",
-         "betDetails": "Over:3.5"
+         "betDetails": "Over:2.5"
         }
        }
       }
      },
      "open": {
-      "line": "o3.5",
-      "odds": "-115"
+      "line": "o2.5",
+      "odds": "-175"
      }
     },
     "under": {
      "close": {
-      "line": "u3.5",
-      "odds": "+100",
+      "line": "u2.5",
+      "odds": "+120",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2931,7 +2991,7 @@
         "desktop",
         "bets"
        ],
-       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091354%3Foutcomes%3D0OU87426004U350_3",
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35091357%3Foutcomes%3D0OU87426106U250_3",
        "text": "Under Odds",
        "shortText": "Under Odds",
        "isExternal": true,
@@ -2941,17 +3001,17 @@
         "tags": {
          "league": "uefa.champions",
          "sport": "soccer",
-         "gameId": 401915290,
+         "gameId": 401915282,
          "betSide": "under",
          "betType": "straight",
-         "betDetails": "Under:3.5"
+         "betDetails": "Under:2.5"
         }
        }
       }
      },
      "open": {
-      "line": "u3.5",
-      "odds": "-115"
+      "line": "u2.5",
+      "odds": "+125"
      }
     }
    },
@@ -2962,7 +3022,7 @@
      "desktop",
      "event"
     ],
-    "href": "https://www.espn.com/soccer/odds/_/gameId/401915290",
+    "href": "https://www.espn.com/soccer/odds/_/gameId/401915282",
     "text": "See More Odds and Props",
     "shortText": "Odds",
     "isExternal": false,
