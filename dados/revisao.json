@@ -1,163 +1,274 @@
 {
- "geradoEm": "2026-12-10T06:17:00.834Z",
- "jogos": 511,
+ "geradoEm": "2026-12-11T03:33:43.431Z",
+ "jogos": 547,
  "porFamilia": {
   "resultado": {
-   "n": 9172,
-   "llModelo": 0.4904,
-   "llMercado": 0.4753,
-   "nMercado": 9136,
-   "llModeloComMercado": 0.4887,
-   "brier": 0.1602,
+   "n": 9818,
+   "llModelo": 0.4886,
+   "llMercado": 0.4735,
+   "nMercado": 9764,
+   "llModeloComMercado": 0.4871,
+   "brier": 0.1596,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 12264,
+   "n": 13128,
    "llModelo": 0.5357,
-   "llMercado": 0.5301,
-   "nMercado": 12216,
-   "llModeloComMercado": 0.5352,
-   "brier": 0.1793,
+   "llMercado": 0.5306,
+   "nMercado": 13056,
+   "llModeloComMercado": 0.5354,
+   "brier": 0.1794,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 7154,
-   "llModelo": 0.5958,
-   "llMercado": 0.595,
-   "nMercado": 7126,
-   "llModeloComMercado": 0.596,
-   "brier": 0.2053,
+   "n": 7658,
+   "llModelo": 0.5925,
+   "llMercado": 0.5924,
+   "nMercado": 7616,
+   "llModeloComMercado": 0.5931,
+   "brier": 0.204,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 12264,
-   "llModelo": 0.6237,
+   "n": 13128,
+   "llModelo": 0.6181,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2165,
+   "brier": 0.2139,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 11242,
-   "llModelo": 0.5528,
+   "n": 12034,
+   "llModelo": 0.5578,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.187,
+   "brier": 0.189,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1362,
-  "acertos": 974,
-  "esperado": 952.5891
+  "n": 1462,
+  "acertos": 1048,
+  "esperado": 1022.1425
  },
  "jogadores": {
-  "n": 4043,
-  "marcaram": 569,
-  "previsto": 918.0697,
-  "llModelo": 0.4143,
-  "comOdd": 2317,
-  "marcaramComOdd": 368,
-  "previstoModeloComOdd": 532.9431,
-  "implicitoBrutoComOdd": 754.2512,
+  "n": 4335,
+  "marcaram": 617,
+  "previsto": 980.4233,
+  "llModelo": 0.4162,
+  "comOdd": 2447,
+  "marcaramComOdd": 393,
+  "previstoModeloComOdd": 562.4849,
+  "implicitoBrutoComOdd": 796.63,
   "apostasModeloAcimaDaOdd": {
-   "n": 60,
-   "retorno": -0.5475
+   "n": 65,
+   "retorno": -0.5438
   },
   "faixas": [
    {
     "de": 0,
-    "n": 161,
-    "previsto": 0.0814,
-    "aconteceu": 0.0311
+    "n": 181,
+    "previsto": 0.0816,
+    "aconteceu": 0.0387
    },
    {
     "de": 0.1,
-    "n": 1569,
-    "previsto": 0.159,
-    "aconteceu": 0.0956
+    "n": 1687,
+    "previsto": 0.1581,
+    "aconteceu": 0.0972
    },
    {
     "de": 0.2,
-    "n": 1562,
-    "previsto": 0.2422,
-    "aconteceu": 0.1447
+    "n": 1669,
+    "previsto": 0.2421,
+    "aconteceu": 0.1462
    },
    {
     "de": 0.3,
-    "n": 567,
-    "previsto": 0.3392,
-    "aconteceu": 0.2169
+    "n": 604,
+    "previsto": 0.3397,
+    "aconteceu": 0.2185
    },
    {
     "de": 0.4,
-    "n": 147,
-    "previsto": 0.4359,
+    "n": 153,
+    "previsto": 0.436,
     "aconteceu": 0.3333
    },
    {
     "de": 0.5,
-    "n": 37,
-    "previsto": 0.5613,
-    "aconteceu": 0.4324
+    "n": 41,
+    "previsto": 0.5611,
+    "aconteceu": 0.4634
    }
   ]
  },
  "palpites": {
   "principal": {
-   "n": 433,
-   "acertos": 267,
-   "previsto": 0.6366,
-   "comOdd": 433,
-   "lucro": -33.94,
-   "oddMedia": 1.5167,
-   "retorno": -0.0784,
-   "retornoMelhorOdd": -0.0777
+   "n": 469,
+   "acertos": 284,
+   "previsto": 0.6356,
+   "comOdd": 469,
+   "lucro": -44.84,
+   "oddMedia": 1.5179,
+   "retorno": -0.0956,
+   "retornoMelhorOdd": -0.095
   },
   "destaque": {
-   "n": 214,
-   "acertos": 142,
-   "previsto": 0.6995,
-   "comOdd": 214,
-   "lucro": -24.34,
-   "oddMedia": 1.3365,
-   "retorno": -0.1137,
-   "retornoMelhorOdd": -0.1137
+   "n": 227,
+   "acertos": 150,
+   "previsto": 0.6996,
+   "comOdd": 227,
+   "lucro": -26.51,
+   "oddMedia": 1.3371,
+   "retorno": -0.1168,
+   "retornoMelhorOdd": -0.1168
   },
   "oddMaior": {
-   "n": 225,
-   "acertos": 115,
-   "previsto": 0.4902,
-   "comOdd": 225,
-   "lucro": 0.76,
-   "oddMedia": 1.9993,
-   "retorno": 0.0034,
-   "retornoMelhorOdd": 0.0048
+   "n": 238,
+   "acertos": 121,
+   "previsto": 0.4899,
+   "comOdd": 238,
+   "lucro": 0.1,
+   "oddMedia": 2.0023,
+   "retorno": 0.0004,
+   "retornoMelhorOdd": 0.0019
   },
   "jogador": {
-   "n": 283,
-   "acertos": 57,
-   "previsto": 0.3219,
-   "comOdd": 283,
-   "lucro": -128.7663,
-   "oddMedia": 3.209,
-   "retorno": -0.455,
-   "retornoMelhorOdd": -0.455
+   "n": 298,
+   "acertos": 62,
+   "previsto": 0.3228,
+   "comOdd": 298,
+   "lucro": -126.9052,
+   "oddMedia": 3.2308,
+   "retorno": -0.4259,
+   "retornoMelhorOdd": -0.4259
   }
  },
  "movimentoDoMercado": {
-  "n": 752,
-  "aFavorDoModelo": 472,
-  "medio": 0.0071
+  "n": 805,
+  "aFavorDoModelo": 502,
+  "medio": 0.0066
  },
  "dias": [
+  {
+   "dia": "2026-12-12",
+   "jogos": [
+    {
+     "id": "401874820",
+     "jogo": "Cagliari × Venezia",
+     "comp": "ita.1",
+     "inicio": "2026-12-12T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401874982",
+     "jogo": "Lecce × Sassuolo",
+     "comp": "ita.1",
+     "inicio": "2026-12-12T17:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401876370",
+     "jogo": "Paris Saint-Germain × Paris FC",
+     "comp": "fra.1",
+     "inicio": "2026-12-12T16:15Z",
+     "pendente": true
+    },
+    {
+     "id": "401878742",
+     "jogo": "Manchester City × Chelsea",
+     "comp": "eng.1",
+     "inicio": "2026-12-12T17:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401878743",
+     "jogo": "Liverpool × Leeds United",
+     "comp": "eng.1",
+     "inicio": "2026-12-12T15:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401878744",
+     "jogo": "Ipswich Town × Newcastle United",
+     "comp": "eng.1",
+     "inicio": "2026-12-12T15:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401879206",
+     "jogo": "Fulham × Brentford",
+     "comp": "eng.1",
+     "inicio": "2026-12-12T15:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401882767",
+     "jogo": "Villarreal × Rayo Vallecano",
+     "comp": "esp.1",
+     "inicio": "2026-12-12T15:15Z",
+     "pendente": true
+    },
+    {
+     "id": "401882770",
+     "jogo": "Málaga × Barcelona",
+     "comp": "esp.1",
+     "inicio": "2026-12-12T17:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401882771",
+     "jogo": "Levante × Alavés",
+     "comp": "esp.1",
+     "inicio": "2026-12-12T13:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401884701",
+     "jogo": "SC Paderborn 07 × SV Elversberg",
+     "comp": "ger.1",
+     "inicio": "2026-12-12T14:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401884703",
+     "jogo": "FC Cologne × RB Leipzig",
+     "comp": "ger.1",
+     "inicio": "2026-12-12T14:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401884705",
+     "jogo": "Borussia Mönchengladbach × Eintracht Frankfurt",
+     "comp": "ger.1",
+     "inicio": "2026-12-12T17:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401884708",
+     "jogo": "VfB Stuttgart × 1. FC Union Berlin",
+     "comp": "ger.1",
+     "inicio": "2026-12-12T14:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401884709",
+     "jogo": "Borussia Dortmund × FC Augsburg",
+     "comp": "ger.1",
+     "inicio": "2026-12-12T14:30Z",
+     "pendente": true
+    }
+   ],
+   "sugestoes": []
+  },
   {
    "dia": "2026-12-11",
    "jogos": [
@@ -200,252 +311,1993 @@
      "jogo": "Lyon × Union St.-Gilloise",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.71,
+       "casa": null,
+       "chance": 0.5642,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.875,
+       "casa": "Bet 365",
+       "chance": 0.5347,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Ernest Nuamah marca",
+       "odd": 2.875,
+       "chance": 0.2934,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Lyon",
+      "p": 0.4817,
+      "pMercado": 0.3938,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Lyon ou empate",
+       "p": 0.7265,
+       "odd": 1.4,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.67,
+       "odd": 1.34,
+       "ok": 0
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5748,
+       "odd": 1.71,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915486",
      "jogo": "Lech Poznan × Ferencvaros",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ferencvaros ou empate",
+       "odd": 1.4,
+       "casa": "Bet 365",
+       "chance": 0.6337,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Leo Bengtsson marca",
+       "odd": 4.75,
+       "chance": 0.2285,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Lech Poznan",
+      "p": 0.3901,
+      "pMercado": 0.3426,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Lech Poznan ou Ferencvaros)",
+       "p": 0.7602,
+       "odd": 1.3,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6337,
+       "odd": 1.64,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 4,5 gols",
+       "p": 0.7863,
+       "odd": 1.13,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915487",
      "jogo": "NK Celje × Olympiacos",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.45,
+       "casa": null,
+       "chance": 0.6661,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.81,
+       "casa": null,
+       "chance": 0.5387,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Jota Silva marca",
+       "odd": 3.25,
+       "chance": 0.2826,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Olympiacos",
+      "p": 0.5355,
+      "pMercado": 0.6333,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6771,
+       "odd": 1.45,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (NK Celje ou Olympiacos)",
+       "p": 0.7628,
+       "odd": 1.2,
+       "ok": 0
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5525,
+       "odd": 1.81,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915488",
      "jogo": "AFC Bournemouth × Viktoria Plzen",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.38,
+       "casa": null,
+       "chance": 0.6792,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Marcus Tavernier marca",
+       "odd": 2.1,
+       "chance": 0.3933,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória AFC Bournemouth",
+      "p": 0.7837,
+      "pMercado": 0.7838,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.67,
+       "odd": 1.38,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória AFC Bournemouth",
+       "p": 0.7837,
+       "odd": 1.26,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (AFC Bournemouth ou Viktoria Plzen)",
+       "p": 0.8608,
+       "odd": 1.13,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915489",
      "jogo": "RB Salzburg × Sparta Prague",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.5,
+       "casa": null,
+       "chance": 0.6143,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Sparta Prague ou empate",
+       "odd": 1.8,
+       "casa": "Bet 365",
+       "chance": 0.5268,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "John Mercado marca",
+       "odd": 4,
+       "chance": 0.2084,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória RB Salzburg",
+      "p": 0.4625,
+      "pMercado": 0.4839,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "RB Salzburg ou empate",
+       "p": 0.7056,
+       "odd": 1.33,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6498,
+       "odd": 1.61,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5954,
+       "odd": 1.5,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915490",
      "jogo": "Real Sociedad × Torreense",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      3,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 4,5 gols",
+       "odd": 1.42,
+       "casa": null,
+       "chance": 0.6527,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Cartões: mais de 4,5",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.6916,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Orri Óskarsson marca",
+       "odd": 1.6666666666666665,
+       "chance": 0.5123,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Real Sociedad",
+      "p": 0.8483,
+      "pMercado": 0.8724,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.7547,
+       "odd": 1.3,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Real Sociedad",
+       "p": 0.8483,
+       "odd": 1.14,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915491",
      "jogo": "Benfica × OFI Crete",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      6,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 4,5 gols",
+       "odd": 1.52,
+       "casa": null,
+       "chance": 0.6044,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Benfica: mais de 2,5 gols",
+       "odd": 1.45,
+       "casa": null,
+       "chance": 0.6781,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Vangelis Pavlidis marca",
+       "odd": 1.4444444444444444,
+       "chance": 0.651,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Benfica",
+      "p": 0.9042,
+      "pMercado": 0.8721,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 3,5 gols",
+       "p": 0.6103,
+       "odd": 1.67,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915492",
      "jogo": "Bayer Leverkusen × Besiktas",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      4,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.38,
+       "casa": null,
+       "chance": 0.6988,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Bayer Leverkusen: mais de 1,5 gols",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.7278,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Patrik Schick marca",
+       "odd": 1.9090909090909092,
+       "chance": 0.5602,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Bayer Leverkusen",
+      "p": 0.7422,
+      "pMercado": 0.6676,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 4,5 gols",
+       "p": 0.6925,
+       "odd": 1.32,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Bayer Leverkusen",
+       "p": 0.7422,
+       "odd": 1.46,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5768,
+       "odd": 1.55,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Bayer Leverkusen ou Besiktas)",
+       "p": 0.8483,
+       "odd": 1.17,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915493",
      "jogo": "AC Milan × Sunderland",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      3,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória AC Milan",
+       "odd": 1.8,
+       "casa": "DraftKings",
+       "chance": 0.533,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 1.875,
+       "casa": "Bet 365",
+       "chance": 0.5255,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Alphadjo Cissè marca",
+       "odd": 3,
+       "chance": 0.2904,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória AC Milan",
+      "p": 0.525,
+      "pMercado": 0.5411,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7135,
+       "odd": 1.27,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (AC Milan ou Sunderland)",
+       "p": 0.7422,
+       "odd": 1.25,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915494",
      "jogo": "AZ Alkmaar × SK Sturm Graz",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória AZ Alkmaar",
+       "odd": 1.435,
+       "casa": "DraftKings",
+       "chance": 0.6638,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "SK Sturm Graz: menos de 3,5 escanteios",
+       "odd": 1.34,
+       "casa": null,
+       "chance": 0.6967,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Jizz Hornkamp marca",
+       "odd": 2.875,
+       "chance": 0.3896,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória AZ Alkmaar",
+      "p": 0.6459,
+      "pMercado": 0.6816,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória AZ Alkmaar",
+       "p": 0.6459,
+       "odd": 1.43,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6417,
+       "odd": 1.67,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (AZ Alkmaar ou SK Sturm Graz)",
+       "p": 0.7975,
+       "odd": 1.17,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915495",
      "jogo": "Marseille × Celta Vigo",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.6799,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Celta Vigo: menos de 3,5 escanteios",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.6871,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Amine Gouiri marca",
+       "odd": 2.75,
+       "chance": 0.341,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Marseille",
+      "p": 0.5167,
+      "pMercado": 0.41,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6613,
+       "odd": 1.36,
+       "ok": 1
+      },
+      {
+       "rotulo": "Marseille ou empate",
+       "p": 0.7543,
+       "odd": 1.4,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5724,
+       "odd": 1.69,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915496",
      "jogo": "Jagiellonia Bialystok × Crystal Palace",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      2,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Crystal Palace",
+       "odd": 1.7,
+       "casa": "Bet 365",
+       "chance": 0.5939,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Jagiellonia Bialystok: menos de 1,5 gols",
+       "odd": 1.37,
+       "casa": null,
+       "chance": 0.7298,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Kamil Jozwiak marca",
+       "odd": 7.5,
+       "chance": 0.1439,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Crystal Palace",
+      "p": 0.6094,
+      "pMercado": 0.5783,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6806,
+       "odd": 1.53,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Jagiellonia Bialystok ou Crystal Palace)",
+       "p": 0.7801,
+       "odd": 1.22,
+       "ok": 0
+      },
+      {
+       "rotulo": "Vitória Crystal Palace",
+       "p": 0.6094,
+       "odd": 1.69,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915497",
      "jogo": "Stade Rennais × Dinamo Zagreb",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.606,
+       "casa": "DraftKings",
+       "chance": 0.6127,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Esteban Lepaul marca",
+       "odd": 2.5,
+       "chance": 0.5131,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Stade Rennais",
+      "p": 0.6531,
+      "pMercado": 0.5517,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6365,
+       "odd": 1.61,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Stade Rennais ou Dinamo Zagreb)",
+       "p": 0.8079,
+       "odd": 1.22,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5733,
+       "odd": 1.63,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915498",
      "jogo": "Omonia Nicosia × Celtic",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      2,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.52,
+       "casa": null,
+       "chance": 0.6357,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Escanteios: mais de 8,5",
+       "odd": 1.33,
+       "casa": null,
+       "chance": 0.7014,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Celtic",
+      "p": 0.3929,
+      "pMercado": 0.4399,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6483,
+       "odd": 1.52,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Omonia Nicosia ou Celtic)",
+       "p": 0.7525,
+       "odd": 1.27,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6047,
+       "odd": 1.53,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915499",
      "jogo": "Hapoel Be'er × Juventus",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      5
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.42,
+       "casa": null,
+       "chance": 0.649,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Juventus",
+      "p": 0.7585,
+      "pMercado": 0.7792,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória Juventus",
+       "p": 0.7585,
+       "odd": 1.27,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.63,
+       "odd": 1.42,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Hapoel Be'er ou Juventus)",
+       "p": 0.8454,
+       "odd": 1.14,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915500",
      "jogo": "Ararat-Armenia × NEC Nijmegen",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      2,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.4,
+       "casa": null,
+       "chance": 0.6785,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "NEC Nijmegen: mais de 4,5 escanteios",
+       "odd": 1.31,
+       "casa": null,
+       "chance": 0.7076,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Zhirayr Shaghoyan marca",
+       "odd": 6,
+       "chance": 0.1703,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória NEC Nijmegen",
+      "p": 0.5933,
+      "pMercado": 0.6676,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.678,
+       "odd": 1.4,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6409,
+       "odd": 1.57,
+       "ok": 1
+      },
+      {
+       "rotulo": "NEC Nijmegen ou empate",
+       "p": 0.7952,
+       "odd": 1.14,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória NEC Nijmegen",
+       "p": 0.5933,
+       "odd": 1.46,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915510",
      "jogo": "Levski Sofia × Lillestrom",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      3,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Levski Sofia",
+       "odd": 1.727,
+       "casa": "Bet 365",
+       "chance": 0.5631,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 1.909,
+       "casa": "DraftKings",
+       "chance": 0.5109,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Ylldren Ibrahimaj marca",
+       "odd": 8,
+       "chance": 0.1067,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Levski Sofia",
+      "p": 0.5573,
+      "pMercado": 0.5689,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7282,
+       "odd": 1.26,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Levski Sofia ou Lillestrom)",
+       "p": 0.7535,
+       "odd": 1.25,
+       "ok": 0
+      },
+      {
+       "rotulo": "Vitória Levski Sofia",
+       "p": 0.5573,
+       "odd": 1.72,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915511",
      "jogo": "Anderlecht × TSG Hoffenheim",
      "comp": "uefa.europa",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      4
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "TSG Hoffenheim ou empate",
+       "odd": 1.5,
+       "casa": "Bet 365",
+       "chance": 0.639,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória TSG Hoffenheim",
+       "odd": 2.5,
+       "casa": "DraftKings",
+       "chance": 0.3913,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória TSG Hoffenheim",
+      "p": 0.3988,
+      "pMercado": 0.3838,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Anderlecht ou TSG Hoffenheim)",
+       "p": 0.7523,
+       "odd": 1.25,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6032,
+       "odd": 1.44,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.8014,
+       "odd": 1.12,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915628",
      "jogo": "Mjällby AIF × Pafos",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      0,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.76,
+       "casa": null,
+       "chance": 0.5209,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 1.87,
+       "casa": "DraftKings",
+       "chance": 0.5108,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Mjällby AIF: mais de 4,5 escanteios",
+       "odd": 1.32,
+       "casa": null,
+       "chance": 0.7041,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Mjällby AIF",
+      "p": 0.5224,
+      "pMercado": 0.3923,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7343,
+       "odd": 1.3,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Mjällby AIF ou Pafos)",
+       "p": 0.7479,
+       "odd": 1.31,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915629",
      "jogo": "Egnatia × Kauno Zalgiris",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      3,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.38,
+       "casa": null,
+       "chance": 0.6769,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória Egnatia",
+       "odd": 1.769,
+       "casa": "DraftKings",
+       "chance": 0.5749,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Egnatia",
+      "p": 0.5999,
+      "pMercado": 0.5499,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6657,
+       "odd": 1.38,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Egnatia ou Kauno Zalgiris)",
+       "p": 0.7801,
+       "odd": 1.25,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória Egnatia",
+       "p": 0.5999,
+       "odd": 1.77,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915630",
      "jogo": "Sint-Truidense × Ajax Amsterdam",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.5,
+       "casa": null,
+       "chance": 0.6097,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Ajax Amsterdam: mais de 3,5 escanteios",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.6871,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Sint-Truidense",
+      "p": 0.4221,
+      "pMercado": 0.273,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Sem empate (Sint-Truidense ou Ajax Amsterdam)",
+       "p": 0.7492,
+       "odd": 1.25,
+       "ok": 1
+      },
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7877,
+       "odd": 1.13,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5855,
+       "odd": 1.5,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915732",
      "jogo": "Brighton & Hove Albion × AS Monaco",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Brighton & Hove Albion",
+       "odd": 1.488,
+       "casa": "DraftKings",
+       "chance": 0.6671,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Mais de 3,5 gols",
+       "odd": 2.54,
+       "casa": null,
+       "chance": 0.3798,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Brighton & Hove Albion",
+      "p": 0.6794,
+      "pMercado": 0.6549,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória Brighton & Hove Albion",
+       "p": 0.6794,
+       "odd": 1.49,
+       "ok": 0
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6136,
+       "odd": 1.51,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Brighton & Hove Albion ou AS Monaco)",
+       "p": 0.8125,
+       "odd": 1.18,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915733",
      "jogo": "SC Freiburg × Panathinaikos",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.37,
+       "casa": null,
+       "chance": 0.692,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória SC Freiburg",
+      "p": 0.597,
+      "pMercado": 0.5393,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6923,
+       "odd": 1.37,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (SC Freiburg ou Panathinaikos)",
+       "p": 0.7745,
+       "odd": 1.25,
+       "ok": 1
+      },
+      {
+       "rotulo": "Vitória SC Freiburg",
+       "p": 0.597,
+       "odd": 1.8,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915734",
      "jogo": "Riga FC × Atalanta",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      6
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Atalanta",
+       "odd": 1.488,
+       "casa": "DraftKings",
+       "chance": 0.6368,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 2.53,
+       "casa": null,
+       "chance": 0.3976,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Atalanta",
+      "p": 0.6187,
+      "pMercado": 0.6549,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.644,
+       "odd": 1.59,
+       "ok": 0
+      },
+      {
+       "rotulo": "Vitória Atalanta",
+       "p": 0.6187,
+       "odd": 1.49,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Riga FC ou Atalanta)",
+       "p": 0.789,
+       "odd": 1.18,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915735",
      "jogo": "KuPS Kuopio × CSKA Sofia",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      0,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.39,
+       "casa": null,
+       "chance": 0.6751,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.73,
+       "casa": null,
+       "chance": 0.569,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Escanteios: mais de 8,5",
+       "odd": 1.34,
+       "casa": null,
+       "chance": 0.6927,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória CSKA Sofia",
+      "p": 0.4086,
+      "pMercado": 0.5284,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6663,
+       "odd": 1.39,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (KuPS Kuopio ou CSKA Sofia)",
+       "p": 0.7492,
+       "odd": 1.26,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5895,
+       "odd": 1.73,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915736",
      "jogo": "Getafe × Inter D'Escaldes",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      4,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.41,
+       "casa": null,
+       "chance": 0.6767,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Cartões: mais de 4,5",
+       "odd": 1.32,
+       "casa": null,
+       "chance": 0.7073,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Getafe",
+      "p": 0.7351,
+      "pMercado": 0.8209,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6831,
+       "odd": 1.41,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Getafe ou Inter D'Escaldes)",
+       "p": 0.8242,
+       "odd": 1.08,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915737",
      "jogo": "Kairat Almaty × Universitatea Craiova",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T15:30Z",
-     "pendente": true
+     "placar": [
+      0,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Sem empate (Kairat Almaty ou Universitatea Craiova)",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.722,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Universitatea Craiova",
+      "p": 0.3919,
+      "pMercado": 0.401,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6994,
+       "odd": 1.22,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Kairat Almaty ou Universitatea Craiova)",
+       "p": 0.7409,
+       "odd": 1.35,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5632,
+       "odd": 1.93,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915792",
      "jogo": "Hajduk Split × FC Nordsjælland",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      0,
+      4
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.37,
+       "casa": null,
+       "chance": 0.6954,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Hajduk Split",
+      "p": 0.5368,
+      "pMercado": 0.411,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6985,
+       "odd": 1.37,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Hajduk Split ou FC Nordsjælland)",
+       "p": 0.7588,
+       "odd": 1.31,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915793",
      "jogo": "Heart of Midlothian × Borac Banja Luka",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.77,
+       "casa": null,
+       "chance": 0.5555,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Heart of Midlothian: mais de 4,5 escanteios",
+       "odd": 1.34,
+       "casa": null,
+       "chance": 0.6953,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Heart of Midlothian",
+      "p": 0.4651,
+      "pMercado": 0.6689,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6737,
+       "odd": 1.54,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Heart of Midlothian ou Borac Banja Luka)",
+       "p": 0.7523,
+       "odd": 1.17,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5754,
+       "odd": 1.77,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915794",
      "jogo": "FC Thun × KAA Gent",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.67,
+       "casa": null,
+       "chance": 0.5466,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória FC Thun",
+      "p": 0.3763,
+      "pMercado": 0.2609,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7282,
+       "odd": 1.21,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (FC Thun ou KAA Gent)",
+       "p": 0.729,
+       "odd": 1.25,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915795",
      "jogo": "AGF × FC Twente",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T20:00Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.52,
+       "casa": null,
+       "chance": 0.6048,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória FC Twente",
+       "odd": 2.15,
+       "casa": "DraftKings",
+       "chance": 0.4634,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória FC Twente",
+      "p": 0.4762,
+      "pMercado": 0.4507,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "FC Twente ou empate",
+       "p": 0.7197,
+       "odd": 1.34,
+       "ok": 0
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6598,
+       "odd": 1.56,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5845,
+       "odd": 1.52,
+       "ok": 0
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915796",
      "jogo": "Trabzonspor × Jablonec",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.72,
+       "casa": null,
+       "chance": 0.55,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Trabzonspor",
+      "p": 0.5848,
+      "pMercado": 0.6876,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6579,
+       "odd": 1.63,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Trabzonspor ou Jablonec)",
+       "p": 0.7776,
+       "odd": 1.15,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915797",
      "jogo": "SK Brann × Braga",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.64,
+       "casa": null,
+       "chance": 0.56,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Braga",
+      "p": 0.3846,
+      "pMercado": 0.5316,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7237,
+       "odd": 1.46,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (SK Brann ou Braga)",
+       "p": 0.7346,
+       "odd": 1.25,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915798",
      "jogo": "Lincoln Red Imps × FC Midtjylland",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      0,
+      4
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.39,
+       "casa": null,
+       "chance": 0.6694,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Lincoln Red Imps ou empate",
+       "odd": 2.39,
+       "casa": null,
+       "chance": 0.3891,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória FC Midtjylland",
+      "p": 0.6109,
+      "pMercado": null,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6694,
+       "odd": 1.39,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6256,
+       "odd": 1.49,
+       "ok": 0
+      },
+      {
+       "rotulo": "Vitória FC Midtjylland",
+       "p": 0.6109,
+       "odd": 1.52,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Lincoln Red Imps ou FC Midtjylland)",
+       "p": 0.8011,
+       "odd": 1.16,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915799",
      "jogo": "Iberia 1999 × Red Star Belgrade",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      0,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.78,
+       "casa": null,
+       "chance": 0.5258,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Red Star Belgrade",
+      "p": 0.4758,
+      "pMercado": 0.6511,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.737,
+       "odd": 1.17,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Iberia 1999 ou Red Star Belgrade)",
+       "p": 0.7399,
+       "odd": 1.18,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     },
     {
      "id": "401915800",
      "jogo": "F.C. København × FC Lugano",
      "comp": "uefa.europa.conf",
      "inicio": "2026-12-10T17:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória F.C. København",
+       "odd": 1.952,
+       "casa": "DraftKings",
+       "chance": 0.505,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória F.C. København",
+      "p": 0.5117,
+      "pMercado": 0.4983,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "F.C. København ou empate",
+       "p": 0.7413,
+       "odd": 1.26,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.613,
+       "odd": 1.71,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6128,
+       "odd": 1.38,
+       "ok": 1
+      }
+     ],
+     "filtro": false
     }
    ],
    "sugestoes": []
