@@ -1,49 +1,49 @@
 {
- "geradoEm": "2026-12-19T19:51:22.819Z",
- "jogos": 631,
+ "geradoEm": "2026-12-19T23:54:07.801Z",
+ "jogos": 633,
  "porFamilia": {
   "resultado": {
-   "n": 11324,
-   "llModelo": 0.4926,
-   "llMercado": 0.4769,
-   "nMercado": 11252,
-   "llModeloComMercado": 0.4913,
-   "brier": 0.1615,
+   "n": 11360,
+   "llModelo": 0.4929,
+   "llMercado": 0.4774,
+   "nMercado": 11288,
+   "llModeloComMercado": 0.4916,
+   "brier": 0.1616,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 15144,
-   "llModelo": 0.5354,
+   "n": 15192,
+   "llModelo": 0.5353,
    "llMercado": 0.5282,
-   "nMercado": 15048,
+   "nMercado": 15096,
    "llModeloComMercado": 0.5343,
    "brier": 0.1794,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 8834,
-   "llModelo": 0.5898,
-   "llMercado": 0.5879,
-   "nMercado": 8778,
-   "llModeloComMercado": 0.5894,
+   "n": 8862,
+   "llModelo": 0.5896,
+   "llMercado": 0.5877,
+   "nMercado": 8806,
+   "llModeloComMercado": 0.5893,
    "brier": 0.2028,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 15144,
-   "llModelo": 0.6172,
+   "n": 15192,
+   "llModelo": 0.6167,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2137,
+   "brier": 0.2135,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 13882,
+   "n": 13926,
    "llModelo": 0.557,
    "llMercado": null,
    "nMercado": 0,
@@ -54,19 +54,19 @@
   }
  },
  "leitura": {
-  "n": 1681,
-  "acertos": 1199,
-  "esperado": 1174.6063
+  "n": 1686,
+  "acertos": 1202,
+  "esperado": 1178.1892
  },
  "jogadores": {
-  "n": 5011,
-  "marcaram": 725,
-  "previsto": 1137.4027,
-  "llModelo": 0.4186,
-  "comOdd": 2837,
-  "marcaramComOdd": 465,
-  "previstoModeloComOdd": 653.097,
-  "implicitoBrutoComOdd": 927.0432,
+  "n": 5028,
+  "marcaram": 728,
+  "previsto": 1141.7592,
+  "llModelo": 0.4188,
+  "comOdd": 2845,
+  "marcaramComOdd": 467,
+  "previstoModeloComOdd": 654.8168,
+  "implicitoBrutoComOdd": 929.7247,
   "apostasModeloAcimaDaOdd": {
    "n": 73,
    "retorno": -0.5938
@@ -80,82 +80,82 @@
    },
    {
     "de": 0.1,
-    "n": 1925,
+    "n": 1934,
     "previsto": 0.1581,
     "aconteceu": 0.0982
    },
    {
     "de": 0.2,
-    "n": 1952,
+    "n": 1955,
     "previsto": 0.242,
-    "aconteceu": 0.1481
+    "aconteceu": 0.1483
    },
    {
     "de": 0.3,
-    "n": 700,
-    "previsto": 0.3391,
-    "aconteceu": 0.2214
+    "n": 703,
+    "previsto": 0.3393,
+    "aconteceu": 0.2205
    },
    {
     "de": 0.4,
-    "n": 176,
-    "previsto": 0.4369,
-    "aconteceu": 0.3409
+    "n": 177,
+    "previsto": 0.4372,
+    "aconteceu": 0.339
    },
    {
     "de": 0.5,
-    "n": 52,
-    "previsto": 0.57,
-    "aconteceu": 0.4808
+    "n": 53,
+    "previsto": 0.5701,
+    "aconteceu": 0.4906
    }
   ]
  },
  "palpites": {
   "principal": {
-   "n": 541,
+   "n": 543,
    "acertos": 328,
-   "previsto": 0.6365,
-   "comOdd": 541,
-   "lucro": -51.81,
+   "previsto": 0.6363,
+   "comOdd": 543,
+   "lucro": -53.81,
    "oddMedia": 1.5157,
-   "retorno": -0.0958,
-   "retornoMelhorOdd": -0.0951
+   "retorno": -0.0991,
+   "retornoMelhorOdd": -0.0985
   },
   "destaque": {
-   "n": 268,
-   "acertos": 178,
+   "n": 269,
+   "acertos": 179,
    "previsto": 0.6991,
-   "comOdd": 268,
-   "lucro": -29.88,
-   "oddMedia": 1.3385,
-   "retorno": -0.1115,
-   "retornoMelhorOdd": -0.1115
+   "comOdd": 269,
+   "lucro": -29.54,
+   "oddMedia": 1.3386,
+   "retorno": -0.1098,
+   "retornoMelhorOdd": -0.1098
   },
   "oddMaior": {
-   "n": 278,
+   "n": 279,
    "acertos": 138,
-   "previsto": 0.4885,
-   "comOdd": 278,
-   "lucro": -6.7,
-   "oddMedia": 2.0082,
-   "retorno": -0.0241,
-   "retornoMelhorOdd": -0.0226
+   "previsto": 0.4887,
+   "comOdd": 279,
+   "lucro": -7.7,
+   "oddMedia": 2.0072,
+   "retorno": -0.0276,
+   "retornoMelhorOdd": -0.0261
   },
   "jogador": {
-   "n": 343,
+   "n": 344,
    "acertos": 73,
-   "previsto": 0.3227,
-   "comOdd": 343,
-   "lucro": -144.9941,
-   "oddMedia": 3.2164,
-   "retorno": -0.4227,
-   "retornoMelhorOdd": -0.4227
+   "previsto": 0.323,
+   "comOdd": 344,
+   "lucro": -145.9941,
+   "oddMedia": 3.213,
+   "retorno": -0.4244,
+   "retornoMelhorOdd": -0.4244
   }
  },
  "movimentoDoMercado": {
-  "n": 922,
-  "aFavorDoModelo": 573,
-  "medio": 0.0065
+  "n": 926,
+  "aFavorDoModelo": 576,
+  "medio": 0.0066
  },
  "dias": [
   {
@@ -291,7 +291,49 @@
      "jogo": "AS Roma × Juventus",
      "comp": "ita.1",
      "inicio": "2026-12-19T19:45Z",
-     "pendente": true
+     "placar": [
+      0,
+      3
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.62,
+       "casa": null,
+       "chance": 0.5626,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Donyell Malen marca",
+       "odd": 2.05,
+       "chance": 0.397,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória AS Roma",
+      "p": 0.4036,
+      "pMercado": 0.4597,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7246,
+       "odd": 1.43,
+       "ok": 1
+      },
+      {
+       "rotulo": "AS Roma ou empate",
+       "p": 0.6685,
+       "odd": 1.3,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401874973",
@@ -874,7 +916,64 @@
      "jogo": "Barcelona × Real Sociedad",
      "comp": "esp.1",
      "inicio": "2026-12-19T20:00Z",
-     "pendente": true
+     "placar": [
+      3,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 3,5 gols",
+       "odd": 1.46,
+       "casa": null,
+       "chance": 0.6277,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.73,
+       "casa": null,
+       "chance": 0.5614,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Barcelona: mais de 5,5 escanteios",
+       "odd": 1.34,
+       "casa": null,
+       "chance": 0.6951,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Barcelona",
+      "p": 0.8253,
+      "pMercado": 0.8712,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.7895,
+       "odd": 1.15,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.575,
+       "odd": 1.73,
+       "ok": 0
+      },
+      {
+       "rotulo": "Vitória Barcelona",
+       "p": 0.8253,
+       "odd": 1.13,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401884692",
