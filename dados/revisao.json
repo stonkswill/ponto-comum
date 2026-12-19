@@ -1,112 +1,112 @@
 {
- "geradoEm": "2026-12-18T20:38:16.214Z",
- "jogos": 614,
+ "geradoEm": "2026-12-19T00:34:03.738Z",
+ "jogos": 616,
  "porFamilia": {
   "resultado": {
-   "n": 11020,
-   "llModelo": 0.4924,
-   "llMercado": 0.477,
-   "nMercado": 10948,
-   "llModeloComMercado": 0.491,
-   "brier": 0.1613,
+   "n": 11056,
+   "llModelo": 0.4916,
+   "llMercado": 0.4763,
+   "nMercado": 10984,
+   "llModeloComMercado": 0.4902,
+   "brier": 0.1611,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 14736,
+   "n": 14784,
    "llModelo": 0.5365,
-   "llMercado": 0.5298,
-   "nMercado": 14640,
+   "llMercado": 0.5297,
+   "nMercado": 14688,
    "llModeloComMercado": 0.5354,
    "brier": 0.1798,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 8596,
-   "llModelo": 0.5915,
-   "llMercado": 0.5896,
-   "nMercado": 8540,
-   "llModeloComMercado": 0.5911,
+   "n": 8624,
+   "llModelo": 0.5913,
+   "llMercado": 0.5893,
+   "nMercado": 8568,
+   "llModeloComMercado": 0.5909,
    "brier": 0.2035,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 14736,
-   "llModelo": 0.618,
+   "n": 14784,
+   "llModelo": 0.6178,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.214,
+   "brier": 0.2139,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 13508,
-   "llModelo": 0.5561,
+   "n": 13552,
+   "llModelo": 0.5563,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1882,
+   "brier": 0.1883,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1634,
-  "acertos": 1165,
-  "esperado": 1142.4444
+  "n": 1638,
+  "acertos": 1167,
+  "esperado": 1145.2683
  },
  "jogadores": {
-  "n": 4863,
-  "marcaram": 702,
-  "previsto": 1101.7225,
-  "llModelo": 0.4184,
-  "comOdd": 2731,
-  "marcaramComOdd": 446,
-  "previstoModeloComOdd": 627.4198,
-  "implicitoBrutoComOdd": 891.5949,
+  "n": 4883,
+  "marcaram": 707,
+  "previsto": 1106.766,
+  "llModelo": 0.4188,
+  "comOdd": 2749,
+  "marcaramComOdd": 451,
+  "previstoModeloComOdd": 632.1981,
+  "implicitoBrutoComOdd": 898.3757,
   "apostasModeloAcimaDaOdd": {
-   "n": 69,
-   "retorno": -0.5703
+   "n": 70,
+   "retorno": -0.5764
   },
   "faixas": [
    {
     "de": 0,
-    "n": 201,
+    "n": 203,
     "previsto": 0.0816,
-    "aconteceu": 0.0348
+    "aconteceu": 0.0345
    },
    {
     "de": 0.1,
-    "n": 1878,
-    "previsto": 0.1581,
-    "aconteceu": 0.0985
+    "n": 1886,
+    "previsto": 0.158,
+    "aconteceu": 0.0986
    },
    {
     "de": 0.2,
-    "n": 1889,
-    "previsto": 0.2419,
-    "aconteceu": 0.1482
+    "n": 1892,
+    "previsto": 0.242,
+    "aconteceu": 0.1485
    },
    {
     "de": 0.3,
-    "n": 675,
-    "previsto": 0.3391,
-    "aconteceu": 0.2207
+    "n": 679,
+    "previsto": 0.3393,
+    "aconteceu": 0.2224
    },
    {
     "de": 0.4,
-    "n": 172,
-    "previsto": 0.4369,
-    "aconteceu": 0.3372
+    "n": 173,
+    "previsto": 0.437,
+    "aconteceu": 0.341
    },
    {
     "de": 0.5,
-    "n": 48,
+    "n": 50,
     "previsto": 0.5695,
-    "aconteceu": 0.4792
+    "aconteceu": 0.46
    }
   ]
  },
@@ -122,14 +122,14 @@
    "retornoMelhorOdd": -0.096
   },
   "destaque": {
-   "n": 258,
+   "n": 260,
    "acertos": 173,
-   "previsto": 0.6995,
-   "comOdd": 258,
-   "lucro": -26.61,
-   "oddMedia": 1.3376,
-   "retorno": -0.1031,
-   "retornoMelhorOdd": -0.1031
+   "previsto": 0.6993,
+   "comOdd": 260,
+   "lucro": -28.61,
+   "oddMedia": 1.3381,
+   "retorno": -0.11,
+   "retornoMelhorOdd": -0.11
   },
   "oddMaior": {
    "n": 272,
@@ -142,19 +142,19 @@
    "retornoMelhorOdd": -0.0209
   },
   "jogador": {
-   "n": 330,
+   "n": 331,
    "acertos": 68,
-   "previsto": 0.321,
-   "comOdd": 330,
-   "lucro": -143.1552,
-   "oddMedia": 3.2255,
-   "retorno": -0.4338,
-   "retornoMelhorOdd": -0.4338
+   "previsto": 0.3219,
+   "comOdd": 331,
+   "lucro": -144.1552,
+   "oddMedia": 3.2201,
+   "retorno": -0.4355,
+   "retornoMelhorOdd": -0.4355
   }
  },
  "movimentoDoMercado": {
-  "n": 892,
-  "aFavorDoModelo": 556,
+  "n": 897,
+  "aFavorDoModelo": 560,
   "medio": 0.0067
  },
  "dias": [
@@ -162,10 +162,80 @@
    "dia": "2026-12-20",
    "jogos": [
     {
+     "id": "401874785",
+     "jogo": "Torino × Cagliari",
+     "comp": "ita.1",
+     "inicio": "2026-12-20T14:00Z",
+     "pendente": true
+    },
+    {
      "id": "401874836",
      "jogo": "Fiorentina × Bologna",
      "comp": "ita.1",
      "inicio": "2026-12-20T11:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401875118",
+     "jogo": "Venezia × Monza",
+     "comp": "ita.1",
+     "inicio": "2026-12-20T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401878738",
+     "jogo": "Sunderland × Crystal Palace",
+     "comp": "eng.1",
+     "inicio": "2026-12-20T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401878739",
+     "jogo": "Brighton & Hove Albion × Ipswich Town",
+     "comp": "eng.1",
+     "inicio": "2026-12-20T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401879198",
+     "jogo": "Nottingham Forest × Everton",
+     "comp": "eng.1",
+     "inicio": "2026-12-20T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401879204",
+     "jogo": "Arsenal × Manchester United",
+     "comp": "eng.1",
+     "inicio": "2026-12-20T16:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401882759",
+     "jogo": "Rayo Vallecano × Málaga",
+     "comp": "esp.1",
+     "inicio": "2026-12-20T13:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401882764",
+     "jogo": "Celta Vigo × Atlético Madrid",
+     "comp": "esp.1",
+     "inicio": "2026-12-20T15:15Z",
+     "pendente": true
+    },
+    {
+     "id": "401884694",
+     "jogo": "1. FC Union Berlin × TSG Hoffenheim",
+     "comp": "ger.1",
+     "inicio": "2026-12-20T16:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401884697",
+     "jogo": "SC Freiburg × VfB Stuttgart",
+     "comp": "ger.1",
+     "inicio": "2026-12-20T14:30Z",
      "pendente": true
     }
    ],
@@ -304,7 +374,48 @@
      "jogo": "Lecce × Internazionale",
      "comp": "ita.1",
      "inicio": "2026-12-18T19:45Z",
-     "pendente": true
+     "placar": [
+      1,
+      5
+     ],
+     "palpites": [
+      {
+       "tipo": "destaque",
+       "rotulo": "Internazionale: mais de 4,5 escanteios",
+       "odd": 1.34,
+       "casa": null,
+       "chance": 0.6925,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Internazionale",
+      "p": 0.72,
+      "pMercado": 0.7759,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Vitória Internazionale",
+       "p": 0.72,
+       "odd": 1.26,
+       "ok": 1
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6246,
+       "odd": 1.67,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Lecce ou Internazionale)",
+       "p": 0.8259,
+       "odd": 1.13,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401875016",
@@ -367,7 +478,43 @@
      "jogo": "Bayern Munich × Werder Bremen",
      "comp": "ger.1",
      "inicio": "2026-12-18T19:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "destaque",
+       "rotulo": "2º tempo: mais de 1,5 gols",
+       "odd": 1.45,
+       "casa": null,
+       "chance": 0.678,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Harry Kane marca",
+       "odd": 1.4444444444444444,
+       "chance": 0.6121,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Bayern Munich",
+      "p": 0.8778,
+      "pMercado": 0.7442,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 3,5 gols",
+       "p": 0.6534,
+       "odd": 1.65,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     }
    ],
    "sugestoes": []
