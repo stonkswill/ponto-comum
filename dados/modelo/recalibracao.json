@@ -1,6 +1,355 @@
 {
  "semanas": [
   {
+   "data": "2026-12-21T18:59:30.189Z",
+   "base": {
+    "modelo": {
+     "ajuste": 2.357,
+     "teste": 2.2995,
+     "n": 987,
+     "teste1x2": 0.9563
+    },
+    "regras": {
+     "treino": {
+      "principal": {
+       "n": 10508,
+       "retorno": -0.0271
+      },
+      "oddMaior": {
+       "n": 5861,
+       "retorno": -0.0635
+      }
+     },
+     "teste": {
+      "principal": {
+       "n": 6157,
+       "retorno": -0.0471
+      },
+      "oddMaior": {
+       "n": 3400,
+       "retorno": -0.0273
+      }
+     }
+    }
+   },
+   "candidatos": [
+    {
+     "tipo": "modelo",
+     "chave": "modelo.mktBlend=0.3",
+     "param": "mktBlend",
+     "valor": 0.3,
+     "atual": 0.5,
+     "ganhoAjuste": 0.0008,
+     "ganhoTeste": 0.0001,
+     "passou": false,
+     "margem": 0.05
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.mktBlend=0.7",
+     "param": "mktBlend",
+     "valor": 0.7,
+     "atual": 0.5,
+     "ganhoAjuste": -0.0019,
+     "ganhoTeste": -0.0015,
+     "passou": false,
+     "margem": -0.95
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.xgBlend=0.3",
+     "param": "xgBlend",
+     "valor": 0.3,
+     "atual": 0.5,
+     "ganhoAjuste": -0.0001,
+     "ganhoTeste": -0.0007,
+     "passou": false,
+     "margem": -0.35
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.xgBlend=0.7",
+     "param": "xgBlend",
+     "valor": 0.7,
+     "atual": 0.5,
+     "ganhoAjuste": -0.0001,
+     "ganhoTeste": 0.0006,
+     "passou": false,
+     "margem": -0.05
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.sdTeam=0.4",
+     "param": "sdTeam",
+     "valor": 0.4,
+     "atual": 0.5,
+     "ganhoAjuste": 0.0008,
+     "ganhoTeste": -0.0027,
+     "passou": false,
+     "margem": -1.35
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.sdTeam=0.6",
+     "param": "sdTeam",
+     "valor": 0.6,
+     "atual": 0.5,
+     "ganhoAjuste": -0.0009,
+     "ganhoTeste": 0.0018,
+     "passou": false,
+     "margem": -0.44999999999999996
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.halfLife=189",
+     "param": "halfLife",
+     "valor": 189,
+     "atual": 270,
+     "ganhoAjuste": 0.0026,
+     "ganhoTeste": -0.0006,
+     "passou": false,
+     "margem": -0.3
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.halfLife=378",
+     "param": "halfLife",
+     "valor": 378,
+     "atual": 270,
+     "ganhoAjuste": -0.0024,
+     "ganhoTeste": -0.0002,
+     "passou": false,
+     "margem": -1.2
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.sotBlend=0.4",
+     "param": "sotBlend",
+     "valor": 0.4,
+     "atual": 0.6,
+     "ganhoAjuste": 0.0009,
+     "ganhoTeste": -0.0016,
+     "passou": false,
+     "margem": -0.8
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.sotBlend=0.8",
+     "param": "sotBlend",
+     "valor": 0.8,
+     "atual": 0.6,
+     "ganhoAjuste": -0.0025,
+     "ganhoTeste": 0.0007,
+     "passou": false,
+     "margem": -1.25
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.esticar=1.1",
+     "param": "esticar",
+     "valor": 1.1,
+     "atual": 1.2,
+     "ganhoAjuste": 0.0012,
+     "ganhoTeste": -0.0009,
+     "passou": false,
+     "margem": -0.44999999999999996
+    },
+    {
+     "tipo": "modelo",
+     "chave": "modelo.esticar=1.3",
+     "param": "esticar",
+     "valor": 1.3,
+     "atual": 1.2,
+     "ganhoAjuste": -0.0029,
+     "ganhoTeste": -0.0009,
+     "passou": false,
+     "margem": -1.45
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.acordo=0.04",
+     "param": "acordo",
+     "valor": 0.04,
+     "atual": 0.05,
+     "palpite": "principal",
+     "ganhoTreino": 0.0067,
+     "ganhoTeste": -0.0074,
+     "nTeste": 5717,
+     "passou": false,
+     "margem": -0.74
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.acordo=0.04",
+     "param": "acordo",
+     "valor": 0.04,
+     "atual": 0.05,
+     "palpite": "oddMaior",
+     "ganhoTreino": -0.0014,
+     "ganhoTeste": -0.0002,
+     "nTeste": 2687,
+     "passou": false,
+     "margem": -0.13999999999999999
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.acordo=0.07",
+     "param": "acordo",
+     "valor": 0.07,
+     "atual": 0.05,
+     "palpite": "principal",
+     "ganhoTreino": -0.0028,
+     "ganhoTeste": -0.0082,
+     "nTeste": 6569,
+     "passou": false,
+     "margem": -0.8200000000000001
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.acordo=0.07",
+     "param": "acordo",
+     "valor": 0.07,
+     "atual": 0.05,
+     "palpite": "oddMaior",
+     "ganhoTreino": 0.0003,
+     "ganhoTeste": -0.0112,
+     "nTeste": 4326,
+     "passou": false,
+     "margem": -1.1199999999999999
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.oddMin=1.3",
+     "param": "oddMin",
+     "valor": 1.3,
+     "atual": 1.35,
+     "palpite": "principal",
+     "ganhoTreino": -0.0095,
+     "ganhoTeste": -0.0005,
+     "nTeste": 6328,
+     "passou": false,
+     "margem": -0.95
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.oddMin=1.45",
+     "param": "oddMin",
+     "valor": 1.45,
+     "atual": 1.35,
+     "palpite": "principal",
+     "ganhoTreino": -0.0038,
+     "ganhoTeste": 0.003,
+     "nTeste": 5718,
+     "passou": false,
+     "margem": -0.38
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.chanceMin=0.45",
+     "param": "chanceMin",
+     "valor": 0.45,
+     "atual": 0.5,
+     "palpite": "principal",
+     "ganhoTreino": 0,
+     "ganhoTeste": 0,
+     "nTeste": 6157,
+     "passou": false,
+     "margem": 0
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.chanceMin=0.55",
+     "param": "chanceMin",
+     "valor": 0.55,
+     "atual": 0.5,
+     "palpite": "principal",
+     "ganhoTreino": 0.0013,
+     "ganhoTeste": -0.0027,
+     "nTeste": 4720,
+     "passou": false,
+     "margem": -0.27
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.alt=[1.6,2.6]",
+     "param": "alt",
+     "valor": [
+      1.6,
+      2.6
+     ],
+     "atual": [
+      1.7,
+      2.6
+     ],
+     "palpite": "oddMaior",
+     "ganhoTreino": 0.0062,
+     "ganhoTeste": -0.0114,
+     "nTeste": 3606,
+     "passou": false,
+     "margem": -1.1400000000000001
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.alt=[1.8,2.6]",
+     "param": "alt",
+     "valor": [
+      1.8,
+      2.6
+     ],
+     "atual": [
+      1.7,
+      2.6
+     ],
+     "palpite": "oddMaior",
+     "ganhoTreino": -0.0015,
+     "ganhoTeste": -0.0018,
+     "nTeste": 3110,
+     "passou": false,
+     "margem": -0.18
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.alt=[1.7,2.3]",
+     "param": "alt",
+     "valor": [
+      1.7,
+      2.3
+     ],
+     "atual": [
+      1.7,
+      2.6
+     ],
+     "palpite": "oddMaior",
+     "ganhoTreino": -0.001,
+     "ganhoTeste": -0.0027,
+     "nTeste": 2877,
+     "passou": false,
+     "margem": -0.27
+    },
+    {
+     "tipo": "regra",
+     "chave": "regra.alt=[1.7,3]",
+     "param": "alt",
+     "valor": [
+      1.7,
+      3
+     ],
+     "atual": [
+      1.7,
+      2.6
+     ],
+     "palpite": "oddMaior",
+     "ganhoTreino": -0.0021,
+     "ganhoTeste": -0.0019,
+     "nTeste": 3679,
+     "passou": false,
+     "margem": -0.21
+    }
+   ],
+   "decisao": "Nenhuma variação passou na trava. Tudo fica como está.",
+   "pendente": null
+  },
+  {
    "data": "2026-11-16T10:46:17.212Z",
    "base": {
     "modelo": {
