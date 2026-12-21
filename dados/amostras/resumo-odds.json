@@ -22,16 +22,16 @@
      }
     ]
    },
-   "details": "CHE +100",
+   "details": "CHE +105",
    "overUnder": 2.5,
    "spread": -0.5,
-   "overOdds": -170,
-   "underOdds": 135,
+   "overOdds": -175,
+   "underOdds": 140,
    "awayTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 255,
-    "spreadOdds": -125,
+    "moneyLine": 250,
+    "spreadOdds": -130,
     "team": {
      "id": "362",
      "uid": "s:600~t:362",
@@ -198,8 +198,8 @@
    "homeTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": 100,
-    "spreadOdds": -110,
+    "moneyLine": 105,
+    "spreadOdds": -105,
     "team": {
      "id": "363",
      "uid": "s:600~t:363",
@@ -364,7 +364,7 @@
     "favoriteAtOpen": true
    },
    "drawOdds": {
-    "moneyLine": 280
+    "moneyLine": 275
    },
    "links": [
     {
@@ -554,7 +554,7 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+100",
+      "odds": "+105",
       "link": {
        "language": "en-US",
        "rel": [
@@ -586,7 +586,7 @@
     },
     "away": {
      "close": {
-      "odds": "+255",
+      "odds": "+250",
       "link": {
        "language": "en-US",
        "rel": [
@@ -618,7 +618,7 @@
     },
     "draw": {
      "close": {
-      "odds": "+280",
+      "odds": "+275",
       "link": {
        "language": "en-US",
        "rel": [
@@ -655,7 +655,7 @@
     "home": {
      "close": {
       "line": "-0.5",
-      "odds": "-110",
+      "odds": "-105",
       "link": {
        "language": "en-US",
        "rel": [
@@ -689,7 +689,7 @@
     "away": {
      "close": {
       "line": "+0.5",
-      "odds": "-125",
+      "odds": "-130",
       "link": {
        "language": "en-US",
        "rel": [
@@ -727,7 +727,7 @@
     "over": {
      "close": {
       "line": "o2.5",
-      "odds": "-170",
+      "odds": "-175",
       "link": {
        "language": "en-US",
        "rel": [
@@ -761,7 +761,7 @@
     "under": {
      "close": {
       "line": "u2.5",
-      "odds": "+135",
+      "odds": "+140",
       "link": {
        "language": "en-US",
        "rel": [
@@ -988,8 +988,8 @@
      ]
     },
     "odds": {
-     "summary": "13/5",
-     "value": 3.6,
+     "summary": "5/2",
+     "value": 3.5,
      "handicap": 0
     }
    },
@@ -1156,14 +1156,14 @@
      ]
     },
     "odds": {
-     "summary": "19/20",
-     "value": 1.95,
+     "summary": "1/1",
+     "value": 2,
      "handicap": 0
     }
    },
    "drawOdds": {
-    "summary": "14/5",
-    "value": 3.8,
+    "summary": "27/10",
+    "value": 3.7,
     "handicap": 0
    },
    "bettingOdds": {
@@ -1179,20 +1179,65 @@
       "value": "27/10",
       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-476443969~27/10&bet=1"
      },
+     "liveGoalLineOver": {
+      "oddId": "742367198",
+      "value": "11/8",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-742367198~11/8&bet=1"
+     },
+     "liveOverUnderHandicap": {
+      "oddId": "742367198",
+      "value": "3.5",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-742367198~3.5&bet=1"
+     },
+     "liveDoubleChanceHomeOrDraw": {
+      "oddId": "742367242",
+      "value": "2/7",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-742367242~2/7&bet=1"
+     },
+     "preMatchDoubleChanceHomeOrAway": {
+      "oddId": "481922849",
+      "value": "2/7",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-481922849~2/7&bet=1"
+     },
+     "preMatchGoalLineOver": {
+      "oddId": "476443990",
+      "value": "9/10",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738369-476443990~9/10&bet=1"
+     },
+     "preMatchDoubleChanceHomeOrDraw": {
+      "oddId": "481922850",
+      "value": "2/7",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-481922850~2/7&bet=1"
+     },
+     "liveDoubleChanceHomeOrAway": {
+      "oddId": "742367247",
+      "value": "1/4",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-742367247~1/4&bet=1"
+     },
+     "liveGoalLineUnder": {
+      "oddId": "742367199",
+      "value": "4/7",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-742367199~4/7&bet=1"
+     },
      "preMatchFullTimeResultAway": {
       "oddId": "476443971",
-      "value": "27/10",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-476443971~27/10&bet=1"
+      "value": "5/2",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-476443971~5/2&bet=1"
      },
      "preMatchDoubleChanceDrawOrAway": {
       "oddId": "481922848",
       "value": "4/5",
       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-481922848~4/5&bet=1"
      },
-     "preMatchDoubleChanceHomeOrAway": {
-      "oddId": "481922849",
-      "value": "2/7",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-481922849~2/7&bet=1"
+     "liveFullTimeResultHome": {
+      "oddId": "742367195",
+      "value": "1/1",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-742367195~1/1&bet=1"
+     },
+     "liveFullTimeResultDraw": {
+      "oddId": "742367196",
+      "value": "27/10",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-742367196~27/10&bet=1"
      },
      "preMatchOverUnderHandicap": {
       "oddId": "476443990",
@@ -1201,23 +1246,23 @@
      },
      "preMatchFullTimeResultHome": {
       "oddId": "476443965",
-      "value": "19/20",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-476443965~19/20&bet=1"
+      "value": "1/1",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-476443965~1/1&bet=1"
      },
      "preMatchGoalLineUnder": {
       "oddId": "476444004",
-      "value": "37/40",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738369-476444004~37/40&bet=1"
+      "value": "19/20",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738369-476444004~19/20&bet=1"
      },
-     "preMatchGoalLineOver": {
-      "oddId": "476443990",
-      "value": "37/40",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738369-476443990~37/40&bet=1"
+     "liveFullTimeResultAway": {
+      "oddId": "742367197",
+      "value": "5/2",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-742367197~5/2&bet=1"
      },
-     "preMatchDoubleChanceHomeOrDraw": {
-      "oddId": "481922850",
-      "value": "2/7",
-      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=204738368-481922850~2/7&bet=1"
+     "liveDoubleChanceDrawOrAway": {
+      "oddId": "742367243",
+      "value": "8/11",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-742367243~8/11&bet=1"
      }
     },
     "playerOdds": {
@@ -1779,6 +1824,126 @@
        "player": "Aaron Wan"
       }
      ],
+     "liveAnyTimeGoalScorer": [
+      {
+       "oddId": "761770424",
+       "value": "7/5",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770424~7/5&bet=1",
+       "player": "Danny Welbeck"
+      },
+      {
+       "oddId": "761770473",
+       "value": "7/5",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770473~7/5&bet=1",
+       "player": "Nicolas Jackson"
+      },
+      {
+       "oddId": "761770481",
+       "value": "15/8",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770481~15/8&bet=1",
+       "player": "Morgan Rogers"
+      },
+      {
+       "oddId": "761770492",
+       "value": "21/10",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770492~21/10&bet=1",
+       "player": "Estevao"
+      },
+      {
+       "oddId": "761770498",
+       "value": "5/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770498~5/2&bet=1",
+       "player": "Pedro Neto"
+      },
+      {
+       "oddId": "761770509",
+       "value": "11/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770509~11/4&bet=1",
+       "player": "Johan Manzambi"
+      },
+      {
+       "oddId": "761770519",
+       "value": "3/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770519~3/1&bet=1",
+       "player": "Alysson Edward"
+      },
+      {
+       "oddId": "761770532",
+       "value": "4/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770532~4/1&bet=1",
+       "player": "John McGinn"
+      },
+      {
+       "oddId": "761770540",
+       "value": "13/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770540~13/2&bet=1",
+       "player": "Romeo Lavia"
+      },
+      {
+       "oddId": "761770585",
+       "value": "17/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770585~17/2&bet=1",
+       "player": "Ian Maatsen"
+      },
+      {
+       "oddId": "761770552",
+       "value": "17/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770552~17/2&bet=1",
+       "player": "Moises Caicedo"
+      },
+      {
+       "oddId": "761770564",
+       "value": "17/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770564~17/2&bet=1",
+       "player": "Pep Chavarria"
+      },
+      {
+       "oddId": "761770596",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770596~10/1&bet=1",
+       "player": "Joao Gomes"
+      },
+      {
+       "oddId": "761770611",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770611~10/1&bet=1",
+       "player": "Josh Acheampong"
+      },
+      {
+       "oddId": "761770630",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770630~10/1&bet=1",
+       "player": "Levi Colwill"
+      },
+      {
+       "oddId": "761770607",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770607~10/1&bet=1",
+       "player": "Malo Gusto"
+      },
+      {
+       "oddId": "761770639",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770639~10/1&bet=1",
+       "player": "Matty Cash"
+      },
+      {
+       "oddId": "761770624",
+       "player": "Taylor Harwood"
+      },
+      {
+       "oddId": "761770652",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770652~12/1&bet=1",
+       "player": "Boubacar Kamara"
+      },
+      {
+       "oddId": "761770661",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=206513992-761770661~12/1&bet=1",
+       "player": "Pau Torres"
+      }
+     ],
      "preMatchLastGoalScorer": [
       {
        "oddId": "481946183",
@@ -2072,7 +2237,7 @@
       "bets",
       "bet-365"
      ],
-     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204738368-476443965~19/20",
+     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204738368-476443965~1/1",
      "text": "Home Bet",
      "shortText": "Home Bet",
      "isExternal": true,
@@ -2086,7 +2251,7 @@
       "bets",
       "bet-365"
      ],
-     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204738368-476443971~13/5",
+     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204738368-476443971~5/2",
      "text": "Away Bet",
      "shortText": "Away Bet",
      "isExternal": true,
@@ -2100,7 +2265,7 @@
       "bets",
       "bet-365"
      ],
-     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204738368-476443969~14/5",
+     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=204738368-476443969~27/10",
      "text": "Draw Bet",
      "shortText": "Draw Bet",
      "isExternal": true,
@@ -2130,16 +2295,16 @@
      }
     ]
    },
-   "details": "CHE +100",
+   "details": "CHE +105",
    "overUnder": 2.5,
    "spread": -0.5,
-   "overOdds": -170,
-   "underOdds": 135,
+   "overOdds": -175,
+   "underOdds": 140,
    "awayTeamOdds": {
     "favorite": false,
     "underdog": true,
-    "moneyLine": 255,
-    "spreadOdds": -125,
+    "moneyLine": 250,
+    "spreadOdds": -130,
     "team": {
      "id": "362",
      "uid": "s:600~t:362",
@@ -2306,8 +2471,8 @@
    "homeTeamOdds": {
     "favorite": true,
     "underdog": false,
-    "moneyLine": 100,
-    "spreadOdds": -110,
+    "moneyLine": 105,
+    "spreadOdds": -105,
     "team": {
      "id": "363",
      "uid": "s:600~t:363",
@@ -2472,7 +2637,7 @@
     "favoriteAtOpen": true
    },
    "drawOdds": {
-    "moneyLine": 280
+    "moneyLine": 275
    },
    "links": [
     {
@@ -2662,7 +2827,7 @@
     "shortDisplayName": "ML",
     "home": {
      "close": {
-      "odds": "+100",
+      "odds": "+105",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2694,7 +2859,7 @@
     },
     "away": {
      "close": {
-      "odds": "+255",
+      "odds": "+250",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2726,7 +2891,7 @@
     },
     "draw": {
      "close": {
-      "odds": "+280",
+      "odds": "+275",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2763,7 +2928,7 @@
     "home": {
      "close": {
       "line": "-0.5",
-      "odds": "-110",
+      "odds": "-105",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2797,7 +2962,7 @@
     "away": {
      "close": {
       "line": "+0.5",
-      "odds": "-125",
+      "odds": "-130",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2835,7 +3000,7 @@
     "over": {
      "close": {
       "line": "o2.5",
-      "odds": "-170",
+      "odds": "-175",
       "link": {
        "language": "en-US",
        "rel": [
@@ -2869,7 +3034,7 @@
     "under": {
      "close": {
       "line": "u2.5",
-      "odds": "+135",
+      "odds": "+140",
       "link": {
        "language": "en-US",
        "rel": [
