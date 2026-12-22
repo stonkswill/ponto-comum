@@ -1,72 +1,72 @@
 {
- "geradoEm": "2026-12-21T19:50:16.395Z",
- "jogos": 650,
+ "geradoEm": "2026-12-22T02:42:10.755Z",
+ "jogos": 652,
  "porFamilia": {
   "resultado": {
-   "n": 11666,
-   "llModelo": 0.4912,
-   "llMercado": 0.4756,
-   "nMercado": 11594,
-   "llModeloComMercado": 0.4899,
-   "brier": 0.1609,
+   "n": 11702,
+   "llModelo": 0.4914,
+   "llMercado": 0.4757,
+   "nMercado": 11630,
+   "llModeloComMercado": 0.4901,
+   "brier": 0.161,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 15600,
-   "llModelo": 0.5337,
-   "llMercado": 0.526,
-   "nMercado": 15504,
-   "llModeloComMercado": 0.5326,
-   "brier": 0.1788,
+   "n": 15648,
+   "llModelo": 0.5336,
+   "llMercado": 0.5258,
+   "nMercado": 15552,
+   "llModeloComMercado": 0.5325,
+   "brier": 0.1787,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 9100,
-   "llModelo": 0.5877,
-   "llMercado": 0.5855,
-   "nMercado": 9044,
-   "llModeloComMercado": 0.5874,
-   "brier": 0.202,
+   "n": 9128,
+   "llModelo": 0.5879,
+   "llMercado": 0.5857,
+   "nMercado": 9072,
+   "llModeloComMercado": 0.5876,
+   "brier": 0.2021,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 15600,
-   "llModelo": 0.618,
+   "n": 15648,
+   "llModelo": 0.6178,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.214,
+   "brier": 0.2139,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 14300,
-   "llModelo": 0.5552,
+   "n": 14344,
+   "llModelo": 0.5548,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1878,
+   "brier": 0.1877,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1727,
-  "acertos": 1235,
-  "esperado": 1207.0047
+  "n": 1732,
+  "acertos": 1237,
+  "esperado": 1210.4709
  },
  "jogadores": {
-  "n": 5172,
-  "marcaram": 750,
-  "previsto": 1173.6596,
-  "llModelo": 0.4188,
-  "comOdd": 2926,
+  "n": 5190,
+  "marcaram": 752,
+  "previsto": 1177.8207,
+  "llModelo": 0.4187,
+  "comOdd": 2935,
   "marcaramComOdd": 479,
-  "previstoModeloComOdd": 672.5598,
-  "implicitoBrutoComOdd": 955.8606,
+  "previstoModeloComOdd": 674.8558,
+  "implicitoBrutoComOdd": 959.302,
   "apostasModeloAcimaDaOdd": {
    "n": 74,
    "retorno": -0.5993
@@ -80,21 +80,21 @@
    },
    {
     "de": 0.1,
-    "n": 1992,
+    "n": 1999,
     "previsto": 0.1583,
-    "aconteceu": 0.0984
+    "aconteceu": 0.098
    },
    {
     "de": 0.2,
-    "n": 2023,
+    "n": 2032,
     "previsto": 0.242,
-    "aconteceu": 0.1483
+    "aconteceu": 0.1486
    },
    {
     "de": 0.3,
-    "n": 717,
-    "previsto": 0.3393,
-    "aconteceu": 0.2232
+    "n": 719,
+    "previsto": 0.3394,
+    "aconteceu": 0.2225
    },
    {
     "de": 0.4,
@@ -112,48 +112,48 @@
  },
  "palpites": {
   "principal": {
-   "n": 560,
-   "acertos": 342,
-   "previsto": 0.6365,
-   "comOdd": 560,
-   "lucro": -50.4,
-   "oddMedia": 1.5154,
-   "retorno": -0.09,
-   "retornoMelhorOdd": -0.0893
+   "n": 562,
+   "acertos": 343,
+   "previsto": 0.6362,
+   "comOdd": 562,
+   "lucro": -50.53,
+   "oddMedia": 1.5162,
+   "retorno": -0.0899,
+   "retornoMelhorOdd": -0.0892
   },
   "destaque": {
-   "n": 273,
+   "n": 274,
    "acertos": 183,
    "previsto": 0.6992,
-   "comOdd": 273,
-   "lucro": -28.24,
-   "oddMedia": 1.3384,
-   "retorno": -0.1034,
-   "retornoMelhorOdd": -0.1034
+   "comOdd": 274,
+   "lucro": -29.24,
+   "oddMedia": 1.3382,
+   "retorno": -0.1067,
+   "retornoMelhorOdd": -0.1067
   },
   "oddMaior": {
-   "n": 288,
+   "n": 289,
    "acertos": 142,
    "previsto": 0.489,
-   "comOdd": 288,
-   "lucro": -9.38,
-   "oddMedia": 2.0063,
-   "retorno": -0.0326,
-   "retornoMelhorOdd": -0.0311
+   "comOdd": 289,
+   "lucro": -10.38,
+   "oddMedia": 2.0062,
+   "retorno": -0.0359,
+   "retornoMelhorOdd": -0.0345
   },
   "jogador": {
-   "n": 353,
+   "n": 354,
    "acertos": 74,
-   "previsto": 0.3224,
-   "comOdd": 353,
-   "lucro": -152.4941,
-   "oddMedia": 3.2209,
-   "retorno": -0.432,
-   "retornoMelhorOdd": -0.432
+   "previsto": 0.3226,
+   "comOdd": 354,
+   "lucro": -153.4941,
+   "oddMedia": 3.2185,
+   "retorno": -0.4336,
+   "retornoMelhorOdd": -0.4336
   }
  },
  "movimentoDoMercado": {
-  "n": 943,
+  "n": 946,
   "aFavorDoModelo": 583,
   "medio": 0.0065
  },
@@ -166,14 +166,113 @@
      "jogo": "Chelsea × Aston Villa",
      "comp": "eng.1",
      "inicio": "2026-12-21T20:00Z",
-     "pendente": true
+     "placar": [
+      0,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.571,
+       "casa": "DraftKings",
+       "chance": 0.6166,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Emmanuel Emegha marca",
+       "odd": 2.375,
+       "chance": 0.3965,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Chelsea",
+      "p": 0.5469,
+      "pMercado": 0.4744,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Chelsea ou empate",
+       "p": 0.7686,
+       "odd": 1.29,
+       "ok": 0
+      },
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6289,
+       "odd": 1.57,
+       "ok": 0
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6179,
+       "odd": 1.55,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401882765",
      "jogo": "Athletic Club × Real Betis",
      "comp": "esp.1",
      "inicio": "2026-12-21T20:00Z",
-     "pendente": true
+     "placar": [
+      2,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Athletic Club",
+       "odd": 1.87,
+       "casa": "DraftKings",
+       "chance": 0.5148,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Real Betis ou empate",
+       "odd": 1.97,
+       "casa": null,
+       "chance": 0.4852,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Escanteios: mais de 8,5",
+       "odd": 1.31,
+       "casa": null,
+       "chance": 0.7077,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Athletic Club",
+      "p": 0.5117,
+      "pMercado": 0.518,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6991,
+       "odd": 1.5,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Athletic Club ou Real Betis)",
+       "p": 0.7517,
+       "odd": 1.26,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     }
    ],
    "sugestoes": []
