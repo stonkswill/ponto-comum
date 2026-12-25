@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25T17:15:49.489Z",
+ "geradoEm": "2026-12-25T22:59:25.267Z",
  "jogos": 652,
  "porFamilia": {
   "resultado": {
@@ -158,6 +158,19 @@
   "medio": 0.0065
  },
  "dias": [
+  {
+   "dia": "2026-12-27",
+   "jogos": [
+    {
+     "id": "401878736",
+     "jogo": "Coventry City × Chelsea",
+     "comp": "eng.1",
+     "inicio": "2026-12-27T14:00Z",
+     "pendente": true
+    }
+   ],
+   "sugestoes": []
+  },
   {
    "dia": "2026-12-26",
    "jogos": [
@@ -32357,239 +32370,6 @@
        "rotulo": "Ambas marcam: sim",
        "p": 0.5971,
        "odd": 1.48,
-       "ok": 1
-      }
-     ],
-     "filtro": false
-    }
-   ],
-   "sugestoes": []
-  },
-  {
-   "dia": "2026-10-29",
-   "jogos": [
-    {
-     "id": "401841288",
-     "jogo": "Atlético-MG × Cruzeiro",
-     "comp": "bra.1",
-     "inicio": "2026-10-29T22:30Z",
-     "placar": [
-      0,
-      1
-     ],
-     "palpites": [],
-     "nada": true,
-     "favorito": {
-      "rotulo": "Vitória Atlético-MG",
-      "p": 0.4298,
-      "pMercado": 0.344,
-      "ok": 0
-     },
-     "leitura": [
-      {
-       "rotulo": "Sem empate (Atlético-MG ou Cruzeiro)",
-       "p": 0.7198,
-       "odd": 1.28,
-       "ok": 1
-      }
-     ],
-     "filtro": false
-    },
-    {
-     "id": "401841290",
-     "jogo": "Grêmio × Athletico-PR",
-     "comp": "bra.1",
-     "inicio": "2026-10-30T00:30Z",
-     "placar": [
-      2,
-      0
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Grêmio ou empate",
-       "odd": 1.36,
-       "casa": null,
-       "chance": 0.6967,
-       "ok": 1
-      },
-      {
-       "tipo": "oddMaior",
-       "rotulo": "Ambas marcam: sim",
-       "odd": 1.76,
-       "casa": null,
-       "chance": 0.5486,
-       "ok": 0
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Grêmio",
-      "p": 0.4382,
-      "pMercado": 0.4161,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Menos de 3,5 gols",
-       "p": 0.7014,
-       "odd": 1.31,
-       "ok": 1
-      },
-      {
-       "rotulo": "Grêmio ou empate",
-       "p": 0.6972,
-       "odd": 1.36,
-       "ok": 1
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.5576,
-       "odd": 1.76,
-       "ok": 0
-      }
-     ],
-     "filtro": false
-    },
-    {
-     "id": "401841292",
-     "jogo": "Vasco da Gama × Flamengo",
-     "comp": "bra.1",
-     "inicio": "2026-10-29T23:00Z",
-     "placar": [
-      1,
-      4
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Ambas marcam: sim",
-       "odd": 1.79,
-       "casa": null,
-       "chance": 0.5359,
-       "ok": 1
-      },
-      {
-       "tipo": "oddMaior",
-       "rotulo": "Menos de 2,5 gols",
-       "odd": 1.909,
-       "casa": "DraftKings",
-       "chance": 0.4901,
-       "ok": 0
-      },
-      {
-       "tipo": "destaque",
-       "rotulo": "Flamengo: menos de 2,5 cartões",
-       "odd": 1.35,
-       "casa": null,
-       "chance": 0.6884,
-       "ok": 1
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Flamengo",
-      "p": 0.4586,
-      "pMercado": 0.5175,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Menos de 3,5 gols",
-       "p": 0.7151,
-       "odd": 1.34,
-       "ok": 0
-      },
-      {
-       "rotulo": "Flamengo ou empate",
-       "p": 0.7187,
-       "odd": 1.23,
-       "ok": 1
-      }
-     ],
-     "filtro": false
-    },
-    {
-     "id": "401874969",
-     "jogo": "Fiorentina × Atalanta",
-     "comp": "ita.1",
-     "inicio": "2026-10-29T19:45Z",
-     "placar": [
-      2,
-      2
-     ],
-     "palpites": [
-      {
-       "tipo": "jogador",
-       "rotulo": "Nikola Krstovic marca",
-       "odd": 2.6,
-       "chance": 0.3873,
-       "ok": 0
-      }
-     ],
-     "nada": true,
-     "favorito": {
-      "rotulo": "Vitória Atalanta",
-      "p": 0.4244,
-      "pMercado": 0.3378,
-      "ok": 0
-     },
-     "leitura": [
-      {
-       "rotulo": "Sem empate (Fiorentina ou Atalanta)",
-       "p": 0.7478,
-       "odd": 1.29,
-       "ok": 0
-      },
-      {
-       "rotulo": "Mais de 1,5 gols",
-       "p": 0.791,
-       "odd": 1.12,
-       "ok": 1
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.5888,
-       "odd": 1.44,
-       "ok": 1
-      }
-     ],
-     "filtro": false
-    },
-    {
-     "id": "401874976",
-     "jogo": "Frosinone × Lecce",
-     "comp": "ita.1",
-     "inicio": "2026-10-29T17:30Z",
-     "placar": [
-      5,
-      1
-     ],
-     "palpites": [],
-     "nada": true,
-     "favorito": {
-      "rotulo": "Vitória Frosinone",
-      "p": 0.4801,
-      "pMercado": 0.5587,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Frosinone ou empate",
-       "p": 0.727,
-       "odd": 1.2,
-       "ok": 1
-      },
-      {
-       "rotulo": "Mais de 1,5 gols",
-       "p": 0.7894,
-       "odd": 1.09,
-       "ok": 1
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.5771,
-       "odd": 1.45,
        "ok": 1
       }
      ],
