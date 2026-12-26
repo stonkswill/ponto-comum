@@ -1,100 +1,100 @@
 {
- "geradoEm": "2026-12-26T16:27:46.365Z",
- "jogos": 653,
+ "geradoEm": "2026-12-26T21:55:32.976Z",
+ "jogos": 658,
  "porFamilia": {
   "resultado": {
-   "n": 11720,
-   "llModelo": 0.4914,
-   "llMercado": 0.4757,
-   "nMercado": 11648,
-   "llModeloComMercado": 0.4901,
-   "brier": 0.161,
+   "n": 11810,
+   "llModelo": 0.4924,
+   "llMercado": 0.4763,
+   "nMercado": 11738,
+   "llModeloComMercado": 0.4912,
+   "brier": 0.1615,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 15672,
-   "llModelo": 0.5334,
-   "llMercado": 0.5257,
-   "nMercado": 15576,
-   "llModeloComMercado": 0.5324,
-   "brier": 0.1787,
+   "n": 15792,
+   "llModelo": 0.5343,
+   "llMercado": 0.5264,
+   "nMercado": 15696,
+   "llModeloComMercado": 0.5333,
+   "brier": 0.179,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 9142,
-   "llModelo": 0.5882,
-   "llMercado": 0.5859,
-   "nMercado": 9086,
-   "llModeloComMercado": 0.5878,
-   "brier": 0.2022,
+   "n": 9212,
+   "llModelo": 0.5887,
+   "llMercado": 0.5864,
+   "nMercado": 9156,
+   "llModeloComMercado": 0.5883,
+   "brier": 0.2023,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 15672,
-   "llModelo": 0.6177,
+   "n": 15792,
+   "llModelo": 0.6182,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2139,
+   "brier": 0.2141,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 14366,
-   "llModelo": 0.5547,
+   "n": 14476,
+   "llModelo": 0.5544,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1876,
+   "brier": 0.1875,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1734,
-  "acertos": 1239,
-  "esperado": 1211.9171
+  "n": 1746,
+  "acertos": 1246,
+  "esperado": 1220.2203
  },
  "jogadores": {
-  "n": 5199,
-  "marcaram": 753,
-  "previsto": 1179.6811,
-  "llModelo": 0.4185,
-  "comOdd": 2942,
-  "marcaramComOdd": 480,
-  "previstoModeloComOdd": 676.1125,
-  "implicitoBrutoComOdd": 961.4721,
+  "n": 5236,
+  "marcaram": 757,
+  "previsto": 1187.3083,
+  "llModelo": 0.4184,
+  "comOdd": 2973,
+  "marcaramComOdd": 484,
+  "previstoModeloComOdd": 682.3015,
+  "implicitoBrutoComOdd": 970.3752,
   "apostasModeloAcimaDaOdd": {
-   "n": 74,
-   "retorno": -0.5993
+   "n": 76,
+   "retorno": -0.6099
   },
   "faixas": [
    {
     "de": 0,
-    "n": 208,
+    "n": 209,
     "previsto": 0.0818,
-    "aconteceu": 0.0337
+    "aconteceu": 0.0335
    },
    {
     "de": 0.1,
-    "n": 2005,
+    "n": 2023,
     "previsto": 0.1583,
-    "aconteceu": 0.0978
+    "aconteceu": 0.0979
    },
    {
     "de": 0.2,
-    "n": 2033,
+    "n": 2048,
     "previsto": 0.242,
-    "aconteceu": 0.1485
+    "aconteceu": 0.1484
    },
    {
     "de": 0.3,
-    "n": 721,
-    "previsto": 0.3394,
-    "aconteceu": 0.2233
+    "n": 724,
+    "previsto": 0.3395,
+    "aconteceu": 0.2224
    },
    {
     "de": 0.4,
@@ -112,50 +112,50 @@
  },
  "palpites": {
   "principal": {
-   "n": 563,
-   "acertos": 344,
-   "previsto": 0.6364,
-   "comOdd": 563,
-   "lucro": -50.18,
+   "n": 568,
+   "acertos": 346,
+   "previsto": 0.6363,
+   "comOdd": 568,
+   "lucro": -51.97,
    "oddMedia": 1.5159,
-   "retorno": -0.0891,
-   "retornoMelhorOdd": -0.0884
+   "retorno": -0.0915,
+   "retornoMelhorOdd": -0.0908
   },
   "destaque": {
-   "n": 274,
-   "acertos": 183,
-   "previsto": 0.6992,
-   "comOdd": 274,
-   "lucro": -29.24,
-   "oddMedia": 1.3382,
-   "retorno": -0.1067,
-   "retornoMelhorOdd": -0.1067
+   "n": 276,
+   "acertos": 184,
+   "previsto": 0.6991,
+   "comOdd": 276,
+   "lucro": -29.91,
+   "oddMedia": 1.3388,
+   "retorno": -0.1084,
+   "retornoMelhorOdd": -0.1084
   },
   "oddMaior": {
-   "n": 290,
+   "n": 292,
    "acertos": 142,
-   "previsto": 0.4891,
-   "comOdd": 290,
-   "lucro": -11.38,
-   "oddMedia": 2.0051,
-   "retorno": -0.0392,
-   "retornoMelhorOdd": -0.0378
+   "previsto": 0.4894,
+   "comOdd": 292,
+   "lucro": -13.38,
+   "oddMedia": 2.004,
+   "retorno": -0.0458,
+   "retornoMelhorOdd": -0.0444
   },
   "jogador": {
-   "n": 355,
-   "acertos": 75,
-   "previsto": 0.3226,
-   "comOdd": 355,
-   "lucro": -151.8941,
-   "oddMedia": 3.2168,
-   "retorno": -0.4279,
-   "retornoMelhorOdd": -0.4279
+   "n": 359,
+   "acertos": 77,
+   "previsto": 0.3216,
+   "comOdd": 359,
+   "lucro": -147.0608,
+   "oddMedia": 3.232,
+   "retorno": -0.4096,
+   "retornoMelhorOdd": -0.4096
   }
  },
  "movimentoDoMercado": {
-  "n": 946,
-  "aFavorDoModelo": 583,
-  "medio": 0.0065
+  "n": 955,
+  "aFavorDoModelo": 585,
+  "medio": 0.0064
  },
  "dias": [
   {
@@ -193,7 +193,55 @@
      "jogo": "Tottenham Hotspur × AFC Bournemouth",
      "comp": "eng.1",
      "inicio": "2026-12-26T15:00Z",
-     "pendente": true
+     "placar": [
+      1,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.41,
+       "casa": null,
+       "chance": 0.6686,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "James Maddison marca",
+       "odd": 4.5,
+       "chance": 0.2387,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Tottenham Hotspur",
+      "p": 0.392,
+      "pMercado": 0.4302,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6638,
+       "odd": 1.41,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Tottenham Hotspur ou AFC Bournemouth)",
+       "p": 0.7469,
+       "odd": 1.29,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5936,
+       "odd": 1.63,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401878732",
@@ -207,14 +255,114 @@
      "jogo": "Hull City × Liverpool",
      "comp": "eng.1",
      "inicio": "2026-12-26T17:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.5,
+       "casa": null,
+       "chance": 0.6302,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Liverpool: mais de 1,5 gols",
+       "odd": 1.49,
+       "casa": null,
+       "chance": 0.6653,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Víctor Muñoz marca",
+       "odd": 4,
+       "chance": 0.3222,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Liverpool",
+      "p": 0.7206,
+      "pMercado": 0.6131,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 2,5 gols",
+       "p": 0.6269,
+       "odd": 1.5,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Hull City ou Liverpool)",
+       "p": 0.8284,
+       "odd": 1.22,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401878734",
      "jogo": "Fulham × Brighton & Hove Albion",
      "comp": "eng.1",
      "inicio": "2026-12-26T15:00Z",
-     "pendente": true
+     "placar": [
+      0,
+      4
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.7059,
+       "ok": 0
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.77,
+       "casa": null,
+       "chance": 0.5425,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Jack Hinshelwood marca",
+       "odd": 4.333333333333334,
+       "chance": 0.1917,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Brighton & Hove Albion",
+      "p": 0.4167,
+      "pMercado": 0.5309,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7139,
+       "odd": 1.36,
+       "ok": 0
+      },
+      {
+       "rotulo": "Sem empate (Fulham ou Brighton & Hove Albion)",
+       "p": 0.7362,
+       "odd": 1.29,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401878737",
@@ -278,14 +426,113 @@
      "jogo": "Ipswich Town × Brentford",
      "comp": "eng.1",
      "inicio": "2026-12-26T15:00Z",
-     "pendente": true
+     "placar": [
+      0,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 2,5 gols",
+       "odd": 1.53,
+       "casa": null,
+       "chance": 0.6141,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Brentford: menos de 2,5 cartões",
+       "odd": 1.33,
+       "casa": null,
+       "chance": 0.7005,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Brentford",
+      "p": 0.5094,
+      "pMercado": 0.5747,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Brentford ou empate",
+       "p": 0.7413,
+       "odd": 1.18,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.6138,
+       "odd": 1.59,
+       "ok": 0
+      },
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6136,
+       "odd": 1.59,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879197",
      "jogo": "Everton × Sunderland",
      "comp": "eng.1",
      "inicio": "2026-12-26T15:00Z",
-     "pendente": true
+     "placar": [
+      0,
+      2
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 1.8,
+       "casa": "DraftKings",
+       "chance": 0.5526,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Vitória Everton",
+       "odd": 1.952,
+       "casa": "DraftKings",
+       "chance": 0.5066,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Tyler Dibling marca",
+       "odd": 5.5,
+       "chance": 0.1839,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Everton",
+      "p": 0.5157,
+      "pMercado": 0.4976,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.6927,
+       "odd": 1.32,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Everton ou Sunderland)",
+       "p": 0.7321,
+       "odd": 1.3,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     }
    ],
    "sugestoes": []
