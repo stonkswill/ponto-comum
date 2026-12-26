@@ -1,40 +1,40 @@
 {
- "geradoEm": "2026-12-26T08:43:36.604Z",
- "jogos": 652,
+ "geradoEm": "2026-12-26T16:27:46.365Z",
+ "jogos": 653,
  "porFamilia": {
   "resultado": {
-   "n": 11702,
+   "n": 11720,
    "llModelo": 0.4914,
    "llMercado": 0.4757,
-   "nMercado": 11630,
+   "nMercado": 11648,
    "llModeloComMercado": 0.4901,
    "brier": 0.161,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 15648,
-   "llModelo": 0.5336,
-   "llMercado": 0.5258,
-   "nMercado": 15552,
-   "llModeloComMercado": 0.5325,
+   "n": 15672,
+   "llModelo": 0.5334,
+   "llMercado": 0.5257,
+   "nMercado": 15576,
+   "llModeloComMercado": 0.5324,
    "brier": 0.1787,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 9128,
-   "llModelo": 0.5879,
-   "llMercado": 0.5857,
-   "nMercado": 9072,
-   "llModeloComMercado": 0.5876,
-   "brier": 0.2021,
+   "n": 9142,
+   "llModelo": 0.5882,
+   "llMercado": 0.5859,
+   "nMercado": 9086,
+   "llModeloComMercado": 0.5878,
+   "brier": 0.2022,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 15648,
-   "llModelo": 0.6178,
+   "n": 15672,
+   "llModelo": 0.6177,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
@@ -43,30 +43,30 @@
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 14344,
-   "llModelo": 0.5548,
+   "n": 14366,
+   "llModelo": 0.5547,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1877,
+   "brier": 0.1876,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1732,
-  "acertos": 1237,
-  "esperado": 1210.4709
+  "n": 1734,
+  "acertos": 1239,
+  "esperado": 1211.9171
  },
  "jogadores": {
-  "n": 5190,
-  "marcaram": 752,
-  "previsto": 1177.8207,
-  "llModelo": 0.4187,
-  "comOdd": 2935,
-  "marcaramComOdd": 479,
-  "previstoModeloComOdd": 674.8558,
-  "implicitoBrutoComOdd": 959.302,
+  "n": 5199,
+  "marcaram": 753,
+  "previsto": 1179.6811,
+  "llModelo": 0.4185,
+  "comOdd": 2942,
+  "marcaramComOdd": 480,
+  "previstoModeloComOdd": 676.1125,
+  "implicitoBrutoComOdd": 961.4721,
   "apostasModeloAcimaDaOdd": {
    "n": 74,
    "retorno": -0.5993
@@ -80,21 +80,21 @@
    },
    {
     "de": 0.1,
-    "n": 1999,
+    "n": 2005,
     "previsto": 0.1583,
-    "aconteceu": 0.098
+    "aconteceu": 0.0978
    },
    {
     "de": 0.2,
-    "n": 2032,
+    "n": 2033,
     "previsto": 0.242,
-    "aconteceu": 0.1486
+    "aconteceu": 0.1485
    },
    {
     "de": 0.3,
-    "n": 719,
+    "n": 721,
     "previsto": 0.3394,
-    "aconteceu": 0.2225
+    "aconteceu": 0.2233
    },
    {
     "de": 0.4,
@@ -112,14 +112,14 @@
  },
  "palpites": {
   "principal": {
-   "n": 562,
-   "acertos": 343,
-   "previsto": 0.6362,
-   "comOdd": 562,
-   "lucro": -50.53,
-   "oddMedia": 1.5162,
-   "retorno": -0.0899,
-   "retornoMelhorOdd": -0.0892
+   "n": 563,
+   "acertos": 344,
+   "previsto": 0.6364,
+   "comOdd": 563,
+   "lucro": -50.18,
+   "oddMedia": 1.5159,
+   "retorno": -0.0891,
+   "retornoMelhorOdd": -0.0884
   },
   "destaque": {
    "n": 274,
@@ -132,24 +132,24 @@
    "retornoMelhorOdd": -0.1067
   },
   "oddMaior": {
-   "n": 289,
+   "n": 290,
    "acertos": 142,
-   "previsto": 0.489,
-   "comOdd": 289,
-   "lucro": -10.38,
-   "oddMedia": 2.0062,
-   "retorno": -0.0359,
-   "retornoMelhorOdd": -0.0345
+   "previsto": 0.4891,
+   "comOdd": 290,
+   "lucro": -11.38,
+   "oddMedia": 2.0051,
+   "retorno": -0.0392,
+   "retornoMelhorOdd": -0.0378
   },
   "jogador": {
-   "n": 354,
-   "acertos": 74,
+   "n": 355,
+   "acertos": 75,
    "previsto": 0.3226,
-   "comOdd": 354,
-   "lucro": -153.4941,
-   "oddMedia": 3.2185,
-   "retorno": -0.4336,
-   "retornoMelhorOdd": -0.4336
+   "comOdd": 355,
+   "lucro": -151.8941,
+   "oddMedia": 3.2168,
+   "retorno": -0.4279,
+   "retornoMelhorOdd": -0.4279
   }
  },
  "movimentoDoMercado": {
@@ -221,7 +221,57 @@
      "jogo": "Aston Villa × Leeds United",
      "comp": "eng.1",
      "inicio": "2026-12-26T12:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.35,
+       "casa": null,
+       "chance": 0.7091,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Leeds United ou empate",
+       "odd": 1.7,
+       "casa": "Bet 365",
+       "chance": 0.5299,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Nicolas Jackson marca",
+       "odd": 2.6,
+       "chance": 0.3283,
+       "ok": 1
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Aston Villa",
+      "p": 0.468,
+      "pMercado": 0.4721,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7185,
+       "odd": 1.35,
+       "ok": 1
+      },
+      {
+       "rotulo": "Aston Villa ou empate",
+       "p": 0.7277,
+       "odd": 1.3,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879196",
