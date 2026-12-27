@@ -1,72 +1,72 @@
 {
- "geradoEm": "2026-12-27T16:58:56.771Z",
- "jogos": 660,
+ "geradoEm": "2026-12-27T22:21:14.027Z",
+ "jogos": 662,
  "porFamilia": {
   "resultado": {
-   "n": 11846,
-   "llModelo": 0.4919,
-   "llMercado": 0.4759,
-   "nMercado": 11774,
-   "llModeloComMercado": 0.4907,
-   "brier": 0.1613,
+   "n": 11882,
+   "llModelo": 0.4918,
+   "llMercado": 0.4761,
+   "nMercado": 11810,
+   "llModeloComMercado": 0.4905,
+   "brier": 0.1612,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 15840,
-   "llModelo": 0.5338,
-   "llMercado": 0.526,
-   "nMercado": 15744,
-   "llModeloComMercado": 0.5328,
-   "brier": 0.1788,
+   "n": 15888,
+   "llModelo": 0.5334,
+   "llMercado": 0.5258,
+   "nMercado": 15792,
+   "llModeloComMercado": 0.5324,
+   "brier": 0.1787,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 9240,
-   "llModelo": 0.5886,
-   "llMercado": 0.5864,
-   "nMercado": 9184,
-   "llModeloComMercado": 0.5883,
+   "n": 9268,
+   "llModelo": 0.5885,
+   "llMercado": 0.5863,
+   "nMercado": 9212,
+   "llModeloComMercado": 0.5882,
    "brier": 0.2023,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 15840,
-   "llModelo": 0.6183,
+   "n": 15888,
+   "llModelo": 0.6177,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.2141,
+   "brier": 0.2139,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 14520,
-   "llModelo": 0.5546,
+   "n": 14564,
+   "llModelo": 0.5541,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1876,
+   "brier": 0.1874,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1753,
-  "acertos": 1253,
-  "esperado": 1224.7992
+  "n": 1758,
+  "acertos": 1256,
+  "esperado": 1228.2655
  },
  "jogadores": {
-  "n": 5255,
-  "marcaram": 759,
-  "previsto": 1191.9113,
-  "llModelo": 0.418,
-  "comOdd": 2989,
-  "marcaramComOdd": 486,
-  "previstoModeloComOdd": 686.3018,
-  "implicitoBrutoComOdd": 976.1271,
+  "n": 5272,
+  "marcaram": 760,
+  "previsto": 1195.6917,
+  "llModelo": 0.4177,
+  "comOdd": 3002,
+  "marcaramComOdd": 487,
+  "previstoModeloComOdd": 689.0092,
+  "implicitoBrutoComOdd": 980.3192,
   "apostasModeloAcimaDaOdd": {
    "n": 76,
    "retorno": -0.6099
@@ -80,21 +80,21 @@
    },
    {
     "de": 0.1,
-    "n": 2030,
+    "n": 2037,
     "previsto": 0.1583,
-    "aconteceu": 0.0975
+    "aconteceu": 0.0972
    },
    {
     "de": 0.2,
-    "n": 2057,
-    "previsto": 0.242,
-    "aconteceu": 0.1478
+    "n": 2066,
+    "previsto": 0.2421,
+    "aconteceu": 0.1476
    },
    {
     "de": 0.3,
-    "n": 725,
+    "n": 726,
     "previsto": 0.3396,
-    "aconteceu": 0.2234
+    "aconteceu": 0.2231
    },
    {
     "de": 0.4,
@@ -112,50 +112,50 @@
  },
  "palpites": {
   "principal": {
-   "n": 570,
-   "acertos": 348,
+   "n": 571,
+   "acertos": 349,
    "previsto": 0.6363,
-   "comOdd": 570,
-   "lucro": -50.85,
-   "oddMedia": 1.5161,
-   "retorno": -0.0892,
-   "retornoMelhorOdd": -0.0885
+   "comOdd": 571,
+   "lucro": -50.42,
+   "oddMedia": 1.5159,
+   "retorno": -0.0883,
+   "retornoMelhorOdd": -0.0876
   },
   "destaque": {
-   "n": 277,
-   "acertos": 185,
+   "n": 278,
+   "acertos": 186,
    "previsto": 0.6991,
-   "comOdd": 277,
-   "lucro": -29.58,
+   "comOdd": 278,
+   "lucro": -29.24,
    "oddMedia": 1.3387,
-   "retorno": -0.1068,
-   "retornoMelhorOdd": -0.1068
+   "retorno": -0.1052,
+   "retornoMelhorOdd": -0.1052
   },
   "oddMaior": {
-   "n": 293,
-   "acertos": 142,
-   "previsto": 0.4894,
-   "comOdd": 293,
-   "lucro": -14.38,
-   "oddMedia": 2.0033,
-   "retorno": -0.0491,
-   "retornoMelhorOdd": -0.0476
+   "n": 294,
+   "acertos": 143,
+   "previsto": 0.4895,
+   "comOdd": 294,
+   "lucro": -13.45,
+   "oddMedia": 2.0031,
+   "retorno": -0.0457,
+   "retornoMelhorOdd": -0.0443
   },
   "jogador": {
-   "n": 361,
+   "n": 363,
    "acertos": 77,
-   "previsto": 0.3216,
-   "comOdd": 361,
-   "lucro": -149.0608,
-   "oddMedia": 3.2311,
-   "retorno": -0.4129,
-   "retornoMelhorOdd": -0.4129
+   "previsto": 0.3211,
+   "comOdd": 363,
+   "lucro": -151.0608,
+   "oddMedia": 3.235,
+   "retorno": -0.4161,
+   "retornoMelhorOdd": -0.4161
   }
  },
  "movimentoDoMercado": {
-  "n": 955,
-  "aFavorDoModelo": 585,
-  "medio": 0.0064
+  "n": 960,
+  "aFavorDoModelo": 590,
+  "medio": 0.0065
  },
  "dias": [
   {
@@ -166,7 +166,57 @@
      "jogo": "Crystal Palace × Arsenal",
      "comp": "eng.1",
      "inicio": "2026-12-27T19:00Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Ambas marcam: sim",
+       "odd": 1.93,
+       "casa": null,
+       "chance": 0.4956,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Arsenal: mais de 4,5 escanteios",
+       "odd": 1.34,
+       "casa": null,
+       "chance": 0.6952,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Ismaïla Sarr marca",
+       "odd": 5,
+       "chance": 0.1692,
+       "ok": 0
+      }
+     ],
+     "nada": true,
+     "favorito": {
+      "rotulo": "Vitória Arsenal",
+      "p": 0.5996,
+      "pMercado": 0.7132,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.7032,
+       "odd": 1.51,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Crystal Palace ou Arsenal)",
+       "p": 0.7713,
+       "odd": 1.17,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401878736",
@@ -234,7 +284,55 @@
      "jogo": "Manchester United × Nottingham Forest",
      "comp": "eng.1",
      "inicio": "2026-12-27T16:30Z",
-     "pendente": true
+     "placar": [
+      2,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.43,
+       "casa": null,
+       "chance": 0.6496,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Matheus Cunha marca",
+       "odd": 2.875,
+       "chance": 0.2807,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Manchester United",
+      "p": 0.5366,
+      "pMercado": 0.4707,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6373,
+       "odd": 1.43,
+       "ok": 1
+      },
+      {
+       "rotulo": "Manchester United ou empate",
+       "p": 0.768,
+       "odd": 1.3,
+       "ok": 1
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5865,
+       "odd": 1.62,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     }
    ],
    "sugestoes": []
