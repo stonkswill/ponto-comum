@@ -1,39 +1,39 @@
 {
- "geradoEm": "2026-12-29T18:05:57.759Z",
- "jogos": 662,
+ "geradoEm": "2026-12-29T23:43:27.772Z",
+ "jogos": 665,
  "porFamilia": {
   "resultado": {
-   "n": 11882,
+   "n": 11936,
    "llModelo": 0.4918,
-   "llMercado": 0.4761,
-   "nMercado": 11810,
+   "llMercado": 0.4762,
+   "nMercado": 11864,
    "llModeloComMercado": 0.4905,
    "brier": 0.1612,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 15888,
-   "llModelo": 0.5334,
-   "llMercado": 0.5258,
-   "nMercado": 15792,
-   "llModeloComMercado": 0.5324,
-   "brier": 0.1787,
+   "n": 15960,
+   "llModelo": 0.5341,
+   "llMercado": 0.5266,
+   "nMercado": 15864,
+   "llModeloComMercado": 0.533,
+   "brier": 0.1789,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 9268,
-   "llModelo": 0.5885,
-   "llMercado": 0.5863,
-   "nMercado": 9212,
-   "llModeloComMercado": 0.5882,
-   "brier": 0.2023,
+   "n": 9310,
+   "llModelo": 0.5895,
+   "llMercado": 0.5874,
+   "nMercado": 9254,
+   "llModeloComMercado": 0.5892,
+   "brier": 0.2027,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 15888,
+   "n": 15960,
    "llModelo": 0.6177,
    "llMercado": null,
    "nMercado": 0,
@@ -43,7 +43,7 @@
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 14564,
+   "n": 14630,
    "llModelo": 0.5541,
    "llMercado": null,
    "nMercado": 0,
@@ -54,22 +54,22 @@
   }
  },
  "leitura": {
-  "n": 1758,
-  "acertos": 1256,
-  "esperado": 1228.2655
+  "n": 1767,
+  "acertos": 1261,
+  "esperado": 1234.2895
  },
  "jogadores": {
-  "n": 5272,
-  "marcaram": 760,
-  "previsto": 1195.6917,
+  "n": 5291,
+  "marcaram": 763,
+  "previsto": 1199.6351,
   "llModelo": 0.4177,
-  "comOdd": 3002,
-  "marcaramComOdd": 487,
-  "previstoModeloComOdd": 689.0092,
-  "implicitoBrutoComOdd": 980.3192,
+  "comOdd": 3017,
+  "marcaramComOdd": 489,
+  "previstoModeloComOdd": 691.9883,
+  "implicitoBrutoComOdd": 984.4049,
   "apostasModeloAcimaDaOdd": {
-   "n": 76,
-   "retorno": -0.6099
+   "n": 77,
+   "retorno": -0.6149
   },
   "faixas": [
    {
@@ -80,21 +80,21 @@
    },
    {
     "de": 0.1,
-    "n": 2037,
+    "n": 2045,
     "previsto": 0.1583,
-    "aconteceu": 0.0972
+    "aconteceu": 0.0973
    },
    {
     "de": 0.2,
-    "n": 2066,
-    "previsto": 0.2421,
-    "aconteceu": 0.1476
+    "n": 2076,
+    "previsto": 0.242,
+    "aconteceu": 0.1474
    },
    {
     "de": 0.3,
-    "n": 726,
+    "n": 727,
     "previsto": 0.3396,
-    "aconteceu": 0.2231
+    "aconteceu": 0.2242
    },
    {
     "de": 0.4,
@@ -112,50 +112,50 @@
  },
  "palpites": {
   "principal": {
-   "n": 571,
-   "acertos": 349,
-   "previsto": 0.6363,
-   "comOdd": 571,
-   "lucro": -50.42,
-   "oddMedia": 1.5159,
-   "retorno": -0.0883,
-   "retornoMelhorOdd": -0.0876
+   "n": 574,
+   "acertos": 352,
+   "previsto": 0.6362,
+   "comOdd": 574,
+   "lucro": -48.7,
+   "oddMedia": 1.5162,
+   "retorno": -0.0848,
+   "retornoMelhorOdd": -0.0841
   },
   "destaque": {
-   "n": 278,
+   "n": 279,
    "acertos": 186,
-   "previsto": 0.6991,
-   "comOdd": 278,
-   "lucro": -29.24,
-   "oddMedia": 1.3387,
-   "retorno": -0.1052,
-   "retornoMelhorOdd": -0.1052
+   "previsto": 0.6992,
+   "comOdd": 279,
+   "lucro": -30.24,
+   "oddMedia": 1.3386,
+   "retorno": -0.1084,
+   "retornoMelhorOdd": -0.1084
   },
   "oddMaior": {
-   "n": 294,
-   "acertos": 143,
-   "previsto": 0.4895,
-   "comOdd": 294,
-   "lucro": -13.45,
-   "oddMedia": 2.0031,
-   "retorno": -0.0457,
-   "retornoMelhorOdd": -0.0443
+   "n": 296,
+   "acertos": 144,
+   "previsto": 0.4893,
+   "comOdd": 296,
+   "lucro": -13.15,
+   "oddMedia": 2.0035,
+   "retorno": -0.0444,
+   "retornoMelhorOdd": -0.043
   },
   "jogador": {
-   "n": 363,
+   "n": 365,
    "acertos": 77,
-   "previsto": 0.3211,
-   "comOdd": 363,
-   "lucro": -151.0608,
-   "oddMedia": 3.235,
-   "retorno": -0.4161,
-   "retornoMelhorOdd": -0.4161
+   "previsto": 0.3206,
+   "comOdd": 365,
+   "lucro": -153.0608,
+   "oddMedia": 3.2412,
+   "retorno": -0.4193,
+   "retornoMelhorOdd": -0.4193
   }
  },
  "movimentoDoMercado": {
-  "n": 960,
-  "aFavorDoModelo": 590,
-  "medio": 0.0065
+  "n": 963,
+  "aFavorDoModelo": 591,
+  "medio": 0.0064
  },
  "dias": [
   {
@@ -221,21 +221,182 @@
      "jogo": "Tottenham Hotspur × Brighton & Hove Albion",
      "comp": "eng.1",
      "inicio": "2026-12-29T19:30Z",
-     "pendente": true
+     "placar": [
+      1,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.39,
+       "casa": null,
+       "chance": 0.6826,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "James Maddison marca",
+       "odd": 5,
+       "chance": 0.2421,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Brighton & Hove Albion",
+      "p": 0.3932,
+      "pMercado": 0.4096,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6849,
+       "odd": 1.39,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Tottenham Hotspur ou Brighton & Hove Albion)",
+       "p": 0.7421,
+       "odd": 1.3,
+       "ok": 0
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5764,
+       "odd": 1.64,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879190",
      "jogo": "Hull City × Leeds United",
      "comp": "eng.1",
      "inicio": "2026-12-29T19:30Z",
-     "pendente": true
+     "placar": [
+      0,
+      5
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Vitória Leeds United",
+       "odd": 1.833,
+       "casa": "DraftKings",
+       "chance": 0.5397,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Menos de 2,5 gols",
+       "odd": 1.85,
+       "casa": "Bet 365",
+       "chance": 0.5313,
+       "ok": 0
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Oliver McBurnie marca",
+       "odd": 3.75,
+       "chance": 0.214,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Leeds United",
+      "p": 0.5499,
+      "pMercado": 0.5296,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7222,
+       "odd": 1.31,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Hull City ou Leeds United)",
+       "p": 0.7478,
+       "odd": 1.29,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     },
     {
      "id": "401879192",
      "jogo": "Everton × Manchester City",
      "comp": "eng.1",
      "inicio": "2026-12-29T20:15Z",
-     "pendente": true
+     "placar": [
+      0,
+      0
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Menos de 3,5 gols",
+       "odd": 1.5,
+       "casa": null,
+       "chance": 0.6501,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Everton ou empate",
+       "odd": 2.3,
+       "casa": "Bet 365",
+       "chance": 0.4134,
+       "ok": 1
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Manchester City: mais de 4,5 escanteios",
+       "odd": 1.3,
+       "casa": null,
+       "chance": 0.7172,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Manchester City",
+      "p": 0.564,
+      "pMercado": 0.6092,
+      "ok": 0
+     },
+     "leitura": [
+      {
+       "rotulo": "Menos de 3,5 gols",
+       "p": 0.6676,
+       "odd": 1.5,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Everton ou Manchester City)",
+       "p": 0.7689,
+       "odd": 1.2,
+       "ok": 0
+      },
+      {
+       "rotulo": "Vitória Manchester City",
+       "p": 0.564,
+       "odd": 1.59,
+       "ok": 0
+      },
+      {
+       "rotulo": "Ambas marcam: sim",
+       "p": 0.5501,
+       "odd": 1.7,
+       "ok": 0
+      }
+     ],
+     "filtro": true
     }
    ],
    "sugestoes": []
