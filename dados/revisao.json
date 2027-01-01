@@ -1,40 +1,40 @@
 {
- "geradoEm": "2027-01-01T18:16:20.423Z",
- "jogos": 672,
+ "geradoEm": "2027-01-01T23:52:17.154Z",
+ "jogos": 673,
  "porFamilia": {
   "resultado": {
-   "n": 12062,
+   "n": 12080,
    "llModelo": 0.4915,
-   "llMercado": 0.4759,
-   "nMercado": 11990,
-   "llModeloComMercado": 0.4903,
+   "llMercado": 0.4758,
+   "nMercado": 12008,
+   "llModeloComMercado": 0.4902,
    "brier": 0.1611,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "gols": {
-   "n": 16128,
-   "llModelo": 0.5334,
-   "llMercado": 0.5258,
-   "nMercado": 16032,
-   "llModeloComMercado": 0.5324,
+   "n": 16152,
+   "llModelo": 0.5335,
+   "llMercado": 0.5259,
+   "nMercado": 16056,
+   "llModeloComMercado": 0.5325,
    "brier": 0.1787,
    "previsto": 0.5,
    "aconteceu": 0.5
   },
   "tempos": {
-   "n": 9408,
+   "n": 9422,
    "llModelo": 0.5891,
    "llMercado": 0.587,
-   "nMercado": 9352,
+   "nMercado": 9366,
    "llModeloComMercado": 0.5888,
-   "brier": 0.2026,
+   "brier": 0.2025,
    "previsto": 0.4286,
    "aconteceu": 0.4286
   },
   "escanteios": {
-   "n": 16128,
-   "llModelo": 0.6173,
+   "n": 16152,
+   "llModelo": 0.6172,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
@@ -43,30 +43,30 @@
    "aconteceu": 0.5
   },
   "cartoes": {
-   "n": 14784,
-   "llModelo": 0.5534,
+   "n": 14806,
+   "llModelo": 0.5531,
    "llMercado": null,
    "nMercado": 0,
    "llModeloComMercado": null,
-   "brier": 0.1871,
+   "brier": 0.187,
    "previsto": 0.5,
    "aconteceu": 0.5
   }
  },
  "leitura": {
-  "n": 1788,
-  "acertos": 1278,
-  "esperado": 1248.6535
+  "n": 1790,
+  "acertos": 1280,
+  "esperado": 1250.1024
  },
  "jogadores": {
-  "n": 5353,
-  "marcaram": 774,
-  "previsto": 1213.8031,
+  "n": 5362,
+  "marcaram": 776,
+  "previsto": 1215.4657,
   "llModelo": 0.4182,
-  "comOdd": 3067,
-  "marcaramComOdd": 499,
-  "previstoModeloComOdd": 703.158,
-  "implicitoBrutoComOdd": 1000.6804,
+  "comOdd": 3074,
+  "marcaramComOdd": 500,
+  "previstoModeloComOdd": 704.3499,
+  "implicitoBrutoComOdd": 1002.5663,
   "apostasModeloAcimaDaOdd": {
    "n": 78,
    "retorno": -0.6199
@@ -80,21 +80,21 @@
    },
    {
     "de": 0.1,
-    "n": 2066,
+    "n": 2072,
     "previsto": 0.1583,
-    "aconteceu": 0.0978
+    "aconteceu": 0.0975
    },
    {
     "de": 0.2,
-    "n": 2108,
+    "n": 2110,
     "previsto": 0.2421,
-    "aconteceu": 0.148
+    "aconteceu": 0.1483
    },
    {
     "de": 0.3,
-    "n": 733,
+    "n": 734,
     "previsto": 0.3396,
-    "aconteceu": 0.2237
+    "aconteceu": 0.2248
    },
    {
     "de": 0.4,
@@ -112,52 +112,107 @@
  },
  "palpites": {
   "principal": {
-   "n": 581,
-   "acertos": 355,
-   "previsto": 0.6359,
-   "comOdd": 581,
-   "lucro": -51.07,
-   "oddMedia": 1.5171,
-   "retorno": -0.0879,
-   "retornoMelhorOdd": -0.0872
+   "n": 582,
+   "acertos": 356,
+   "previsto": 0.636,
+   "comOdd": 582,
+   "lucro": -50.69,
+   "oddMedia": 1.5169,
+   "retorno": -0.0871,
+   "retornoMelhorOdd": -0.0864
   },
   "destaque": {
-   "n": 282,
-   "acertos": 189,
+   "n": 283,
+   "acertos": 190,
    "previsto": 0.6991,
-   "comOdd": 282,
-   "lucro": -29.24,
-   "oddMedia": 1.3385,
-   "retorno": -0.1037,
-   "retornoMelhorOdd": -0.1037
+   "comOdd": 283,
+   "lucro": -28.88,
+   "oddMedia": 1.3386,
+   "retorno": -0.102,
+   "retornoMelhorOdd": -0.102
   },
   "oddMaior": {
-   "n": 300,
+   "n": 301,
    "acertos": 147,
-   "previsto": 0.4892,
-   "comOdd": 300,
-   "lucro": -10.66,
-   "oddMedia": 2.0046,
-   "retorno": -0.0355,
-   "retornoMelhorOdd": -0.0341
+   "previsto": 0.4893,
+   "comOdd": 301,
+   "lucro": -11.66,
+   "oddMedia": 2.0043,
+   "retorno": -0.0387,
+   "retornoMelhorOdd": -0.0373
   },
   "jogador": {
-   "n": 372,
+   "n": 373,
    "acertos": 78,
-   "previsto": 0.3195,
-   "comOdd": 372,
-   "lucro": -157.3108,
-   "oddMedia": 3.263,
-   "retorno": -0.4229,
-   "retornoMelhorOdd": -0.4229
+   "previsto": 0.319,
+   "comOdd": 373,
+   "lucro": -158.3108,
+   "oddMedia": 3.277,
+   "retorno": -0.4244,
+   "retornoMelhorOdd": -0.4244
   }
  },
  "movimentoDoMercado": {
-  "n": 971,
+  "n": 973,
   "aFavorDoModelo": 599,
   "medio": 0.0065
  },
  "dias": [
+  {
+   "dia": "2027-01-03",
+   "jogos": [
+    {
+     "id": "401874770",
+     "jogo": "Udinese × Atalanta",
+     "comp": "ita.1",
+     "inicio": "2027-01-03T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401874793",
+     "jogo": "Internazionale × Sassuolo",
+     "comp": "ita.1",
+     "inicio": "2027-01-03T11:30Z",
+     "pendente": true
+    },
+    {
+     "id": "401874830",
+     "jogo": "Como × Lecce",
+     "comp": "ita.1",
+     "inicio": "2027-01-03T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401876366",
+     "jogo": "Le Mans × Lyon",
+     "comp": "fra.1",
+     "inicio": "2027-01-03T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401879183",
+     "jogo": "Chelsea × Newcastle United",
+     "comp": "eng.1",
+     "inicio": "2027-01-03T14:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401882747",
+     "jogo": "Villarreal × Sevilla",
+     "comp": "esp.1",
+     "inicio": "2027-01-03T13:00Z",
+     "pendente": true
+    },
+    {
+     "id": "401882749",
+     "jogo": "Real Madrid × Getafe",
+     "comp": "esp.1",
+     "inicio": "2027-01-03T15:15Z",
+     "pendente": true
+    }
+   ],
+   "sugestoes": []
+  },
   {
    "dia": "2027-01-02",
    "jogos": [
@@ -319,7 +374,65 @@
      "jogo": "Leeds United × Everton",
      "comp": "eng.1",
      "inicio": "2027-01-01T20:00Z",
-     "pendente": true
+     "placar": [
+      3,
+      1
+     ],
+     "palpites": [
+      {
+       "tipo": "principal",
+       "rotulo": "Mais de 1,5 gols",
+       "odd": 1.38,
+       "casa": null,
+       "chance": 0.7014,
+       "ok": 1
+      },
+      {
+       "tipo": "oddMaior",
+       "rotulo": "Everton ou empate",
+       "odd": 1.909,
+       "casa": "Bet 365",
+       "chance": 0.5035,
+       "ok": 0
+      },
+      {
+       "tipo": "destaque",
+       "rotulo": "Cartões: menos de 4,5",
+       "odd": 1.36,
+       "casa": null,
+       "chance": 0.6825,
+       "ok": 1
+      },
+      {
+       "tipo": "jogador",
+       "rotulo": "Tyler Dibling marca",
+       "odd": 8.5,
+       "chance": 0.1267,
+       "ok": 0
+      }
+     ],
+     "nada": false,
+     "favorito": {
+      "rotulo": "Vitória Leeds United",
+      "p": 0.4736,
+      "pMercado": 0.5195,
+      "ok": 1
+     },
+     "leitura": [
+      {
+       "rotulo": "Mais de 1,5 gols",
+       "p": 0.7175,
+       "odd": 1.38,
+       "ok": 1
+      },
+      {
+       "rotulo": "Sem empate (Leeds United ou Everton)",
+       "p": 0.7314,
+       "odd": 1.3,
+       "ok": 1
+      }
+     ],
+     "filtro": true
     }
    ],
    "sugestoes": []
@@ -30097,658 +30210,6 @@
       }
      ],
      "filtro": false
-    }
-   ],
-   "sugestoes": []
-  },
-  {
-   "dia": "2026-11-03",
-   "jogos": [
-    {
-     "id": "401841301",
-     "jogo": "Internacional × Coritiba",
-     "comp": "bra.1",
-     "inicio": "2026-11-04T00:30Z",
-     "placar": [
-      1,
-      0
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Menos de 3,5 gols",
-       "odd": 1.37,
-       "casa": null,
-       "chance": 0.7086,
-       "ok": 1
-      },
-      {
-       "tipo": "oddMaior",
-       "rotulo": "Coritiba ou empate",
-       "odd": 2.43,
-       "casa": null,
-       "chance": 0.3906,
-       "ok": 0
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Internacional",
-      "p": 0.6085,
-      "pMercado": 0.6103,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Menos de 3,5 gols",
-       "p": 0.7245,
-       "odd": 1.37,
-       "ok": 1
-      },
-      {
-       "rotulo": "Sem empate (Internacional ou Coritiba)",
-       "p": 0.7697,
-       "odd": 1.23,
-       "ok": 1
-      },
-      {
-       "rotulo": "Vitória Internacional",
-       "p": 0.6085,
-       "odd": 1.59,
-       "ok": 1
-      }
-     ],
-     "filtro": false
-    },
-    {
-     "id": "401841304",
-     "jogo": "Chapecoense × Mirassol",
-     "comp": "bra.1",
-     "inicio": "2026-11-03T22:30Z",
-     "placar": [
-      1,
-      2
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Menos de 3,5 gols",
-       "odd": 1.39,
-       "casa": null,
-       "chance": 0.7005,
-       "ok": 1
-      },
-      {
-       "tipo": "destaque",
-       "rotulo": "Mirassol: menos de 2,5 cartões",
-       "odd": 1.35,
-       "casa": null,
-       "chance": 0.6876,
-       "ok": 1
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Mirassol",
-      "p": 0.417,
-      "pMercado": 0.4803,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Mirassol ou empate",
-       "p": 0.6821,
-       "odd": 1.28,
-       "ok": 1
-      },
-      {
-       "rotulo": "Menos de 3,5 gols",
-       "p": 0.7196,
-       "odd": 1.39,
-       "ok": 1
-      }
-     ],
-     "filtro": false
-    },
-    {
-     "id": "401915307",
-     "jogo": "Feyenoord Rotterdam × Internazionale",
-     "comp": "uefa.champions",
-     "inicio": "2026-11-03T20:00Z",
-     "placar": [
-      0,
-      3
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Ambas marcam: sim",
-       "odd": 1.4,
-       "casa": null,
-       "chance": 0.6545,
-       "ok": 0
-      },
-      {
-       "tipo": "oddMaior",
-       "rotulo": "Vitória Internazionale",
-       "odd": 1.87,
-       "casa": "DraftKings",
-       "chance": 0.522,
-       "ok": 1
-      },
-      {
-       "tipo": "jogador",
-       "rotulo": "Nacho Ferri marca",
-       "odd": 3.4,
-       "chance": 0.2428,
-       "ok": 0
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Internazionale",
-      "p": 0.5262,
-      "pMercado": 0.5179,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Internazionale ou empate",
-       "p": 0.7503,
-       "odd": 1.25,
-       "ok": 1
-      },
-      {
-       "rotulo": "Mais de 2,5 gols",
-       "p": 0.6369,
-       "odd": 1.37,
-       "ok": 1
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.6312,
-       "odd": 1.4,
-       "ok": 0
-      }
-     ],
-     "filtro": true
-    },
-    {
-     "id": "401915308",
-     "jogo": "Manchester United × AS Roma",
-     "comp": "uefa.champions",
-     "inicio": "2026-11-03T20:00Z",
-     "placar": [
-      3,
-      2
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Mais de 2,5 gols",
-       "odd": 1.45,
-       "casa": null,
-       "chance": 0.6489,
-       "ok": 1
-      },
-      {
-       "tipo": "jogador",
-       "rotulo": "Benjamin Sesko marca",
-       "odd": 2.6,
-       "chance": 0.4122,
-       "ok": 0
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Manchester United",
-      "p": 0.6113,
-      "pMercado": 0.4601,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Mais de 2,5 gols",
-       "p": 0.6437,
-       "odd": 1.45,
-       "ok": 1
-      },
-      {
-       "rotulo": "Sem empate (Manchester United ou AS Roma)",
-       "p": 0.7956,
-       "odd": 1.22,
-       "ok": 1
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.6034,
-       "odd": 1.44,
-       "ok": 1
-      }
-     ],
-     "filtro": true
-    },
-    {
-     "id": "401915309",
-     "jogo": "Villarreal × Paris Saint-Germain",
-     "comp": "uefa.champions",
-     "inicio": "2026-11-03T20:00Z",
-     "placar": [
-      0,
-      6
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Mais de 2,5 gols",
-       "odd": 1.38,
-       "casa": null,
-       "chance": 0.6913,
-       "ok": 1
-      },
-      {
-       "tipo": "oddMaior",
-       "rotulo": "Villarreal ou empate",
-       "odd": 2,
-       "casa": "Bet 365",
-       "chance": 0.4472,
-       "ok": 0
-      },
-      {
-       "tipo": "jogador",
-       "rotulo": "Georges Mikautadze marca",
-       "odd": 2.875,
-       "chance": 0.2843,
-       "ok": 0
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Paris Saint-Germain",
-      "p": 0.5377,
-      "pMercado": 0.5678,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Mais de 2,5 gols",
-       "p": 0.6966,
-       "odd": 1.38,
-       "ok": 1
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.677,
-       "odd": 1.44,
-       "ok": 0
-      },
-      {
-       "rotulo": "Paris Saint-Germain ou empate",
-       "p": 0.7492,
-       "odd": 1.22,
-       "ok": 1
-      }
-     ],
-     "filtro": true
-    },
-    {
-     "id": "401915310",
-     "jogo": "Shakhtar Donetsk × Sporting CP",
-     "comp": "uefa.champions",
-     "inicio": "2026-11-03T17:45Z",
-     "placar": [
-      0,
-      1
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Sporting CP ou empate",
-       "odd": 1.364,
-       "casa": "Bet 365",
-       "chance": 0.7182,
-       "ok": 1
-      },
-      {
-       "tipo": "oddMaior",
-       "rotulo": "Menos de 2,5 gols",
-       "odd": 2.1,
-       "casa": "DraftKings",
-       "chance": 0.4536,
-       "ok": 1
-      },
-      {
-       "tipo": "jogador",
-       "rotulo": "Luis Suárez marca",
-       "odd": 2.3,
-       "chance": 0.3949,
-       "ok": 0
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Sporting CP",
-      "p": 0.4903,
-      "pMercado": 0.4392,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Menos de 3,5 gols",
-       "p": 0.681,
-       "odd": 1.4,
-       "ok": 1
-      },
-      {
-       "rotulo": "Sporting CP ou empate",
-       "p": 0.7383,
-       "odd": 1.36,
-       "ok": 1
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.5641,
-       "odd": 1.64,
-       "ok": 0
-      }
-     ],
-     "filtro": true
-    },
-    {
-     "id": "401915311",
-     "jogo": "Galatasaray × VfB Stuttgart",
-     "comp": "uefa.champions",
-     "inicio": "2026-11-03T17:45Z",
-     "placar": [
-      2,
-      0
-     ],
-     "palpites": [
-      {
-       "tipo": "destaque",
-       "rotulo": "VfB Stuttgart: mais de 3,5 escanteios",
-       "odd": 1.32,
-       "casa": null,
-       "chance": 0.7026,
-       "ok": 1
-      },
-      {
-       "tipo": "jogador",
-       "rotulo": "Ermedin Demirovic marca",
-       "odd": 3.1,
-       "chance": 0.3544,
-       "ok": 0
-      }
-     ],
-     "nada": true,
-     "favorito": {
-      "rotulo": "Vitória VfB Stuttgart",
-      "p": 0.4152,
-      "pMercado": 0.2969,
-      "ok": 0
-     },
-     "leitura": [
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.6803,
-       "odd": 1.29,
-       "ok": 0
-      },
-      {
-       "rotulo": "Sem empate (Galatasaray ou VfB Stuttgart)",
-       "p": 0.7711,
-       "odd": 1.2,
-       "ok": 1
-      },
-      {
-       "rotulo": "Mais de 1,5 gols",
-       "p": 0.8638,
-       "odd": 1.04,
-       "ok": 1
-      }
-     ],
-     "filtro": true
-    },
-    {
-     "id": "401915384",
-     "jogo": "Bodo/Glimt × Lille",
-     "comp": "uefa.champions",
-     "inicio": "2026-11-03T20:00Z",
-     "placar": [
-      0,
-      0
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Ambas marcam: sim",
-       "odd": 1.52,
-       "casa": null,
-       "chance": 0.6269,
-       "ok": 0
-      },
-      {
-       "tipo": "destaque",
-       "rotulo": "Escanteios: mais de 8,5",
-       "odd": 1.35,
-       "casa": null,
-       "chance": 0.6868,
-       "ok": 0
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Lille",
-      "p": 0.4093,
-      "pMercado": 0.1756,
-      "ok": 0
-     },
-     "leitura": [
-      {
-       "rotulo": "Sem empate (Bodo/Glimt ou Lille)",
-       "p": 0.7576,
-       "odd": 1.18,
-       "ok": 0
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.6297,
-       "odd": 1.52,
-       "ok": 0
-      },
-      {
-       "rotulo": "Menos de 3,5 gols",
-       "p": 0.6154,
-       "odd": 1.74,
-       "ok": 1
-      }
-     ],
-     "filtro": true
-    },
-    {
-     "id": "401915385",
-     "jogo": "LASK Linz × Slovan Bratislava",
-     "comp": "uefa.champions",
-     "inicio": "2026-11-03T20:00Z",
-     "placar": [
-      4,
-      0
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Menos de 4,5 gols",
-       "odd": 1.36,
-       "casa": null,
-       "chance": 0.7091,
-       "ok": 1
-      },
-      {
-       "tipo": "jogador",
-       "rotulo": "Christoph Lang marca",
-       "odd": 2.75,
-       "chance": 0.2971,
-       "ok": 0
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória LASK Linz",
-      "p": 0.6889,
-      "pMercado": 0.7264,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Vitória LASK Linz",
-       "p": 0.6889,
-       "odd": 1.34,
-       "ok": 1
-      },
-      {
-       "rotulo": "Mais de 2,5 gols",
-       "p": 0.6829,
-       "odd": 1.34,
-       "ok": 1
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.5927,
-       "odd": 1.61,
-       "ok": 0
-      },
-      {
-       "rotulo": "Sem empate (LASK Linz ou Slovan Bratislava)",
-       "p": 0.8246,
-       "odd": 1.14,
-       "ok": 1
-      }
-     ],
-     "filtro": true
-    },
-    {
-     "id": "401915386",
-     "jogo": "Atlético Madrid × Bayern Munich",
-     "comp": "uefa.champions",
-     "inicio": "2026-11-03T20:00Z",
-     "placar": [
-      0,
-      2
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Bayern Munich ou empate",
-       "odd": 1.364,
-       "casa": "Bet 365",
-       "chance": 0.699,
-       "ok": 1
-      },
-      {
-       "tipo": "oddMaior",
-       "rotulo": "Vitória Bayern Munich",
-       "odd": 2.15,
-       "casa": "DraftKings",
-       "chance": 0.466,
-       "ok": 1
-      },
-      {
-       "tipo": "jogador",
-       "rotulo": "Harry Kane marca",
-       "odd": 2.1,
-       "chance": 0.3898,
-       "ok": 0
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Bayern Munich",
-      "p": 0.4816,
-      "pMercado": 0.4503,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Bayern Munich ou empate",
-       "p": 0.7055,
-       "odd": 1.36,
-       "ok": 1
-      },
-      {
-       "rotulo": "Mais de 2,5 gols",
-       "p": 0.6728,
-       "odd": 1.42,
-       "ok": 0
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.6712,
-       "odd": 1.41,
-       "ok": 0
-      }
-     ],
-     "filtro": true
-    },
-    {
-     "id": "401915387",
-     "jogo": "Barcelona × Aston Villa",
-     "comp": "uefa.champions",
-     "inicio": "2026-11-03T20:00Z",
-     "placar": [
-      3,
-      0
-     ],
-     "palpites": [
-      {
-       "tipo": "principal",
-       "rotulo": "Ambas marcam: sim",
-       "odd": 1.4,
-       "casa": null,
-       "chance": 0.6704,
-       "ok": 0
-      },
-      {
-       "tipo": "jogador",
-       "rotulo": "Raphinha marca",
-       "odd": 1.8,
-       "chance": 0.4994,
-       "ok": 1
-      }
-     ],
-     "nada": false,
-     "favorito": {
-      "rotulo": "Vitória Barcelona",
-      "p": 0.692,
-      "pMercado": 0.765,
-      "ok": 1
-     },
-     "leitura": [
-      {
-       "rotulo": "Vitória Barcelona",
-       "p": 0.692,
-       "odd": 1.27,
-       "ok": 1
-      },
-      {
-       "rotulo": "Ambas marcam: sim",
-       "p": 0.6624,
-       "odd": 1.4,
-       "ok": 0
-      },
-      {
-       "rotulo": "Mais de 2,5 gols",
-       "p": 0.7576,
-       "odd": 1.15,
-       "ok": 1
-      },
-      {
-       "rotulo": "Sem empate (Barcelona ou Aston Villa)",
-       "p": 0.836,
-       "odd": 1.1,
-       "ok": 1
-      }
-     ],
-     "filtro": true
     }
    ],
    "sugestoes": []
